@@ -3677,7 +3677,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "59adeee7415f6aebadade323af97d0506083b6eb78de0417dc881bfff88d6f51",
+  "registryHash": "18a314556964701953ae28d2b815b37c46cb9a4d81173c18dff072f57e3bae4d",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -18069,18 +18069,220 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-11-28T00:18:00Z"
         }
       ]
+    },
+    {
+      "id": "china-gallium-suspension-extension-2026-11-29",
+      "ruleId": "energy-grid-review",
+      "topic": "에너지 / 기후 / 자원",
+      "question": "중국의 갈륨·게르마늄·안티몬 대미수출 '일시중단' 조치, 11/27 만료 시한이 지난 지금 실제로는 어떻게 됐는가?",
+      "basis": "12개 분야 중 '에너지 / 기후 / 자원'(energy-grid-review)이 2026-11-17(cop31-1.5c-overshoot-vs-abandon) 이후 자동조사에서 한 번도 선정되지 않아 12일간 가장 오래 비어있었다. 같은 기간 일간 브리핑은 11/28·11/29 이틀 연속으로 '中 상무부의 갈륨·게르마늄·안티몬 대미수출 일시중단 조치 만료일(11/27)이 지났지만 연장·종료 여부를 보도한 기사는 찾지 못했다'고 적어 '다음 회차 최우선 확인 필요'로 남겼고, [상태/추적.md]에도 같은 항목이 11/27 등록된 미해결 워치리스트로 있어 이 질문으로 검증했다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-11-28 21:53 UTC 기준)에는 이 ruleId와 일치하는 요청이 없어(큐의 energy-geopolitics는 원유 수송 질문으로 별개 ruleId) 일간 브리핑·추적 대장에서 직접 질문을 골랐다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-11-29",
+      "scope": "current",
+      "summary": "11/28·11/29 일간 브리핑은 중국 상무부의 갈륨·게르마늄·안티몬·초경질재료 대미 수출 '일시중단' 조치(만료일 11/27)의 연장·종료 여부를 두 차례 확인하지 못했다고 적었다. 이번 조사는 이 조치의 정확한 법적 근거(상무부공고 2025년제72호가 2024년제46호 제2관의 효력을 멈춘 것)를 확인하고, 거의 같은 시점에 보도되는 또 다른 '2027년1월 연장'(2025년10월조치 6건, 1/10까지)과 혼동되지 않는지를 업계 전문매체·무역정책 추적 데이터베이스 원문으로 대조했다.",
+      "learning": [
+        {
+          "title": "'일시중단(suspension)'은 '수출금지 해제'가 아니다",
+          "text": "중국은 2024년12월 상무부공고 2024년제46호로 갈륨·게르마늄·안티몬·초경질재료 관련 두 가지 물자의 대미 수출을 '원칙적으로 불허'했다. 2025년11월 상무부공고 2025년제72호는 이 금지 조항(제2관)의 '적용을 일시 정지'했을 뿐, 2023년8월부터 시행된 수출허가 심사 자체나 미군·군사용도 대상 수출금지(제1관)는 건드리지 않았다. 즉 '일시중단'은 개별 선적마다 중국 정부의 허가를 받아야 하는 구조를 그대로 둔 채 '허가를 원칙적으로 안 내주던 상태'만 멈춘 조치다.",
+          "sourceIds": [
+            "src-skillings",
+            "src-techtimes"
+          ]
+        },
+        {
+          "title": "비슷한 시기에 보도되는 '2027년1월 연장'은 사실 두 개의 다른 조치다",
+          "text": "2026-11-09 상무부가 발표한 연장은 2025년10월에 발표된 별도의 6개 조치(공고 2025년제55·56·57·58·61·62호 — 희토류·리튬이온배터리·흑연 음극재 관련 수출통제 완화 패키지)를 2027-01-10까지 늘린 것이다. 갈륨·게르마늄·안티몬·초경질재료의 수출중단(공고2025년제72호)은 이 발표에 포함되지 않았다. 그 조치는 11일 뒤인 2026-11-23(서명)·11-24(공표) 별도의 공고2026년제59호로 2027-01-27까지 연장됐다. 날짜(1/10 vs 1/27)와 공고 번호가 다른 두 조치를 하나로 섞으면 안 된다.",
+          "sourceIds": [
+            "src-benchmark",
+            "src-skillings"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "상무부공고 2025년제72호(2025-11-09)는 2024년제46호의 제2관 — 갈륨·게르마늄·안티몬·초경질재료 관련 양용물자의 대미 수출을 원칙적으로 불허하던 조항 — 의 적용을 2026-11-27까지 정지시켰다. 이 2024년 금지 조치 자체는 2024년12월 미국의 반도체 수출통제에 대한 대응으로 시작됐다.",
+          "sourceIds": [
+            "src-skillings"
+          ]
+        },
+        {
+          "text": "2026-11-09 상무부가 발표한 연장 조치는 2025년10월 발표된 6개 조치(공고2025년제55·56·57·58·61·62호 — 희토류·리튬이온배터리·흑연 음극재 관련)를 2027-01-10까지 늘린 것으로, 갈륨·게르마늄·안티몬·초경질재료의 수출중단(공고2025년제72호)은 이 발표 범위에 포함되지 않았다.",
+          "sourceIds": [
+            "src-benchmark",
+            "src-skillings"
+          ]
+        },
+        {
+          "text": "상무부는 별도로 2026-11-23 서명·11-24 공표한 공고2026년제59호로 갈륨·게르마늄·안티몬·초경질재료 수출중단(공고2025년제72호)과 흑연에 대한 더 엄격한 최종사용자·최종용도 심사 완화를 2027-01-27까지 연장했다. 이 연장은 2026-11-28부터 적용된다.",
+          "sourceIds": [
+            "src-techtimes",
+            "src-ersb",
+            "src-skillings"
+          ]
+        },
+        {
+          "text": "민간 무역정책 추적 데이터베이스 Global Trade Alert는 이 조치(개입번호 150463, 'US-China trade truce' 스레드에 분류)를 2026-11-29 기준 '아직 철회되지 않음'으로, 철회(예정)일을 2027-01-27로 기재하고 있다 — 같은 스레드 안에서 10월조치 6건과는 구분된 별개 항목이다.",
+          "sourceIds": [
+            "src-gta"
+          ]
+        },
+        {
+          "text": "이번 연장에도 2023년8월부터 적용된 갈륨·게르마늄 수출허가 심사 요건과, 미국 군사 최종사용자·군사 최종용도에 대한 별도 수출금지(공고2024년제46호 제1관)는 변경되지 않고 그대로 유지된다.",
+          "sourceIds": [
+            "src-techtimes",
+            "src-skillings"
+          ]
+        }
+      ],
+      "limitations": [
+        "상무부 공식 공고(2026년제59호) 원문은 직접 열람하지 못했다. mofcom.gov.cn의 관련 페이지는 m.mofcom.gov.cn으로 리디렉션됐는데 이 네트워크 환경에서 그 호스트의 DNS 해석이 막혀 있었고, 영문 관보(english.mofcom.gov.cn)의 목차 페이지 두 곳을 열람했지만 둘 다 2025년도 호수의 목차였을 뿐 2026년제59호 원문은 찾지 못했다. 이번 확인은 전부 업계 전문매체(스킬링스·벤치마크미네랄스·테크타임스·일렉트로닉스리스크브리프) 4곳과 무역정책 추적 데이터베이스(Global Trade Alert) 1곳의 상호 일치에 의존했다.",
+        "'일시중단'이 실제 수출 재개로 이어졌는지는 확인하지 못했다. CSIS의 관련 분석('2025년 중국의 미가공 갈륨 수출이 전년대비 94% 감소했고 2026년에도 회복되지 않았다')과 그 우회 열람 시도(web.archive.org)가 모두 이 네트워크 환경에서 접속 차단(403·호스트 차단)돼, 검색엔진 발췌로만 본 이 주장은 findings에 넣지 않고 한계로만 남긴다.",
+        "흑연(graphite) 관련 완화 조치가 같은 공고2026년제59호에 포함됐다는 서술은 테크타임스가 JBizNews를 재인용한 것으로, 1차 원문으로 재확인하지는 못했다.",
+        "연장 발효 시작일(11/28)은 테크타임스가 IBTimes를 인용해 적은 날짜이며, 상무부 공고 자체의 발효 조항 문구를 직접 대조하지는 못했다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "만료 사흘 전(11/24)에야 별도의 낮은 주목도 공고로 조용히 연장된 것으로 보여, 1년 전 미중 부산회담 이후 반복돼 온 '시한 직전 단계적 연장' 패턴(이번이 적어도 두 번째 — 11/9 10월조치 연장, 11/24 갈륨 등 조치 연장)이 이어진 것으로 풀이된다. 거의 같은 주에 발표된 두 개의 다른 연장(1/10 vs 1/27)이 한 조치처럼 뒤섞여 보도되는 경향도 함께 나타난 것으로 보인다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "상무부가 공고2026년제59호를 번복하거나 1/27 이전에 갈륨·게르마늄·안티몬에 대한 새로운 전면금지를 발표하면 이 판단은 뒤집힌다. 또한 중국 세관의 실제 대미 수출 통계(허가 건수·물량)가 연장 발표 이후에도 여전히 사실상 0에 가깝다는 것이 1차 자료로 확인되면, '중단=완화'로 읽는 것 자체가 틀렸다는 뜻이 된다 — 이번 조사로는 이 통계를 확인하지 못했다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "상무부 공고2026년제59호의 공식 원문과, 연장 발표 이후 실제 수출허가 발급 건수·물량 변화는 이번 조사에서 확인하지 못한 채 남아 있다. 11/9 연장(10월조치 6건, 1/10까지)과 11/24 연장(갈륨 등, 1/27까지)이 왜 하나로 묶이지 않고 따로 발표됐는지의 이유도 공개된 설명을 찾지 못했다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "2027-01-27 시한을 앞두고 상무부가 갈륨·게르마늄·안티몬 조치를 다시 연장하는지, 그리고 중국 세관의 실제 대미 수출 허가·물량 통계가 이 기간 회복됐는지 1차 자료로 확인할 수 있는가?",
+      "nextCheck": "2026-12-20",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "src-skillings",
+          "target": "https://www.skillings.net/china-extends-october-export-control-pause/",
+          "note": "Skillings Mining Review 원문 직접 열람(두 차례) — 2026-11-09 최초게시·2026-11-25 갱신판. 공고2025년제72호의 원 내용, 11/9(2026) 10월조치 연장(1/10까지)이 제72호를 포함하지 않는다는 서술, 11/24 공고2026년제59호가 제72호를 2027-01-27까지 연장했다는 서술, 발행일·매체명을 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-benchmark",
+          "target": "https://source.benchmarkminerals.com/article/china-extends-pause-on-rare-earth-and-battery-export-controls-until-2027",
+          "note": "Benchmark Source(Benchmark Mineral Intelligence) 원문 직접 열람(두 차례) — 2026-11-10 게시, Tony Alderson 작성. 11/9(2026)자 연장이 희토류·리튬이온배터리·흑연 음극재 3개 범주(2025년10월조치)만 다루며 갈륨·게르마늄·안티몬은 언급하지 않음을 확인, 발행일 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-techtimes",
+          "target": "https://www.techtimes.com/articles/331482/20261125/china-extends-gallium-germanium-antimony-export-ban-pause-january-27-licenses-still-required.htm",
+          "note": "Tech Times 원문 직접 열람 — 2026-11-25 게시(URL 날짜 포함). JBizNews·IBTimes·서울경제(흥싱신문 인용) 재인용으로 공고2026년제59호(11/23서명·11/24공표·11/28시행)가 갈륨·게르마늄·안티몬·초경질재료 중단 및 흑연 심사완화를 2027-01-27까지 연장했다는 서술, 허가요건·군사용수출금지 불변 서술 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-gta",
+          "target": "https://globaltradealert.org/intervention/150463-china-temporary-suspension-of-stricter-export-controls-on-certain-dual-use-items-to-the-us-november-2025",
+          "note": "Global Trade Alert 개입(intervention) 150463번 항목 원문 직접 열람 — 시행일 2025-11-09, 철회(예정)일 2027-01-27로 기재, '아직 철회되지 않음' 상태 확인. 'US-China trade truce' 스레드에서 10월조치 6건과는 별개 항목으로 분류됨을 확인(로그인 필요한 상세설명 제외)"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-ersb",
+          "target": "https://electronicsriskbrief.substack.com/p/flash-china-extends-the-gallium-germanium",
+          "note": "Electronics Risk Brief(Substack, Susanna Besate) 원문 직접 열람(두 차례, 본문 일부 유료장벽) — 2026-11-26 게시. 공고2026년제59호(11/24공표, 11/28시행 추정)가 갈륨·게르마늄·안티몬·초경질재료 수출중단을 2027-01-27까지 연장했다는 서술과 게시일 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://english.mofcom.gov.cn/Policies/Gazette/art/2026/art_bb7542aa475c45bda8e6e6967e1dd69f.html",
+          "note": "상무부 영문 관보 1차 원문 탐색 — 목차만 열람됐고 '상무부공고2025년제59호'(2026년이 아님) 등 2025년도 제76期 목차로 확인, 2026년제59호 원문은 찾지 못함"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://english.mofcom.gov.cn/Policies/Gazette/art/2026/art_e1f6699b330d4a989379648910eb5450.html",
+          "note": "상무부 영문 관보 1차 원문 추가 탐색 — 2026년 제06期 목차(공고86·87호, 2025년도 번호)만 확인됐고 역시 2026년제59호 원문은 찾지 못함"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.mofcom.gov.cn/article/zcfb/gg/",
+          "note": "상무부 공식 공고 목록 원문 직접 확인 시도 — 301 리디렉션 대상(m.mofcom.gov.cn)이 이 네트워크에서 DNS 해석 불가(ENOTFOUND)로 최종 접근 실패"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+          "note": "교차검증 추가 시도 — HTTP 403으로 접근 차단"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.csis.org/analysis/us-china-trade-truce-has-not-solved-gallium-problem",
+          "note": "반대근거(실제 수출재개 여부) 확인 시도 — HTTP 403으로 접근 차단. 검색엔진 발췌로 '2025년 중국 미가공갈륨 수출 전년대비94%감소, 2026년 미회복'이라는 CSIS 주장을 봤으나 원문 미확인으로 findings·sources에서 제외"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://web.archive.org/web/2026/https://www.csis.org/analysis/us-china-trade-truce-has-not-solved-gallium-problem",
+          "note": "CSIS 원문 우회 열람 시도 — 이 세션 환경에서 web.archive.org 접속 자체가 허용되지 않아 실패"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://sinolytics.de/global-business-news/blog/geopolitics/china-gallium-export-controls-business-impact/",
+          "note": "배경자료 직접 열람(scope: background) — 2025-07-24 게시(Sinolytics, Jost Wübbeke). 2023년8월 수출통제 이후 미국행 갈륨이 끊겼다는 배경은 확인했으나 2025-11 일시중단 이후 상황은 다루지 않는 시점의 글이라 findings에는 쓰지 않음"
+        },
+        {
+          "outcome": "opened",
+          "target": "중국 상무부 갈륨 게르마늄 안티몬 대미수출 일시중단/연장 공고번호·날짜 특정 (웹검색 다수회)",
+          "note": "공고2025년제72호(원조치)·공고2025년제55~62호 중 6건의 2027-01-10 연장(공고2026년11/9자)·갈륨등의 2027-01-27 연장(공고2026년제59호, 11/24공표)이 서로 다른 세 겹의 조치임을 구분하는 데 사용. 중국어·영어·한국어 검색 모두 2026-11-27 만료 이후의 직접적인 1차 공고 원문에는 도달하지 못함"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-skillings",
+          "name": "Skillings Mining Review, \"China Extends October Export Control Pause\"",
+          "url": "https://www.skillings.net/china-extends-october-export-control-pause/",
+          "publishedAt": "2026-11-25",
+          "kind": "업계 전문매체 보도(직접 열람, 2026-11-09 최초게시·11-25 갱신)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-29T00:09:00Z"
+        },
+        {
+          "id": "src-benchmark",
+          "name": "Benchmark Source (Benchmark Mineral Intelligence), \"China extends pause on rare earth and battery export controls until 2027\" (Tony Alderson)",
+          "url": "https://source.benchmarkminerals.com/article/china-extends-pause-on-rare-earth-and-battery-export-controls-until-2027",
+          "publishedAt": "2026-11-10",
+          "kind": "업계 전문매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-29T00:11:00Z"
+        },
+        {
+          "id": "src-techtimes",
+          "name": "Tech Times, \"China Extends Gallium, Germanium, Antimony Export Ban Pause to January 27; Licenses Still Required\"",
+          "url": "https://www.techtimes.com/articles/331482/20261125/china-extends-gallium-germanium-antimony-export-ban-pause-january-27-licenses-still-required.htm",
+          "publishedAt": "2026-11-25",
+          "kind": "매체 보도(직접 열람, JBizNews·IBTimes·서울경제 재인용 종합)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-29T00:14:00Z"
+        },
+        {
+          "id": "src-gta",
+          "name": "Global Trade Alert, Intervention 150463 (\"China: temporary suspension of stricter export controls on certain dual-use items to the US\", November 2025)",
+          "url": "https://globaltradealert.org/intervention/150463-china-temporary-suspension-of-stricter-export-controls-on-certain-dual-use-items-to-the-us-november-2025",
+          "publishedAt": "2026-11-29",
+          "kind": "민간 무역정책 추적 데이터베이스(상시 갱신 항목, 조회일 기준 상태값 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-29T00:08:00Z"
+        },
+        {
+          "id": "src-ersb",
+          "name": "Electronics Risk Brief (Substack, Susanna Besate), \"Flash: China extends the gallium, germanium and antimony pause to 27 January\"",
+          "url": "https://electronicsriskbrief.substack.com/p/flash-china-extends-the-gallium-germanium",
+          "publishedAt": "2026-11-26",
+          "kind": "전문 뉴스레터(직접 열람, 본문 일부 유료장벽)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-29T00:15:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-09-30",
-      "checkedAt": "2026-09-30T00:49:44Z",
-      "status": "published",
-      "reportIds": [
-        "ai-datacenter-power-review-2026-09-30"
-      ],
-      "reason": "이날 두 번째(오전 09:45 KST 시작) 실행. 앞선 6회 연속 실패(9/28 세 차례, 9/29 두 차례, 9/30 오전 첫 실행)의 원인이던 WebFetch EGRESS_BLOCKED가 이번에는 재현되지 않아(reuters.com 1건만 차단, 그 외 한국 언론·법무법인·KDI 등 10곳 정상 열람) 'AI 데이터센터 전력 공급 병목'을 실제로 검증해 새 autonomous 보고서(ai-datacenter-power-review-2026-09-30)를 게시했다. 2개 이상 독립 매체(당진신문·이투데이의 국정감사 자료, 한국일보의 자체 취재, 한국데이터경제신문의 별도 집계) 및 반대근거 1회(한국일보 '고객 준비 중' 88.1%, 단비뉴스 팩트체크) 요건을 충족했다."
-    },
     {
       "date": "2026-10-01",
       "checkedAt": "2026-10-01T00:16:00Z",
@@ -18611,6 +18813,15 @@ const RESEARCH_DATA = {
         "agentic-cyberattack-autonomy-gap-2026-11-28"
       ],
       "reason": "12개 분야 중 'AI / 디지털 기술'(ai-work)이 2026-11-16(fireworks-ai-breach-cascade) 이후 자동조사 12건 중 한 번도 선정되지 않아 12일간 가장 오래 비어있었다. 오늘(11/28) 일간 브리핑의 AI/디지털기술 섹션이 스위스 국가사이버보안센터(NCSC/BACS)의 'AI 에이전트가 기반시설 운영사 2곳을 실제 침해' 발표를 다루며 '에이전트형 공격 프레임워크'라는 용어만 쓰고 그것이 구체적으로 무엇을 자동화하는지, 그리고 '자율적 AI 공격'이라는 설명이 2025년 11월 Anthropic의 유사 주장 때처럼 과장일 가능성은 없는지를 설명하지 않아 이 질문으로 검증했다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-11-27 22:57 UTC 기준)에는 ai-work 관련 요청이 있었으나 내용이 'AI 도입이 실제 업무성과로 이어지는가'라는 별개의 일반 질문(2026-10-10 보고서에서 이미 다룬 주제)이라 처리 대상으로 선택하지 않고, 오늘 브리핑에서 직접 이 질문을 골랐다."
+    },
+    {
+      "date": "2026-11-29",
+      "checkedAt": "2026-11-29T00:20:00Z",
+      "status": "published",
+      "reportIds": [
+        "china-gallium-suspension-extension-2026-11-29"
+      ],
+      "reason": "12개 분야 중 '에너지 / 기후 / 자원'(energy-grid-review)이 2026-11-17 이후 자동조사에서 한 번도 선정되지 않아 12일간 가장 오래 비어있었다. 11/28·11/29 일간 브리핑이 이틀 연속 '中 상무부의 갈륨·게르마늄·안티몬 대미수출 일시중단 조치 만료일(11/27)이 지났지만 연장·종료 여부를 찾지 못했다'고 적어 이 질문으로 검증했다. 업계 전문매체 4곳(Skillings·Benchmark Source·Tech Times·Electronics Risk Brief)과 무역정책 추적 데이터베이스(Global Trade Alert) 1곳을 직접 열람해 대조한 결과, 상무부가 11/23 서명·11/24 공표한 공고2026년제59호로 이 중단을 2027-01-27까지 연장했음을 확인했다. 동시에 11/9에 발표된 '2027-01-10까지 연장'은 2025년10월 발표된 별도의 6개 조치(희토류·리튬이온배터리·흑연 음극재)를 가리키는 다른 조치로, 두 연장이 혼동되기 쉬운 구조임을 확인했다. 검색·원문열기 합계 약 34회(opened 28·failed 6: mofcom.gov.cn 리디렉션 대상 DNS차단, S&P Global·CSIS 403, web.archive.org 접속차단) 사용 — 30회 예산을 소폭 넘겼다. 상무부 공고2026년제59호의 1차 원문과, 연장 발표 이후 실제 수출허가·물량 통계는 접근이 막혀 확인하지 못해 한계로 남겼다."
     }
   ]
 };
