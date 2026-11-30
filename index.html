@@ -3677,7 +3677,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "18a314556964701953ae28d2b815b37c46cb9a4d81173c18dff072f57e3bae4d",
+  "registryHash": "bcabc6bb427ac57ad7b03fad2b6fad04930d3f8890844343c205933e27f9dbea",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -18280,18 +18280,240 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-11-29T00:15:00Z"
         }
       ]
+    },
+    {
+      "id": "gxo-humanoid-efficiency-vs-roi-gap-2026-11-30",
+      "ruleId": "industry-mobility",
+      "topic": "산업 / 모빌리티 / 로봇",
+      "question": "GXO가 Apptronik 휴머노이드 로봇 아폴로(Apollo)의 키팅(kitting) 작업 '효율 96%'를 내세우는 동시에 자사 CEO는 '휴머노이드 45개 파일럿에서 아직 ROI를 못 냈다'고 밝혔다 — 이 두 수치는 같은 것을 재는가, 서로 다른 것을 재는가?",
+      "basis": "12개 분야 중 '산업 / 모빌리티 / 로봇'(industry-mobility)이 2026-11-18(eu-small-series-cap-cybercab-giga-berlin) 이후 자동조사 11건 중 한 번도 선정되지 않아 12일간 가장 오래 비어있었다. 11/27·11/28 일간 브리핑이 이틀 연속 물류·제조 현장의 휴머노이드 로봇 소식(Nuro 로보택시, GXO-Apptronik 파트너십 확대, 볼보 휴머노이드 훈련, 소프트뱅크의 RAI 인수)을 전하면서도, GXO가 밝힌 '키팅 효율 96%' 같은 수치가 정확히 무엇을 재는 것인지, 그리고 그 수치가 전체 투자회수(ROI)로 이어졌는지는 설명하지 않아 이 질문으로 검증했다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-11-29 20:55 UTC 기준)에는 이 ruleId(industry-mobility)와 일치하는 요청이 없어(큐에 쌓인 것은 ai-work·ai-infrastructure·energy-geopolitics 3개 ruleId뿐) 일간 브리핑에서 직접 질문을 골랐다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-11-30",
+      "scope": "current",
+      "summary": "GXO·Apptronik의 휴머노이드 로봇 아폴로(Apollo)가 물류창고 키팅 작업에서 '사람 기준 96% 효율'을 냈다는 발표(2026-11-27 보도)와, 같은 해 8월 GXO CEO가 실적발표에서 '45개 휴머노이드 파일럿에서 아직 ROI를 달성하지 못했다'고 밝힌 발언을 비교했다. 공식 GXO-Apptronik 양해각서(2026-11-13)와 업계 분석(가트너, Logistics Viewpoints)을 대조해 두 수치가 서로 다른 단계(과업 단위 효율 vs 전체 재무 ROI)를 재고 있는지, 홍보성 발표와 재무적으로 공개된 실제 진행 단계 사이에 간극이 있는지를 확인했다.",
+      "learning": [
+        {
+          "title": "'효율(efficiency)'과 'ROI'는 서로 다른 것을 잰다",
+          "text": "'효율 96%'는 로봇이 특정 작업(키팅) 하나를 사람과 비슷한 수준으로 해냈는지를 보는 과업 단위 지표다. 반면 'ROI(투자대비수익)'는 로봇 구매·유지보수·통합 비용 전체를 실제 절감된 인건비·처리량 증가와 비교하는 재무 지표다. 같은 회사가 한쪽에서는 과업 단위 효율 수치를 홍보하고 다른 쪽(실적발표)에서는 재무 단위 ROI가 아직 없다고 말하는 것은 모순이 아니라 서로 다른 층위의 숫자를 말하는 것일 수 있다.",
+          "sourceIds": [
+            "src-robotreport-2027",
+            "src-freightwaves"
+          ]
+        },
+        {
+          "title": "'파일럿 건수'는 '생산 투입'이 아니다",
+          "text": "물류 자동화 도입은 보통 (1) 소규모 시범(pilot) → (2) 성과지표 충족 확인 → (3) 생산(production) 투입의 단계를 거친다. GXO는 45건의 휴머노이드 파일럿을 운영했지만 2026년 기준 생산단계에 투입된 휴머노이드는 0대였다. 기업이 발표하는 '파일럿 수'나 '로봇 대수'만으로는 그 로봇이 실제로 창고의 상시 운영을 대체하고 있는지 알 수 없다.",
+          "sourceIds": [
+            "src-freightwaves",
+            "src-beri"
+          ]
+        },
+        {
+          "title": "업계는 '휴머노이드'와 '다목적형(polyfunctional) 로봇'을 구분해서 본다",
+          "text": "가트너 등 업계 분석기관은 사람 모양을 한 '휴머노이드' 로봇과, 바퀴·텔레스코픽 암처럼 사람 형태를 따르지 않는 '다목적형' 로봇을 구분한다. 분석기관들은 현재로서는 다목적형 로봇이 처리량 대비 비용(throughput-per-dollar)에서 더 유리하다고 보며, 이는 '휴머노이드'라는 형태 자체가 물류창고의 핵심 과제는 아니라는 뜻이다.",
+          "sourceIds": [
+            "src-robotics247-gartner"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "Apptronik 공동창업자·CEO 제프 카르데나스(Jeff Cardenas)는 투자사 RoboStrategy와의 인터뷰에서 자사 휴머노이드 로봇 아폴로(Apollo)가 키팅(kitting, 물류 조립·포장) 작업에서 '사람 기준(human benchmark)'과 비교해 96% 효율을 보였다고 밝혔다. 몇 건의 테스트로 측정됐는지, '사람 기준'을 어떻게 정의했는지는 공개되지 않았다.",
+          "sourceIds": [
+            "src-robotreport-2027"
+          ]
+        },
+        {
+          "text": "GXO와 Apptronik이 2026-11-13(보도 기준) 발표한 정식 양해각서(LOI)에는 효율·처리량 수치가 전혀 포함되지 않았다. 최대 1,000대까지의 전세계 배치 확대는 '합의된 생산성·안전·운영 핵심성과지표(KPI)를 충족할 경우에만' 진행하는 조건부이며, 북미 내 첫 배치도 2027년 하반기로 예정돼 있다.",
+          "sourceIds": [
+            "src-robotics247-loi"
+          ]
+        },
+        {
+          "text": "GXO CEO 패트릭 켈러허(Patrick Kelleher)는 2026-08-05 2분기 실적발표 콘퍼런스콜에서 '현재까지 휴머노이드 파일럿을 45건 진행했다'면서도 '아직 휴머노이드에서 ROI를 달성하지 못했다', 'ROI까지는 몇 년 더 걸릴 것'이라고 말했다.",
+          "sourceIds": [
+            "src-freightwaves"
+          ]
+        },
+        {
+          "text": "ROI 미달성을 인정한 지 두 달여 뒤인 2026년 10월, GXO는 애질리티 로보틱스(Agility Robotics)의 휴머노이드 '디지트(Digit)'를 노스캐롤라이나 스테이츠빌·테네시 리뱐 2개 거점에 로봇서비스형(RaaS) 계약으로 추가 배치한다고 발표했다. 투자 규모·손익분기 시점은 공개되지 않았다.",
+          "sourceIds": [
+            "src-beri"
+          ]
+        },
+        {
+          "text": "업계 분석매체 Logistics Viewpoints(2026-10-19)는 GXO의 애질리티 디지트 배치에서 공개된 수치가 '토트 10만개 이상 이동, 가동시간 6만5,000시간 이상' 같은 활동량 지표뿐이며, 실제 ROI를 좌우하는 가동률·인력감독 필요성·유지보수비·통합비용은 따로 평가돼야 한다고 지적하며 '휴머노이드 로보틱스의 경제성은 아직 증명되지 않았다'고 결론 내렸다.",
+          "sourceIds": [
+            "src-logisticsviewpoints"
+          ]
+        },
+        {
+          "text": "가트너는 2026-01 보도자료(업계매체 재인용 기준)에서 2028년까지 실험 단계를 넘어 개념증명(PoC)을 진행할 기업이 100개 미만, 실제 생산단계까지 도달할 기업은 20개 미만일 것으로 예측했다. 이유로 기술 미성숙, 다목적형(polyfunctional) 로봇 대비 높은 비용과 낮은 처리량·가동률, 통합 복잡성, 배터리 등 에너지 제약을 들었다.",
+          "sourceIds": [
+            "src-robotics247-gartner"
+          ]
+        }
+      ],
+      "limitations": [
+        "96% 수치는 Apptronik 측(카르데나스)이 인터뷰에서 밝힌 자체 발표치로, GXO와의 공식 공동 발표문(2026-11-13 LOI)에는 포함되지 않았다. 측정 표본 수, '사람 기준'의 정의, 독립 검증 여부는 2차 보도(The Robot Report, 2026-11-27)로만 확인했고, 원 인터뷰(RoboStrategy) 자체에는 접근하지 못했다.",
+        "GXO의 2026년 2분기 실적발표 1차 자료(investors.gxo.com 공식 콘퍼런스콜 자료·transcript)는 이 네트워크 환경에서 접근이 막혔다(HTTP 403, 나스닥·모틀리풀 버전도 각각 503·404). 켈러허 CEO의 발언은 실적발표 당일(2026-08-05) 현장 취재한 FreightWaves의 직접인용 보도로만 확인했다.",
+        "애질리티 로보틱스가 제시한 'RaaS 월 8,500달러(연 약10만달러) vs 대체되는 인건비 연 약20만달러' 비교는 로봇 공급업체인 애질리티 자체의 투자자 자료 추정치로, GXO가 공식 확인한 수치가 아니어서 findings에는 넣지 않고 한계로만 남긴다.",
+        "반대근거·실패사례를 찾았으나 '취소된 휴머노이드 파일럿' 개별 사례는 확인하지 못했다. 아마존의 'Blue Jay' 로봇 중단 사례는 다관절 로봇팔로 휴머노이드가 아니다. 업계 전반의 신중론(가트너 전망, Logistics Viewpoints 분석)은 확인했지만, 특정 기업의 휴머노이드 파일럿이 실제로 철회된 사례는 이번 조사로 찾지 못했다.",
+        "가트너의 2026-01 보도자료 원문(gartner.com)은 접근이 막혀(403) 업계매체(Robotics247)의 재인용·애널리스트 직접인용으로만 확인했다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "GXO가 2026-11-13 Apptronik과 최대 1,000대 로봇 확대 양해각서를 발표하고 같은 달 애질리티 디지트를 2개 거점에 추가 배치하는 등 휴머노이드 관련 발표를 이어가고 있지만, 같은 해 8월 실적발표에서는 이미 '45개 파일럿에서 ROI 미달성', '올해 생산단계 투입 0대'라고 밝힌 상태였다. 홍보성 발표(효율 96%, 1,000대 확대 LOI)와 재무적으로 공개된 실제 진행 단계(파일럿 단계, ROI 없음) 사이에 시차와 간극이 있는 것으로 풀이된다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "GXO가 2027년 초 예정된 Apptronik·애질리티 로봇의 실제 생산단계 배치에서 구체적인 비용 대비 절감액·가동률 수치를 공개하거나, 2026년 안에 ROI를 달성했다고 번복하면 이 판단은 달라진다. 반대로 Apptronik이 '96% 효율'의 측정 표본·기준을 투명하게 공개해 독립적으로 재현 가능하다는 것이 확인되면, 이를 홍보 수치로 본 이번 판단도 재검토해야 한다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "Apptronik의 96% 수치가 몇 차례의 시험, 몇 개의 품목으로 측정됐는지와 '사람 기준'의 정의가 공개되지 않았다. GXO가 운영한 45건의 파일럿 중 몇 건이 Apptronik 아폴로였고 몇 건이 애질리티 디지트·Reflex Robotics였는지도 공개되지 않았다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "GXO·Apptronik·애질리티가 2027년 예정된 생산단계 배치에서 처음으로 비용 대비 절감액이나 가동률 같은 재무적 ROI 수치를 공개할 때, 그 수치는 2026년에 나온 '효율 96%'·'ROI 미달' 주장과 어떻게 비교되는가?",
+      "nextCheck": "2027-02-15",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "src-robotreport-2027",
+          "target": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
+          "note": "The Robot Report 원문 직접 열람(2026-11-27 게시) — Apptronik CEO 카르데나스의 RoboStrategy 인터뷰 인용(키팅 96% 효율 발언), GXO의 2027년 4대 자동화 분야, CEO 8월 실적발표 언급(요약 서술) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-beri",
+          "target": "https://www.beri.net/article/gxo-agility-digit-humanoid-expansion-statesville-lebanon-raas-no-roi-yet-45-pilots-warehouse-automation",
+          "note": "Beri.net(Rajesh Beri) 원문 직접 열람(2026-10-27 게시) — 켈러허 CEO의 8/5 실적발표 발언 재인용, 스테이츠빌·리뱐 디지트 추가 배치, 애질리티 RaaS 비용 추정치 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-freightwaves",
+          "target": "https://www.freightwaves.com/news/north-america-becomes-gxos-fastest-growing-market-in-q2-topping-782m",
+          "note": "FreightWaves 원문 직접 열람(2026-08-05 게시, 실적발표 당일 현장취재) — 켈러허 CEO의 '45개 파일럿', 'ROI 미달성', 'ROI까지 몇 년' 발언 직접인용 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-robotics247-loi",
+          "target": "https://www.robotics247.com/article/gxo-apptronik-scale-humanoid-robot-deployments-as-partnership-expands",
+          "note": "Robotics247 원문 직접 열람(2026-11-13 게시) — GXO-Apptronik 양해각서(LOI) 범위·조건부 1,000대 확대·2027년 하반기 북미 배치 일정, 효율 수치 미포함 확인, 켈러허·카르데나스 공식 인용 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-logisticsviewpoints",
+          "target": "https://logisticsviewpoints.com/2026/10/19/humanoid-robots-are-finally-entering-the-warehouse-can-they-deliver-real-roi/",
+          "note": "Logistics Viewpoints(Angeline Fernandes) 원문 직접 열람(2026-10-19 게시) — 디지트 활동량 지표(토트 10만개·가동 6만5,000시간), ROI 평가기준(가동률·감독·유지보수·통합비용), '경제성 미증명' 결론 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-robotics247-gartner",
+          "target": "https://www.robotics247.com/article/gartner-fewer-than-20-companies-will-scale-humanoids-for-manufacturing-and-supply-chain-by-2028",
+          "note": "Robotics247 원문 직접 열람(2026-01-23 게시) — 가트너 2026-01-21 보도자료 재인용, 2028년까지 PoC 100개 미만·생산단계 20개 미만 전망, 애널리스트(Tunca·Thomson) 직접인용, 다목적형 로봇 권고 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://investors.gxo.com/static-files/16196f3a-f852-4288-8ec0-b7148d2b448f",
+          "note": "GXO 투자자관계 1차 자료(실적발표 관련 첨부파일) 직접 열람 시도 — HTTP 403으로 접근 차단"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://nasdaq.com/articles/gxo-gxo-q2-2026-earnings-call-transcript",
+          "note": "나스닥(모틀리풀 제공) 2분기 실적발표 전문 녹취록 열람 시도 — HTTP 503으로 접근 차단"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.fool.com/earnings/call-transcripts/2026/08/05/gxo-logistics-gxo-q2-2026-earnings-call-transcript/",
+          "note": "모틀리풀 2분기 실적발표 전문 녹취록 직접 URL 추정 열람 시도 — HTTP 404로 페이지 없음"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.automate.org/robotics/industry-insights/gxo-plans-20-000-robots-in-2026-none-of-them-will-be-humanoids",
+          "note": "Automate.org 'GXO 2026년 로봇 2만대 계획, 휴머노이드는 0대' 기사 원문 열람 시도 — HTTP 403으로 접근 차단"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://technologymagazine.com/news/gartner-humanoid-robots-fail-to-meet-warehouse-needs",
+          "note": "Technology Magazine의 가트너 전망 재인용 기사 원문 열람 시도 — HTTP 403으로 접근 차단"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.gartner.com/en/newsroom/press-releases/2026-01-21-gartner-predicts-fewer-than-20-companies-will-scale-humanoid-robots-for-manufacturing-and-supply-chain-to-production-stage-by-2028",
+          "note": "가트너 공식 보도자료 1차 원문 열람 시도 — HTTP 403으로 접근 차단"
+        },
+        {
+          "outcome": "opened",
+          "target": "웹검색(다수회) — GXO·Apptronik 96% 효율 발언 원출처, GXO CEO 8월 실적발표 휴머노이드 ROI 발언, 물류 휴머노이드 파일럿 실패·취소 사례, 가트너 2026년 휴머노이드 전망 검색",
+          "note": "RoboStrategy 원 인터뷰(동영상/오디오)는 색인에서 찾지 못해 2차 보도(The Robot Report)로만 인용 확인. 휴머노이드 로봇의 '취소된 파일럿' 개별 사례는 검색으로도 확인하지 못해 한계로 남김(아마존 Blue Jay는 휴머노이드 아님을 확인 후 findings에서 제외)"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-robotreport-2027",
+          "name": "The Robot Report, \"GXO doubling down on robotics in 2027\"",
+          "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
+          "publishedAt": "2026-11-27",
+          "kind": "업계 전문매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-30T00:12:00Z"
+        },
+        {
+          "id": "src-beri",
+          "name": "Beri.net (Rajesh Beri), \"GXO CEO Says 45 Humanoid Pilots Have Not Hit ROI\"",
+          "url": "https://www.beri.net/article/gxo-agility-digit-humanoid-expansion-statesville-lebanon-raas-no-roi-yet-45-pilots-warehouse-automation",
+          "publishedAt": "2026-10-27",
+          "kind": "업계 뉴스레터/블로그 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-30T00:15:00Z"
+        },
+        {
+          "id": "src-freightwaves",
+          "name": "FreightWaves, \"North America becomes GXO's fastest-growing market in Q2, topping $782M\"",
+          "url": "https://www.freightwaves.com/news/north-america-becomes-gxos-fastest-growing-market-in-q2-topping-782m",
+          "publishedAt": "2026-08-05",
+          "kind": "업계 전문매체 실적발표 당일 현장취재 보도(직접 열람, CEO 발언 직접인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-30T00:22:00Z"
+        },
+        {
+          "id": "src-robotics247-loi",
+          "name": "Robotics247, \"GXO, Apptronik scale humanoid robot deployments as partnership expands\"",
+          "url": "https://www.robotics247.com/article/gxo-apptronik-scale-humanoid-robot-deployments-as-partnership-expands",
+          "publishedAt": "2026-11-13",
+          "kind": "업계 전문매체 보도(직접 열람, 공식 발표 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-30T00:18:00Z"
+        },
+        {
+          "id": "src-logisticsviewpoints",
+          "name": "Logistics Viewpoints (Angeline Fernandes), \"Humanoid Robots Are Finally Entering the Warehouse. Can They Deliver Real ROI?\"",
+          "url": "https://logisticsviewpoints.com/2026/10/19/humanoid-robots-are-finally-entering-the-warehouse-can-they-deliver-real-roi/",
+          "publishedAt": "2026-10-19",
+          "kind": "업계 분석매체 칼럼(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-30T00:28:00Z"
+        },
+        {
+          "id": "src-robotics247-gartner",
+          "name": "Robotics247, \"Gartner: Fewer than 20 companies will scale humanoids for manufacturing and supply chain by 2028\"",
+          "url": "https://www.robotics247.com/article/gartner-fewer-than-20-companies-will-scale-humanoids-for-manufacturing-and-supply-chain-by-2028",
+          "publishedAt": "2026-01-23",
+          "kind": "업계 전문매체 보도(직접 열람, Gartner 보도자료 재인용·애널리스트 직접인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-11-30T00:35:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-01",
-      "checkedAt": "2026-10-01T00:16:00Z",
-      "status": "published",
-      "reportIds": [
-        "ai-memory-shortage-review-2026-10-01"
-      ],
-      "reason": "이날 첫(오전) 실행. 조사대기.json에 9/24부터 매일 재등록된 ai-infrastructure 질문을 선택해 마이크론 FY26 4분기 실적(GAAP 매출총이익률 86.8%)과 트렌드포스 4분기 메모리 가격 전망(D램 10~15%·낸드 15~20% 상승)을 1차 자료로 직접 열람했다. CSIS 분석으로 '구조적 부족' 설명을, SK하이닉스 4월 컨퍼런스콜 보도로 공급사측 입장을, 마이클 버리의 약세 베팅(중국 CXMT 증설 근거)으로 반대 근거를 각각 확인해 autonomous 보고서를 게시했다."
-    },
     {
       "date": "2026-10-02",
       "checkedAt": "2026-10-02T00:30:00Z",
@@ -18822,6 +19044,15 @@ const RESEARCH_DATA = {
         "china-gallium-suspension-extension-2026-11-29"
       ],
       "reason": "12개 분야 중 '에너지 / 기후 / 자원'(energy-grid-review)이 2026-11-17 이후 자동조사에서 한 번도 선정되지 않아 12일간 가장 오래 비어있었다. 11/28·11/29 일간 브리핑이 이틀 연속 '中 상무부의 갈륨·게르마늄·안티몬 대미수출 일시중단 조치 만료일(11/27)이 지났지만 연장·종료 여부를 찾지 못했다'고 적어 이 질문으로 검증했다. 업계 전문매체 4곳(Skillings·Benchmark Source·Tech Times·Electronics Risk Brief)과 무역정책 추적 데이터베이스(Global Trade Alert) 1곳을 직접 열람해 대조한 결과, 상무부가 11/23 서명·11/24 공표한 공고2026년제59호로 이 중단을 2027-01-27까지 연장했음을 확인했다. 동시에 11/9에 발표된 '2027-01-10까지 연장'은 2025년10월 발표된 별도의 6개 조치(희토류·리튬이온배터리·흑연 음극재)를 가리키는 다른 조치로, 두 연장이 혼동되기 쉬운 구조임을 확인했다. 검색·원문열기 합계 약 34회(opened 28·failed 6: mofcom.gov.cn 리디렉션 대상 DNS차단, S&P Global·CSIS 403, web.archive.org 접속차단) 사용 — 30회 예산을 소폭 넘겼다. 상무부 공고2026년제59호의 1차 원문과, 연장 발표 이후 실제 수출허가·물량 통계는 접근이 막혀 확인하지 못해 한계로 남겼다."
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-30T00:40:00Z",
+      "status": "published",
+      "reportIds": [
+        "gxo-humanoid-efficiency-vs-roi-gap-2026-11-30"
+      ],
+      "reason": "12개 분야 중 '산업 / 모빌리티 / 로봇'(industry-mobility)이 2026-11-18(eu-small-series-cap-cybercab-giga-berlin) 이후 자동조사 11건 중 한 번도 선정되지 않아 12일간 가장 오래 비어있었다. 11/27·11/28 일간 브리핑이 이틀 연속 물류·제조 휴머노이드 로봇 소식(GXO-Apptronik 파트너십, 볼보 휴머노이드 훈련, 소프트뱅크의 RAI 인수 등)을 전했지만 'GXO가 밝힌 키팅 효율 96%' 수치가 무엇을 재는지, 전체 ROI로 이어졌는지는 설명하지 않아 이 질문으로 검증했다. 공식 GXO-Apptronik LOI(2026-11-13)에는 효율 수치가 없고, 96%는 Apptronik CEO의 별도 인터뷰 발언임을 확인했으며, 같은 해 8/5 GXO 실적발표에서 CEO가 '45개 파일럿에서 ROI 미달성'을 직접 인정한 사실을 대조했다. 업계 분석(Logistics Viewpoints, 가트너)으로 반대근거·업계 전반의 신중론도 확인했다. 검색·원문열기 합계 18회(opened 7·failed 5·검색 다수) 사용. 가트너 1차 보도자료 원문과 GXO 실적발표 1차 콘퍼런스콜 자료는 접근이 막혀(403) 업계매체 재인용으로만 확인했고, 취소된 휴머노이드 파일럿의 개별 사례는 찾지 못해 한계로 남겼다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-11-29 20:55 UTC 기준)에는 이 ruleId(industry-mobility)와 일치하는 요청이 없어 일간 브리핑에서 직접 질문을 골랐다."
     }
   ]
 };
