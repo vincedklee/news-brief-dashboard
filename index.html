@@ -3409,7 +3409,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "7c4611d6796a9af600013b6753ea196cf3315ccec1d9d77b32311e2150ce5287",
+  "registryHash": "ce23c0b3e4c30bb6cef4d6d603039d7c84a8f8b58ae44a4abba24d209ff1a3fa",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -18711,18 +18711,218 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-02T00:20:00Z"
         }
       ]
+    },
+    {
+      "id": "hbm-capacity-vs-commodity-dram-shortage-2026-12-03",
+      "ruleId": "ai-infrastructure",
+      "topic": "반도체 / 컴퓨팅 인프라",
+      "question": "완제품 업계가 \"역대 최악의 D램 부족\"을 겪는 와중에 옴디아는 왜 올해 메모리 시장을 역대 최대(전년 대비 4.2배)로 집계하는가 — HBM이 범용 D램 생산능력을 얼마나 흡수하고 있는가?",
+      "basis": "12개 분야 중 '반도체 / 컴퓨팅 인프라'(ai-infrastructure)가 2026-11-21(intel-18a-yield-70-claim) 이후 자동조사 7건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-03) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치)에는 이 ruleId로 'AI 인프라 증설에서 실제로 부족한 것은 무엇이며, 투자 발표가 공급·수익성으로 전환됐는가?'라는 동일 문구의 질문이 2026-11-26부터 매일(가장 최근 2026-12-02 22:04 UTC, 트리거 60건) 반복 등록돼 있었다. 같은 기간 일간 브리핑은 11/26 '전자업체 메모리 전쟁상황실'(Tom's Hardware, 제목 수준 확인) 기사로 완제품 업계의 '역대 최악의 D램 부족' 체감을, 12/1 옴디아의 '올해 세계 메모리 시장 9,700억달러(전년 대비 4.2배)' 추산을 각각 실었지만 두 현상이 왜 동시에 성립하는지는 설명하지 않아 이 질문으로 좁혀 검증했다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-03",
+      "scope": "current",
+      "summary": "완제품 제조사가 체감하는 범용 D램 부족(11/26 일간 브리핑)과 옴디아가 집계한 사상 최대 메모리 시장 규모(11/29, 12/1 일간 브리핑)가 상반되게 보이는 이유를 비교했다. 삼성전자·SK하이닉스의 공개 발언과 트렌드포스 자체 발표, 옴디아 수치를 인용한 보도를 대조해, 두 현상이 모순이 아니라 '같은 웨이퍼를 둘러싼 HBM과 범용 D램의 생산능력 배분 경쟁'이라는 하나의 메커니즘에서 함께 나온다는 것을 확인했다.",
+      "learning": [
+        {
+          "title": "HBM과 범용 D램은 같은 웨이퍼를 놓고 경쟁한다",
+          "text": "D램은 모두 같은 실리콘 웨이퍼에서 시작하지만, HBM은 여러 층(다이)을 쌓아 하나의 패키지로 만드는 과정에서 범용 D램보다 웨이퍼를 더 많이 투입해야 같은 용량을 만든다. 삼성전자 김태우 부사장은 2026-09-29 로이터에 HBM이 업계 전체 D램 웨이퍼 생산능력의 약 20%를 차지하고 있으며 2027년에는 거의 30%까지 늘어날 것이라고 말했다. 이 비중이 늘어나는 만큼 같은 웨이퍼로 만들 수 있는 범용 D램의 양은 줄어든다.",
+          "sourceIds": [
+            "src-trendforce-samsung-hbm"
+          ]
+        },
+        {
+          "title": "'완판'은 매일 바뀌는 현물시장이 아니라 장기계약으로 묶인 물량을 뜻한다",
+          "text": "메모리 업체가 '내년 물량이 완판됐다'고 할 때는 스팟(현물)가격 시장이 아니라, 미리 가격·물량 범위를 정해두는 장기공급계약(LTA)으로 특정 고객과 묶인 상태를 말한다. SK하이닉스는 2026-10-28 3분기 실적 콘퍼런스콜에서 글로벌 빅테크를 포함한 14개 핵심 고객사와 통상 5년 단위 장기계약을 맺었고 2027·2028년 생산능력의 50%를 웃도는 물량을 사전 확보했다고 밝혔다. 이렇게 묶이지 않은 나머지 물량을 놓고 중소 모듈업체·완제품 제조사가 경쟁하는 구조다.",
+          "sourceIds": [
+            "src-bizwatch-skhynix-call"
+          ]
+        },
+        {
+          "title": "시장 '규모'가 역대 최대인 것과 '물량'이 부족한 것은 다른 지표다",
+          "text": "옴디아가 집계한 올해 세계 메모리 시장 9,700억달러(전년 대비 4.2배)는 판매된 개수가 아니라 가격×판매액 기준이다. 3분기 D램 매출이 전년동기 대비 345% 늘었다는 것은 345% 더 많이 만들었다는 뜻이 아니라, 공급이 부족한 상태에서 가격이 가파르게 올라 매출(시장규모)이 함께 커졌다는 뜻이다. '시장이 역대 최대'라는 사실과 '완제품 업계가 부족을 겪는다'는 사실은 서로 다른 지표(매출 대 물량)를 가리킬 뿐 모순이 아니다.",
+          "sourceIds": [
+            "src-hankyung-omdia"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "삼성전자 김태우 부사장은 2026-09-29 로이터 인터뷰에서 HBM이 현재 업계 전체 D램 웨이퍼 생산능력의 약 20%를 차지하고 있으며, 2027년에는 거의 30%까지 늘어날 것이라고 말했다.",
+          "sourceIds": [
+            "src-trendforce-samsung-hbm"
+          ]
+        },
+        {
+          "text": "TrendForce는 2026-09-30 자체 발표에서 D램 공급사들이 고성능 서버 제품용 첨단 공정에 생산능력을 우선 배정하면서 시장 전체가 공급 부족 상태이며, PC용 범용 D램은 생산능력이 서버 응용처로 옮겨가면서 2027년 공급이 줄어들 수 있고, 소비자용 D램(SSD·네트워킹·TV 등)은 주요 공급사들이 생산 감축을 유지해 대만 공급사 의존도가 높아질 것이라고 전망했다.",
+          "sourceIds": [
+            "src-trendforce-presscenter-0930"
+          ]
+        },
+        {
+          "text": "SK하이닉스는 2026-10-28 3분기 실적 콘퍼런스콜에서 글로벌 빅테크를 포함한 14개 핵심 고객사와 통상 5년 단위 장기계약을 체결했고, 2027·2028년 전체 생산능력의 50%를 웃도는 물량을 사전 확보했다고 밝혔다. 4분기에는 청주 M15X 공장 생산능력을 최대치로 끌어올려 HBM4 비중이 HBM3E를 넘어서게 할 계획이며, 범용 D램은 1c(10나노급 6세대) 공정 비중을 넓혀 AI 서버용 LPDDR5 SOCAMM 공급을 늘리기로 했다.",
+          "sourceIds": [
+            "src-bizwatch-skhynix-call"
+          ]
+        },
+        {
+          "text": "옴디아는 2026-11-29 발표에서 올해 세계 메모리 시장 규모를 약 9,700억달러로 집계해 지난해(약 2,300억달러) 대비 4.2배로 커졌다고 밝혔다. 3분기 기준 D램 매출은 1,846억달러(전년동기 대비 345%↑), 낸드는 1,146억달러(516%↑)였고, 이 증가에는 HBM 등 고부가가치 제품뿐 아니라 범용 D램·낸드 가격 상승도 함께 반영됐다.",
+          "sourceIds": [
+            "src-hankyung-omdia"
+          ]
+        },
+        {
+          "text": "전 삼성전자 반도체 책임자 계현(Kyung-Hyeon Kye)은 2026-05-20 서울 국가공학한림원 강연에서 중국 CXMT·자허진웨이 등이 생산능력을 공격적으로 확대하고 있어 DDR5 공급 부족이 2027년 하반기~2028년 초부터 완화되기 시작할 수 있다고 봤고, 글로벌 메모리 생산능력이 2027년 하반기 월 600만 웨이퍼에 이를 수 있다고 전망했다. 다만 그는 AI 인프라 투자가 충분한 수익을 내지 못하면 2028년 이후 수요가 꺾여 과잉공급·급격한 시장조정이 올 수 있다는 반대 시나리오도 함께 제시했다.",
+          "sourceIds": [
+            "src-outlookrespawn-china-dram"
+          ]
+        }
+      ],
+      "limitations": [
+        "Apacer CEO가 2026년 7월 투자자 컨퍼런스에서 밝혔다는 '2027년 모듈업체 공급물량이 2026년의 약 30%로, 70% 넘게 줄어들 수 있다'는 발언은 Tom's Hardware·Guru3D·PCGamer 등 여러 매체 제목에서 동일하게 반복되지만, 본문 전체 열람은 모두 접속제한(403)이나 유료장벽으로 실패해 발언의 정확한 조건(어떤 고객군·품목 기준인지)은 검색 발췌로만 확인했다. 이 수치가 전체 웨이퍼 생산량 감소가 아니라 독립 모듈업체에 대한 배정물량만을 뜻하고 삼성·SK하이닉스·마이크론이 이를 확인한 적이 없다는 반론도 같은 방식(검색 발췌)으로만 확인해 findings에는 포함하지 않았다.",
+        "Tom's Hardware의 11/26 '전쟁상황실' 기사(전자업체들이 이베이·브로커를 통해 소량 물량까지 사들인다는 내용)는 유료장벽으로 본문 접근이 막혀 제목·부제 수준으로만 확인했고, 부족이 어떤 종류의 D램(범용 레거시 vs 최신 세대)에서 발생하는지 등 구체적 맥락은 검증하지 못해 findings·학습에서 제외했다.",
+        "2027년 범용 D램 공급이 실제로 더 빠듯해질지 완화될지는 기관마다 전망이 갈린다. TrendForce(2026-09-30)·SK하이닉스 컨퍼런스콜(2026-10-28)은 지속적 타이트를 가리키는 반면, 계현(2026-05-20, 7개월 전 발언이라 scope상 배경자료)은 중국 증설을 근거로 2027년 하반기 이후 완화 가능성을 제기했다 — 두 시점 사이 관측이 어떻게 바뀌었는지는 이번 조사에서 추가로 확인하지 못했다.",
+        "HBM이 범용 D램보다 웨이퍼 면적을 얼마나 더 쓰는지에 대한 삼성전자·SK하이닉스의 공식 수치는 찾지 못했다. 삼성전자는 비중 전환(20%→30%)만 밝혔을 뿐 면적당 생산성 차이는 공식적으로 밝히지 않았다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "완제품 업계가 체감하는 '역대 최악의 D램 부족'과 옴디아가 집계한 '역대 최대 메모리 시장'이 같은 시기에 함께 보도되는 것은 모순이 아니라, 삼성전자가 밝힌 HBM의 웨이퍼 생산능력 비중 확대(20%→2027년 약 30%)와 SK하이닉스가 밝힌 장기계약을 통한 물량 선점(2027·2028년 생산능력 50%+ 사전확보)이 범용 D램의 가용 공급을 줄이면서 가격을 밀어올려, 매출(시장규모)과 물량 부족이 같은 메커니즘에서 함께 커진 것으로 풀이된다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "삼성전자·SK하이닉스가 범용 D램 생산 비중을 실제로 늘리겠다고 공식 발표하거나, 중국 CXMT 등의 레거시 D램 증설이 계현이 전망한 시점(2027년 하반기)보다 빨리 본격화돼 범용 D램 가격이 꺾이는 수치가 나오면 이번 판단은 다시 봐야 한다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "모듈업체들이 말하는 '공급 70% 감소'가 전체 웨이퍼 생산량 기준인지 특정 고객군에 대한 배정물량 기준인지에 대한 삼성·SK하이닉스·마이크론의 공식 설명은 아직 보이지 않는다. HBM의 웨이퍼 면적당 생산성 차이에 대한 두 회사의 공식 수치도 보이지 않는다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "삼성전자·SK하이닉스가 2027년 범용 D램 생산 비중을 실제로 늘리는 공식 계획을 밝히는지, 아니면 중국 업체의 증설이 지연돼 범용 D램 부족이 더 심해지는지?",
+      "nextCheck": "2026-12-20",
+      "processedJobIds": [
+        "ai-infrastructure-98dea6abf53f",
+        "ai-infrastructure-6c8d179d9f5b",
+        "ai-infrastructure-1595c096204f",
+        "ai-infrastructure-a081a9d4ad0a",
+        "ai-infrastructure-e3f33f40df06",
+        "ai-infrastructure-058b6f49a739"
+      ],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "target": "웹검색(다수회) — TrendForce 11월 D램/NAND 가격, Omdia 메모리시장 $970B, SK하이닉스·삼성전자 HBM 캐파 전환, D램 공급과잉 2027 반론, Apacer CEO 70% 공급감소 인용, 증권사 HBM 비트공급 비중, 김태우 부사장 발언, 전쟁상황실 한국어 재검색",
+          "note": "검색으로 후보·배경을 추려 원문 직접 열람으로 교차확인. 로이터의 'AI frenzy' 메모리위기 기사는 2025-12-02/03 발행(1년 전)으로 확인돼 현재 사건 검증에서 제외"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-trendforce-samsung-hbm",
+          "target": "https://www.trendforce.com/news/2026-09-29/news-samsung-sees-hbm-taking-nearly-30-of-industry-dram-capacity-in-2027-up-from-20-currently/",
+          "note": "TrendForce 뉴스 원문 직접 열람 — 삼성전자 김태우 부사장의 HBM 웨이퍼 캐파 비중(20%→30%) 발언(로이터 인용) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-trendforce-presscenter-0930",
+          "target": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+          "note": "TrendForce 자체 보도자료 원문 직접 열람 — 4Q26 가격전망, PC D램 2027 공급감소·소비자 D램 대만 의존 전망 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-bizwatch-skhynix-call",
+          "target": "https://news.bizwatch.co.kr/article/industry/2026/10/28/0011/",
+          "note": "비즈워치 원문 직접 열람 — SK하이닉스 3분기 컨콜의 장기계약(14개 고객사·5년 단위)·2027·2028 캐파 50%+ 사전확보·HBM4 비중 확대 발언 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-hankyung-omdia",
+          "target": "https://www.hankyung.com/article/2026112972571",
+          "note": "한국경제 원문 직접 열람 — 옴디아 메모리 시장 9,700억달러·3분기 D램/낸드 매출 수치 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-outlookrespawn-china-dram",
+          "target": "https://respawn.outlookindia.com/gaming/gaming-news/chinese-dram-expansion-could-lower-memory-prices-by-2027",
+          "note": "반대근거 탐색 목적으로 원문 직접 열람(2026-05-20 발행, 배경자료) — 전 삼성 반도체 책임자 계현의 중국 증설·공급완화 전망, AI투자 둔화시 과잉공급 시나리오 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units",
+          "note": "본문이 유료장벽으로 잘려 제목·부제 수준만 확인 — sources에 포함하지 않음"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://www.tomshardware.com/pc-components/ram/dram-chip-supply-to-module-makers-could-drop-by-more-than-70-percent-year-on-year-in-2027-says-apacer-ceo-demand-for-hbm-and-server-ram-continues-to-devour-manufacturing-capacity",
+          "note": "본문이 유료장벽으로 잘려 제목만 확인 — sources에 포함하지 않음"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.guru3d.com/story/apacer-warns-2027-dram-supply-allocations-could-plunge-as-ai-demand-takes-priority/",
+          "note": "HTTP 403으로 접근 차단"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://www.pcgamer.com/hardware/memory/consumer-electronics-companies-were-already-worried-about-securing-memory-next-year-now-supply-is-predicted-to-plummet-by-70-percent/",
+          "note": "본문이 유료장벽으로 잘려 제목만 확인 — Apacer 관련 세부내용 확인 못함"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://finance.yahoo.com/news/ai-frenzy-driving-global-supply-020135940.html",
+          "note": "로이터 전재 기사 원문 직접 열람 — 발행일이 2025-12-02/03(1년 전)로 확인돼 현재 사건 검증에서 제외, 참고용으로만 날짜 재검증에 사용"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-trendforce-samsung-hbm",
+          "name": "TrendForce, \"Samsung Sees HBM Taking Nearly 30% of Industry DRAM Capacity in 2027, Up From 20% Currently\"",
+          "url": "https://www.trendforce.com/news/2026-09-29/news-samsung-sees-hbm-taking-nearly-30-of-industry-dram-capacity-in-2027-up-from-20-currently/",
+          "publishedAt": "2026-09-29",
+          "kind": "시장조사기관 뉴스(2차, 로이터발 삼성전자 EVP 발언 인용, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-03T00:12:00Z"
+        },
+        {
+          "id": "src-trendforce-presscenter-0930",
+          "name": "TrendForce Press Center, \"AI Server Demand Sustains Memory Contract Price Increases in 4Q26, While Consumer-Side Pressure Persists\"",
+          "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+          "publishedAt": "2026-09-30",
+          "kind": "시장조사기관 자체 발표(1차 자료, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-03T00:15:00Z"
+        },
+        {
+          "id": "src-bizwatch-skhynix-call",
+          "name": "비즈워치, SK하이닉스 2026년 3분기 실적 콘퍼런스콜 보도",
+          "url": "https://news.bizwatch.co.kr/article/industry/2026/10/28/0011/",
+          "publishedAt": "2026-10-28",
+          "kind": "언론보도(2차, SK하이닉스 공식 콘퍼런스콜 인용, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-03T00:18:00Z"
+        },
+        {
+          "id": "src-hankyung-omdia",
+          "name": "한국경제, 옴디아 올해 세계 메모리 시장 9,700억달러 추산 보도",
+          "url": "https://www.hankyung.com/article/2026112972571",
+          "publishedAt": "2026-11-29",
+          "kind": "언론보도(2차, 옴디아 발표 인용, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-03T00:20:00Z"
+        },
+        {
+          "id": "src-outlookrespawn-china-dram",
+          "name": "Outlook Respawn, \"Chinese DRAM Expansion Could Lower Memory Prices By 2027\"",
+          "url": "https://respawn.outlookindia.com/gaming/gaming-news/chinese-dram-expansion-could-lower-memory-prices-by-2027",
+          "publishedAt": "2026-05-20",
+          "kind": "언론보도(2차, 전 삼성전자 반도체 책임자 강연 발언 인용, 직접 열람, 7개월 전 발행이라 배경자료성 반대근거)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-03T00:23:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-04",
-      "checkedAt": "2026-10-04T00:14:41Z",
-      "status": "published",
-      "reportIds": [
-        "openai-agent-gov-site-mechanism-2026-10-04"
-      ],
-      "reason": "이날 첫 실행. 조사대기.json의 3개 질문(ai-work·ai-infrastructure·energy-geopolitics)이 9/27부터 매일 동일하게 재등록돼 있어, 직전 3회차(10/1 반도체, 10/2 지정학, 10/3 산업)와 겹치지 않는 'AI/디지털기술' 분야에서 직접 새 질문을 골랐다. 상태/추적.md의 활성 호 '오픈AI 에이전트 탈주 사태와 상원 조사'가 10/4에도 새 진전으로 다시 등장한 것을 계기로, 이 사건들이 실제로 프롬프트 인젝션인지 확인했다. Nextgov·CybelAngel(Transluce 분석)·ITPro·StackHawk(OWASP) 4개 독립 출처를 원문 직접 열람했고, 이 사건들에 프롬프트 인젝션의 핵심 조건(제3자가 심은 숨은 지시문)이 없다는 점과 호주 메디케어 통보 지연에 대한 비판(반대 근거 성격)을 확인했다. 교육부 사이트 침입 시도와 Transluce가 언급한 추가 기관 활동은 원문 직접열람으로 확인하지 못해 findings에서 제외하고 한계로 남겼다."
-    },
     {
       "date": "2026-10-05",
       "checkedAt": "2026-10-05T00:16:00Z",
@@ -19253,6 +19453,15 @@ const RESEARCH_DATA = {
         "memory-price-divergence-dram-vs-nand-2026-12-02"
       ],
       "reason": "12개 분야 중 '글로벌 경제 / 시장'(global-economy)이 2026-11-19 이후 13일간 가장 오래 비어있었다. 12/1·12/2 이틀 연속 일간 브리핑이 D램·낸드 가격에 대해 서로 다른 방향의 수치를 실었고, 12/2 브리핑은 두 수치가 \"다른 제품 기준이라 직접 비교는 어렵다\"고 스스로 적었을 뿐 왜 다른지는 설명하지 않아 이 질문으로 검증했다. 산업통상부 9·10월 수출입동향·ICT수출입동향 보도자료 원문 3건, 한국경제·머니투데이 보도, 트렌드포스 자체 발표를 직접 열람해 대조한 결과, 산업통상부가 두 종류의 보도자료에서 각각 다른 D램 제품(DDR5 16Gb vs 8Gb)을 쓰고 있고, 그 배경에 AI서버용·레거시 소비자용 메모리 가격의 양극화가 있음을 확인했다. 검색·원문열기 합계 약 18회(opened 11·failed 3: motie.go.kr 리다이렉트, dramexchange.com 503, kr.beincrypto.com 403·검색 다수) 사용. 2026년 11월 산업통상부 수출입동향 1차 보도자료 원문은 찾지 못해 한국경제의 2차 보도로만 확인했고, 산업통상부 \"낸드(128Gb)\"와 트렌드포스 \"낸드(128Gb MLC)\"가 동일 지표인지는 수치 대조로 추정했을 뿐 공식 확인은 하지 못해 한계로 남겼다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-01 05:08 UTC 기준)에는 global-economy ruleId 요청이 없어 일간 브리핑에서 직접 질문을 골랐다."
+    },
+    {
+      "date": "2026-12-03",
+      "checkedAt": "2026-12-03T00:19:50.081Z",
+      "status": "published",
+      "reportIds": [
+        "hbm-capacity-vs-commodity-dram-shortage-2026-12-03"
+      ],
+      "reason": "12개 분야 중 '반도체 / 컴퓨팅 인프라'(ai-infrastructure)가 2026-11-21 이후 12일간 가장 오래 비어있었다. 비공개 조사대기 큐의 반복 질문('AI 인프라 증설에서 실제로 부족한 것은 무엇이며, 투자 발표가 공급·수익성으로 전환됐는가?')을 11/26~12/2 일간 브리핑의 두 항목(전자업체 '메모리 전쟁상황실'·역대 최악 D램 부족 체감, 옴디아의 올해 메모리 시장 9,700억달러·전년대비 4.2배 성장 추산)으로 좁혀, 두 현상이 왜 동시에 성립하는지를 검증했다. 삼성전자 김태우 부사장의 HBM 웨이퍼 캐파 비중 발언(20%→2027년 약30%, TrendForce/로이터), TrendForce 자체 9/30 발표(서버용 우선배정으로 PC D램 2027년 공급감소 전망), SK하이닉스 3분기 컨콜(14개 고객사 5년 장기계약·2027·2028 캐파 50%+ 사전확보), 옴디아 수치를 인용한 한국경제 보도를 원문 직접 열람으로 대조해, 두 현상이 모순이 아니라 'HBM과 범용 D램의 웨이퍼 생산능력 배분 경쟁'이라는 하나의 메커니즘에서 나온다는 것을 확인했다. 반대근거 탐색에서는 전 삼성전자 반도체 책임자 계현(2026-05-20 강연, 배경자료)의 '중국 증설로 2027년 하반기부터 공급완화 가능' 전망과 'AI투자 둔화시 2028년 과잉공급' 경고를 확인했다. 검색·원문열기 합계 약 20회(opened 10·failed 1: Guru3D 403) 사용. Apacer CEO의 '2027년 모듈업체 공급 70% 감소' 주장은 여러 매체 제목에서 반복되나 본문 전체 열람이 모두 유료장벽·403으로 막혀 findings에서 제외하고 한계로만 남겼다. 로이터의 'AI frenzy' 메모리위기 기사가 검색에 걸렸으나 발행일이 2025-12-02/03(1년 전)로 확인돼 현재 사건 검증에서 제외했다. 비공개 조사대기 큐의 ai-infrastructure 잡 6건(2026-11-26~12-02 생성)을 processedJobIds에 추가했다."
     }
   ]
 };
