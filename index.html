@@ -3153,7 +3153,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "ce23c0b3e4c30bb6cef4d6d603039d7c84a8f8b58ae44a4abba24d209ff1a3fa",
+  "registryHash": "4e3e152ac111fd181aa82e83c632da58799e328adad298488baa6bb7f1cca00e",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -18664,18 +18664,199 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-03T00:23:00Z"
         }
       ]
+    },
+    {
+      "id": "sk-hynix-dalian-veu-to-license-mechanism-2026-12-04",
+      "ruleId": "korea-industry-sk",
+      "topic": "한국 산업 / 정책 / SK",
+      "question": "美 상무부는 왜 SK하이닉스 다롄공장의 기존 장비는 통과시키면서 증설용 장비는 막는가 — 2025년 VEU 취소가 만든 허가 체계는 무엇인가?",
+      "basis": "12개 분야 중 '한국 산업 / 정책 / SK'(korea-industry-sk)가 2026-11-22(son-sk-hynix-trillion-bid-feasibility) 이후 자동조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-04) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-03 21:50 UTC 기준)에는 이 ruleId로 등록된 요청이 없어 최신 일간 브리핑에서 직접 질문을 골랐다. 12/4 일간 브리핑 '한국 산업 / 정책 / SK' 섹션의 '그 외' 항목이 '美 상무부, SK하이닉스 中다롄공장 증설용 장비 수출허가 여전히 보류'라고 짧게 전하면서도, 왜 기존 장비는 정상 반입되는데 증설용만 막히는지, 그 배경이 되는 규제 체계가 무엇인지는 설명하지 않아 이 질문으로 좁혀 검증했다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-04",
+      "scope": "current",
+      "summary": "SK하이닉스 中다롄공장의 미국산 장비 반입이 \"기존 장비는 통과, 증설용은 보류\"로 나뉘는 이유를 미 연방관보 원문과 로이터발 보도 두 건을 대조해 확인했다. 2025년 VEU(검증된 최종사용자) 지위 취소가 자동승인 체계를 건별 심사 체계로 바꾼 것이 지금의 보류 상태를 만든 메커니즘이며, 같은 시기 삼성전자가 시안 공장에서 추진 중인 라인 전환 계획은 이 원칙이 모든 사례에 동일하게 적용되는지 확인이 더 필요한 대조 사례로 남았다.",
+      "learning": [
+        {
+          "title": "VEU는 \"자동승인\", 취소 이후는 \"건별 심사\"다",
+          "text": "2023년부터 삼성(낸드)·SK하이닉스(D램)의 중국 공장은 검증된 최종사용자(Validated End-User, VEU) 지위를 받아, EUV 장비와 일부 핵심부품을 뺀 수출관리규정(EAR) 적용 품목을 상무부의 별도 허가 없이 받을 수 있었다. 미 상무부 산업안보국(BIS)은 2025-09-02 공고한 최종규칙으로 Intel Semiconductor (Dalian)·Samsung China Semiconductor·SK hynix Semiconductor (China) 3개사를 2025-12-31부로 이 목록에서 제외했고, 그 뒤로는 품목마다 개별 허가를 신청해야 한다. BIS는 이 전환으로 연간 약 1,000건의 허가 신청이 추가로 발생하고, 관련 행정부담이 495시간 늘 것으로 자체 추산했다.",
+          "sourceIds": [
+            "src-fedreg-veu-revocation",
+            "src-strtrade-veu-2023"
+          ]
+        },
+        {
+          "title": "\"증설\"과 \"유지\"는 같은 공장 안에서도 다른 허가 트랙을 탄다",
+          "text": "VEU 취소 이후에도 이미 반입이 끝난 장비는 그대로 가동되고, 기존 승인 범위 안의 장비는 정상적으로 들어온다. 문제는 새로 신청하는 두 종류의 허가가 갈린다는 점이다 — 공장을 지금 규모로 \"유지\"하기 위한 장비 허가(2027년분 협상 중)와, 생산능력을 \"확대\"하거나 시설을 \"개선\"하기 위한 장비 허가(이번에 보류된 건)는 상무부가 서로 다른 기준으로 본다. 제프리 케슬러 상무부 차관은 후자 쪽은 허용하지 않는다는 입장을 반복해서 밝혔다고 보도됐다.",
+          "sourceIds": [
+            "src-koreatimes-reuters-dalian",
+            "src-etnews-dalian"
+          ]
+        },
+        {
+          "title": "\"빈 공간을 채우는 것\"이 확대인지는 양측 해석이 다르다",
+          "text": "SK하이닉스가 신청한 장비는 다롄공장의 특정 구역(\"Mod B\")에 들어갈 예정이다. 회사 쪽은 이 공간을 2023년에 이미 클린룸으로 지어뒀기 때문에, 장비만 채우는 것은 새 생산능력을 만드는 게 아니라는 입장이다. 반면 상무부는 중국 내 반도체 공장의 생산능력 확대·기술 개선으로 이어지는 장비 수출을 제한한다는 2025년 발표 당시 원칙을 그대로 적용해, 이 반입도 \"확대\"로 보고 있다.",
+          "sourceIds": [
+            "src-koreatimes-reuters-dalian",
+            "src-etnews-dalian"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "미 BIS는 2025-09-02 연방관보(90 FR 42321, 문서번호 2025-16735)에 최종규칙을 공고해, Intel Semiconductor (Dalian) Ltd·Samsung China Semiconductor Co. Ltd·SK hynix Semiconductor (China) Ltd 3개사를 VEU 목록(EAR Part 748 부록7)에서 제외했다. 시행일은 2025-12-31이며, End-User Review Committee(ERC)의 결정에 따른 조치로 15 CFR 748.15, 부록 8·9 절차를 근거로 한다. BIS는 사전 공고·의견수렴 없이 즉시 시행하는 최종규칙 형식(50 U.S.C. 4821(a))을 택했다.",
+          "sourceIds": [
+            "src-fedreg-veu-revocation"
+          ]
+        },
+        {
+          "text": "이 VEU는 2023-10-17 시행된 규칙으로 처음 확대됐다. 당시 규칙은 삼성전자(낸드)·SK하이닉스(D램)의 중국 공장이 EAR 적용 품목을 수출관리규정상 허가 없이 받을 수 있도록 했고, 극자외선(EUV) 노광장비와 각 사의 핵심 메모리(삼성 낸드, SK하이닉스 D램) 생산에 특화된 부품·소프트웨어·기술만 예외로 남겼다.",
+          "sourceIds": [
+            "src-strtrade-veu-2023"
+          ]
+        },
+        {
+          "text": "로이터 보도(코리아타임스 2026-11-04 전재)에 따르면, SK하이닉스 미국 자회사 솔리다임 경영진은 2026년 8월 말부터 상무부와 10차례 가까이 회의했으나, 가장 최근 회의에서도 제프리 케슬러 상무부 차관은 다롄공장의 생산능력 확대나 시설 개선을 위한 미국산 장비의 추가 반입은 허용하지 않는다는 입장을 유지했다. 상무부는 이 신청을 공식적으로 거부하지도 않은 상태이며, 기존에 승인된 장비는 정상적으로 반입되고 있고, 2027년 다롄공장 유지·보수용 장비 허가는 별도로 협상 중이다.",
+          "sourceIds": [
+            "src-koreatimes-reuters-dalian"
+          ]
+        },
+        {
+          "text": "전자신문(2026-11-04, 로이터 인용)은 쟁점이 되는 공간을 다롄공장의 \"Mod B\"로 specific하게 전했다. SK하이닉스는 이 공간을 2023년에 이미 클린룸으로 완공했기 때문에 장비를 채우는 것만으로는 생산능력이 늘어나는 게 아니라는 입장이고, 상무부는 이를 생산능력 확대·기술 개선으로 간주해 제한 대상으로 본다는 입장 차이를 재확인했다.",
+          "sourceIds": [
+            "src-etnews-dalian"
+          ]
+        },
+        {
+          "text": "TrendForce(2026-11-24)는 같은 시기 삼성전자가 중국 시안 2공장(X2)에서 V9 낸드 월 생산능력을 약 1만 장에서 5만 장(300mm 웨이퍼 기준)으로 5배 늘리는 전환 계획을 추진 중이라고 전했다. 장비 반입은 2027년 2월경, 라인 전환 완료는 2027년 11월을 목표로 하며, 삼성 측은 로이터 보도를 인용해 이 전환이 \"미국 수출규제를 준수한다\"는 입장을 밝혔다고 전했다. 다만 이 기사에는 삼성이 실제로 개별 수출허가를 받았는지, 받았다면 그 범위가 무엇인지는 나오지 않는다.",
+          "sourceIds": [
+            "src-trendforce-samsung-xian"
+          ]
+        }
+      ],
+      "limitations": [
+        "삼성전자의 시안 V9 낸드 라인 전환(TrendForce 11/24)과 SK하이닉스의 다롄 증설이 왜 다르게 처리되는지— 삼성이 별도의 개별허가를 실제로 받았는지, 혹은 \"기존 라인의 품목 전환\"이 상무부 기준상 \"생산능력 확대\"에 해당하지 않아 애초에 심사 트랙이 다른지— 이를 설명하는 상무부의 공식 자료나 삼성의 허가서는 찾지 못했다. 두 회사의 사례를 직접 비교할 1차 자료가 없어, 이것을 상무부 적용 기준의 불일치로 단정하지 않는다.",
+        "오늘(12/4) 일간 브리핑은 이 사안을 \"로이터 12/3 재확인\"으로 적었지만, 이번 조사에서 직접 열람한 전자신문 기사는 2026-11-04 발행으로 확인됐다. 로이터의 12/3자 원문 기사 자체는 검색으로 찾지 못해, 12/4 브리핑이 가리킨 \"12/3\"·\"재확인\"이 실제로 새로 나온 보도를 가리키는지, 날짜 표기상의 혼선인지는 이번 조사로 가려내지 못했다.",
+        "SK하이닉스가 2022년에 받았다는 VEU 지위가 \"2027년 만료\"된다는 일부 보도(2차 보도)가 있으나, 이번에 확인한 1차 연방관보 자료로는 VEU 자체가 2025-12-31부로 이미 취소돼 개별허가 체계로 바뀐 것으로 확인됐다. 두 설명 중 어느 쪽이 실제 적용되는 체계인지— \"2027년 만료\"가 VEU 취소 이전 시점의 오래된 보도를 가리키는 것인지— 를 완전히 해소하는 1차 자료는 찾지 못했다.",
+        "Reuters의 원문 기사 자체는 검색 결과에 노출되지 않아 직접 열람하지 못했고, 케슬러 차관의 발언은 이를 전재·인용한 코리아타임스·전자신문 2차 보도로만 확인했다. 두 기사 모두 로이터를 출처로 명시하지만, 원문과 문구가 정확히 일치하는지는 대조하지 못했다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "2025-09-02 VEU 취소(시행 2025-12-31)로 SK하이닉스 다롄공장의 미국산 장비 반입이 \"자동승인\"에서 \"건별 심사\"로 바뀐 뒤, 기존 반입 장비는 그대로 통과되지만 신규 증설용 반입은 8월 말 이후 최소 10차례 협의에도 승인되지 않고 있다 — VEU 취소가 만든 심사 체계 자체가 지금의 보류 상태를 설명하는 메커니즘으로 풀이된다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "상무부가 다롄공장 증설용 장비에 개별 허가를 실제로 내주거나, 반대로 공식 거부를 선언하면 지금의 \"보류\" 상태에 대한 이 설명은 다시 봐야 한다. 2027년 유지·보수용 허가 협상의 타결 여부도 마찬가지다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "삼성전자의 시안 V9 낸드 라인 전환이 같은 \"생산능력 확대 제한\" 원칙 아래서 SK하이닉스 다롄 증설과 왜 다르게 진행되는지에 대한 상무부의 설명은 아직 보이지 않는다. \"빈 클린룸을 채우는 것\"이 확대인지 아닌지를 가르는 상무부의 공식 판단 기준도 보이지 않는다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "2027년 다롄 유지·보수용 장비 허가가 실제로 타결되는지, 그리고 증설용 신규 장비 반입이 승인·거부 중 어느 쪽으로든 공식 결론이 나는지?",
+      "nextCheck": "2026-12-13",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "target": "웹검색(다수회) — SK하이닉스 다롄 수출허가 Kessler, VEU 취소 Federal Register, 반대근거/업계비판, 삼성 시안 대조, 12/3 로이터 재확인 여부",
+          "note": "검색으로 후보·배경을 추려 원문 직접 열람으로 교차확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://public-inspection.federalregister.gov/2025-16735.pdf",
+          "note": "PDF가 압축 바이너리(FlateDecode)로 저장돼 본문 텍스트 추출 실패 — 같은 문서의 govinfo.gov HTML 공식본으로 대체 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://www.bis.gov/media/1420",
+          "note": "BIS 사이트에 게재된 문서를 열람했으나 2023년 VEU 확대조치 관련 구문서로 확인돼, 이번 2025년 취소 건과 무관해 출처에서 제외"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-fedreg-veu-revocation",
+          "target": "https://www.govinfo.gov/content/pkg/FR-2025-09-02/html/2025-16735.htm",
+          "note": "미 연방관보(govinfo.gov) 원문 직접 열람 — BIS 최종규칙 2025-16735, VEU 취소 대상 3개사, 시행일 2025-12-31, 개별허가 전환 및 근거조항(15 CFR 748.15, 부록 7·8·9) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-koreatimes-reuters-dalian",
+          "target": "https://www.koreatimes.co.kr/world/20261104/sk-hynixs-new-york-chip-plans-hit-snag-over-us-restrictions-on-china-sources-say",
+          "note": "코리아타임스(로이터 전재) 원문 직접 열람 — 케슬러 차관 발언, 2027년 유지보수 라이선스 별도협상, 기존 승인장비 정상반입 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-etnews-dalian",
+          "target": "https://www.etnews.com/20261104000065",
+          "note": "전자신문 원문 직접 열람 — 케슬러 차관 발언 한국어 인용문, 'Mod B' 공간 명시, 업계 관계자 코멘트 확인. 발행일이 2026-11-04로 확인돼 12/4 일간 브리핑의 '로이터 12/3 재확인' 표기와는 별개로 판단"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-strtrade-veu-2023",
+          "target": "https://www.strtrade.com/trade-news-resources/str-trade-report/trade-report/october/export-authorizations-expanded-for-chinese-facilities-of-korean-companies",
+          "note": "통상전문 법무법인 뉴스레터 원문 직접 열람 — 2023-10-17 시행된 VEU 확대조치의 제외품목(EUV 등)·시행일 확인, scope상 배경자료"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-trendforce-samsung-xian",
+          "target": "https://www.trendforce.com/news/?p=66996",
+          "note": "TrendForce 원문 직접 열람 — 삼성전자 시안 X2 V9낸드 전환(1만→5만장/월, 2027-11 목표), \"미 수출규제 준수\" 입장 확인(대조 탐색 목적)"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-fedreg-veu-revocation",
+          "name": "Federal Register / GovInfo, \"Revocation of Validated End-User Authorizations in the People's Republic of China\" (90 FR 42321, Doc. 2025-16735)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-09-02/html/2025-16735.htm",
+          "publishedAt": "2025-09-02",
+          "kind": "1차 자료(미 연방관보 BIS 최종규칙 원문, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-04T01:20:00Z"
+        },
+        {
+          "id": "src-koreatimes-reuters-dalian",
+          "name": "The Korea Times (Reuters 전재), \"SK Hynix's New York chip plans hit snag over US restrictions on China, sources say\"",
+          "url": "https://www.koreatimes.co.kr/world/20261104/sk-hynixs-new-york-chip-plans-hit-snag-over-us-restrictions-on-china-sources-say",
+          "publishedAt": "2026-11-04",
+          "kind": "언론보도(2차, 로이터 보도 전재, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-04T01:05:00Z"
+        },
+        {
+          "id": "src-etnews-dalian",
+          "name": "전자신문, \"SK하이닉스 中다롄공장 증설용 장비 수출허가 보류\" (로이터 인용)",
+          "url": "https://www.etnews.com/20261104000065",
+          "publishedAt": "2026-11-04",
+          "kind": "언론보도(2차, 로이터 인용·업계 코멘트 추가, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-04T01:35:00Z"
+        },
+        {
+          "id": "src-strtrade-veu-2023",
+          "name": "Sandler, Travis & Rosenberg Trade Report, \"Export Authorizations Expanded for Chinese Facilities of Korean Companies\"",
+          "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/trade-report/october/export-authorizations-expanded-for-chinese-facilities-of-korean-companies",
+          "publishedAt": "2023-10",
+          "kind": "배경자료(통상전문 법무법인 뉴스레터, 2023년 VEU 확대조치 설명, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-04T01:15:00Z"
+        },
+        {
+          "id": "src-trendforce-samsung-xian",
+          "name": "TrendForce, \"Samsung Reportedly to Boost V9 NAND Output Fivefold at Xi'an X2 Fab\"",
+          "url": "https://www.trendforce.com/news/?p=66996",
+          "publishedAt": "2026-11-24",
+          "kind": "시장조사기관 뉴스(2차, 로이터 인용 포함, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-04T01:45:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-05",
-      "checkedAt": "2026-10-05T00:16:00Z",
-      "status": "published",
-      "reportIds": [
-        "fx-mar-vs-close-2026-10-05"
-      ],
-      "reason": "이날 첫 실행. 조사대기.json에는 ai-work·ai-infrastructure·energy-geopolitics 3개 질문만 반복 등록돼 있었고, 직전 3회차(10/2 지정학, 10/3 산업/모빌리티, 10/4 AI/디지털기술)와 겹치지 않는 '글로벌 경제/시장' 분야를 직접 선택했다. 상태/추적.md의 활성 호 '원/달러 환율 하락 추세'에서 10/2 종가가 매체마다(Naver 1,347.00원 vs 이투데이 1,350.6원) 다르게 보도돼 열려 있던 간극을 계기로, 환율 보도의 '종가'와 '매매기준율'이 실제로 다른 지표인지를 확인했다. 뉴스토마토(2023)·문화일보(2026-06)·헤럴드경제(2026-05)·뉴시스(2026-07) 4개 매체 원문을 직접 열람해 두 지표의 산출방식·고시시점 차이와 2026년 24시간 거래 전환에 따른 TWAP 개편 추진을 확인했고, 반대근거 탐색(매매기준율 산정 비판·G10 비교)은 구체 내용을 원문으로 확인하지 못해 findings에서 제외하고 한계로 기록했다. 10/2 사례의 실제 원인은 원 기사를 찾지 못해 특정하지 못했다."
-    },
     {
       "date": "2026-10-06",
       "checkedAt": "2026-10-06T00:26:00Z",
@@ -19206,6 +19387,15 @@ const RESEARCH_DATA = {
         "hbm-capacity-vs-commodity-dram-shortage-2026-12-03"
       ],
       "reason": "12개 분야 중 '반도체 / 컴퓨팅 인프라'(ai-infrastructure)가 2026-11-21 이후 12일간 가장 오래 비어있었다. 비공개 조사대기 큐의 반복 질문('AI 인프라 증설에서 실제로 부족한 것은 무엇이며, 투자 발표가 공급·수익성으로 전환됐는가?')을 11/26~12/2 일간 브리핑의 두 항목(전자업체 '메모리 전쟁상황실'·역대 최악 D램 부족 체감, 옴디아의 올해 메모리 시장 9,700억달러·전년대비 4.2배 성장 추산)으로 좁혀, 두 현상이 왜 동시에 성립하는지를 검증했다. 삼성전자 김태우 부사장의 HBM 웨이퍼 캐파 비중 발언(20%→2027년 약30%, TrendForce/로이터), TrendForce 자체 9/30 발표(서버용 우선배정으로 PC D램 2027년 공급감소 전망), SK하이닉스 3분기 컨콜(14개 고객사 5년 장기계약·2027·2028 캐파 50%+ 사전확보), 옴디아 수치를 인용한 한국경제 보도를 원문 직접 열람으로 대조해, 두 현상이 모순이 아니라 'HBM과 범용 D램의 웨이퍼 생산능력 배분 경쟁'이라는 하나의 메커니즘에서 나온다는 것을 확인했다. 반대근거 탐색에서는 전 삼성전자 반도체 책임자 계현(2026-05-20 강연, 배경자료)의 '중국 증설로 2027년 하반기부터 공급완화 가능' 전망과 'AI투자 둔화시 2028년 과잉공급' 경고를 확인했다. 검색·원문열기 합계 약 20회(opened 10·failed 1: Guru3D 403) 사용. Apacer CEO의 '2027년 모듈업체 공급 70% 감소' 주장은 여러 매체 제목에서 반복되나 본문 전체 열람이 모두 유료장벽·403으로 막혀 findings에서 제외하고 한계로만 남겼다. 로이터의 'AI frenzy' 메모리위기 기사가 검색에 걸렸으나 발행일이 2025-12-02/03(1년 전)로 확인돼 현재 사건 검증에서 제외했다. 비공개 조사대기 큐의 ai-infrastructure 잡 6건(2026-11-26~12-02 생성)을 processedJobIds에 추가했다."
+    },
+    {
+      "date": "2026-12-04",
+      "checkedAt": "2026-12-04T00:15:27.098Z",
+      "status": "published",
+      "reportIds": [
+        "sk-hynix-dalian-veu-to-license-mechanism-2026-12-04"
+      ],
+      "reason": "12개 분야 중 '한국 산업 / 정책 / SK'(korea-industry-sk)가 2026-11-22(son-sk-hynix-trillion-bid-feasibility) 이후 자동조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-04) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-03 21:50 UTC 기준)에는 이 ruleId로 등록된 요청이 없어 최신 일간 브리핑에서 직접 질문을 골랐다. 12/4 일간 브리핑 '한국 산업 / 정책 / SK' 섹션의 '그 외' 항목이 '美 상무부, SK하이닉스 中다롄공장 증설용 장비 수출허가 여전히 보류'라고 짧게 전하면서도, 왜 기존 장비는 정상 반입되는데 증설용만 막히는지, 그 배경이 되는 규제 체계가 무엇인지는 설명하지 않아 이 질문으로 좁혀 검증했다."
     }
   ]
 };
