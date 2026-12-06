@@ -3167,7 +3167,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "807f279ea00284a8ca94c80a193f1c17cf9b7d0b449f65c5d8f610a1d05c0079",
+  "registryHash": "857ff98446be32b88305a9007896dba43767890e5ed5ee0e16b5726a995f0bb8",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -19110,18 +19110,241 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-05T00:13:05Z"
         }
       ]
+    },
+    {
+      "id": "china-ai-chip-localization-capacity-gap-2026-12-06",
+      "ruleId": "china-semiconductor",
+      "topic": "중국 반도체 산업",
+      "question": "美 '원격접근' 수출규제는 정확히 무엇을 막으며, 중국의 AI가속기 국산화 전환은 실제 생산능력으로 뒷받침되는가?",
+      "basis": "12개 분야 중 '중국 반도체 산업'(china-semiconductor)이 2026-11-24(tsmc-samsung-china-note1-presumption) 이후 자동조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-06) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-05 19:31 UTC 기준)에는 이 ruleId 요청이 없어 최신 일간 브리핑에서 직접 질문을 골랐다. 12/6 일간 브리핑 '중국 반도체 산업' 섹션이 노무라 보고서를 인용해 '美 수출규제로 中기업 연 최대 200억달러 엔비디아칩 지출 국내이전 가능'이라며 중국 AI가속기 출하 중 국내공급사 비중이 2025년 41%→2026년 64%로 늘 것이라고 전하면서도, 11/19 발효된 '원격접근' 수출규제가 과거 수출통제와 정확히 무엇이 다른지, 그리고 '국내 생산능력이 수요를 못 따라간다는 우려'가 구체적으로 어느 정도인지는 설명하지 않아 이 질문으로 좁혀 검증했다. 상태/추적.md의 워치리스트(美 AI칩 원격접근 차단 수출통제 — 中의 대응조치 공식화 여부, 만기 2026-12-19)가 시행 사실만 확인한 채 규제의 작동 메커니즘 자체는 설명하지 않은 상태였다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-06",
+      "scope": "current",
+      "summary": "2026-11-19 발효된 美 BIS의 '원격접근(remote access)' 중간최종규칙이 기존 수출통제의 어떤 공백을 메우는지와, 그 결과로 노무라가 전망한 중국 AI가속기 국산화 전환(2025년 41%→2026년 64%)이 실제 생산능력으로 뒷받침되는지를 법률자문 요약·정책추적 자료·노무라 수치 재보도·독립 연구기관(Epoch AI) 추정을 대조해 확인했다. 노무라 자신도 올해 중국 AI가속기 생산능력이 예상 출하량보다 약 53% 부족하다고 밝혔고, 독립적으로 분석한 Epoch AI는 중국산 HBM에만 의존할 경우 2028년까지도 화웨이의 연산력이 엔비디아의 약 1%에 머물 것으로 추정해, 국산화 '전환 의지'와 '전환 가능한 물량' 사이에 상당한 격차가 있음을 확인했다.",
+      "learning": [
+        {
+          "title": "'원격접근' 규제는 반도체가 아니라 '클라우드로 쓰는 것'을 막는다",
+          "text": "기존 수출통제는 반도체·장비가 물리적으로 국경을 넘는 수출·재수출·국내이전을 겨냥했다. 이번 규제(신설 §744.24, ECCN 3A090·4A090 및 관련 .z 품목 대상)는 미국산 첨단 반도체가 해외 데이터센터에 그대로 있어도, 그 연산력을 중국·마카오에 본사(또는 최상위 모회사)를 둔 기업이 '원격으로' 상당한 규모로 쓰는 것 자체에 라이선스를 요구한다. 적용 기준은 데이터센터(또는 네트워크로 연결된 여러 데이터센터) 합산 성능(TPP)이 1,200만을 넘는 경우다. 해외에서 다른 장비에 섞여 들어가도(de minimis) 금지 용도를 알았다면 통제가 유지된다. 그동안 원격접근은 미국인 활동 규제나 군사용도 규제 등 다른 조항에 끼워 다뤄져, 클라우드를 통한 접근은 명확히 포섭되지 않는 '공백'으로 남아 있었다.",
+          "sourceIds": [
+            "src-mofo-remote-access",
+            "src-dpa-remote-access"
+          ]
+        },
+        {
+          "title": "'국산화 64%'·'엔비디아 8%' 같은 숫자는 서로 다른 것을 센 값이다",
+          "text": "노무라는 중국 내 AI가속기 '출하' 기준으로 국내공급사가 2025년 41%→2026년 64%, 엔비디아가 55%→34%로 바뀐다고 봤다. 반면 다른 기관(기사에서 인용된 번스타인)은 엔비디아의 중국 AI반도체 시장 점유율이 2026년 약 8%까지 떨어진다고 봤고, 블룸버그인텔리전스 설문은 기업들이 향후 12개월 AI가속기 예산의 46%를 국내제품에 배정할 계획(현재 30%)이라고 전했다. 세 수치는 측정 대상(출하량 vs 시장점유율 vs 예산계획)과 시점이 달라 단순 비교할 수 없다 — 모두 '국산화가 진행 중'이라는 방향은 같지만, 속도를 비교하는 근거로는 쓸 수 없다.",
+          "sourceIds": [
+            "src-letsdatascience-nomura"
+          ]
+        },
+        {
+          "title": "생산능력의 진짜 제약은 로직칩 웨이퍼가 아니라 HBM이다",
+          "text": "노무라는 올해 중국 AI가속기 생산능력이 예상 출하량보다 약 53% 부족하고 2028년에는 격차가 16%로 좁혀질 것으로 봤다. 독립적으로 추정한 연구기관 Epoch AI는 그 이유를 로직 파운드리(SMIC 등)가 아니라 HBM 공급으로 짚는다 — 2026년 기준 엔비디아는 화웨이보다 쓸 수 있는 HBM이 약 73배 많고, 이 격차는 2028년에도 약 11배로만 줄어든다고 추정했다. 그 결과 화웨이의 2026년 연산력은 엔비디아의 4% 미만(중앙값), 중국산 HBM에만 의존하는 2028년 시나리오에서는 여전히 약 1% 수준에 머문다고 봤다. 중국 최대 메모리업체 CXMT의 HBM 생산은 아직 초기 단계라는 것이 이 추정의 전제다.",
+          "sourceIds": [
+            "src-epoch-huawei-roadmap",
+            "src-tomshw-bottleneck"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "미 BIS는 '원격접근에 관한 중간최종규칙(IFR)'을 2026-11-19 관보 게재와 함께 발효시켰다(발표는 11-16). 새 §744.24는 3A090(HBM 관련 3A090.c 제외)·4A090 및 관련 .z 품목(5A002.z·5A992.z)에 적용되며, 데이터센터(또는 연결된 데이터센터 합산)의 TPP가 1,200만을 넘고 중국·마카오 본사 기업에 '상당한 연산력'을 제공한다는 사실을 '알고 있는' 경우 라이선스가 필요하다. 상업용 추천시스템 전용 용도는 예외지만 생성형 콘텐츠 시스템은 제외다. 같은 규칙이 2025년 1월 AI Diffusion Rule을 공식 폐지하고 라이선스예외 AIA·LPP·데이터센터 VEU 승인을 없앴다. 게재 이전부터 가동 중이던 기존 데이터센터는 발효일로부터 90일 안에 라이선스를 받아야 계속 서비스할 수 있고, 의견수렴은 60일(법률자문 간 1/18~1/19 2027로 날짜가 조금씩 다르게 전해졌다).",
+          "sourceIds": [
+            "src-mofo-remote-access",
+            "src-dpa-remote-access"
+          ]
+        },
+        {
+          "text": "노무라(애널리스트 Donnie Teng 팀, 12/2~3 보도)는 중국 기술기업들이 2023~2026년 4년간(올해분 포함) 엔비디아 고성능 프로세서·해외 파운드리 서비스에 쓴 약 800억달러를 근거로, 11/19 수출규제 이후 연간 최대 200억달러(800억÷4, 전망치가 아닌 상한선)가 국내 공급사로 옮겨갈 수 있다고 추산했다. 같은 보고서는 중국 내 AI가속기 출하 비중에서 국내공급사가 2025년 41%→2026년 64%로 늘고 엔비디아는 55%→34%로 준다고 전망하면서도, 올해 중국 AI가속기 파운드리 생산능력이 예상 출하량보다 약 53% 부족하며 이 격차가 2028년 16%로 좁혀질 것(SMIC·Shanghai Huali 증설 근거)이라고 밝혔다 — 전환 '의지'와 전환 '가능한 물량' 사이에 노무라 스스로 간극을 인정한 것이다.",
+          "sourceIds": [
+            "src-letsdatascience-nomura"
+          ]
+        },
+        {
+          "text": "TrendForce(12/2, 로이터·닛케이·21jingji 인용)에 따르면 텐센트는 2027년 엔비디아칩 구매에 계획했던 최소 300억위안(약 42억달러) 중 최대 절반을 국내 공급사로 돌리는 방안을 검토 중이고(화웨이가 최대 수혜 전망), 알리바바는 자체칩 자회사 T-Head 투자를 늘려 2027년까지 사전·사후학습 전체를 국산칩으로 전환하는 목표를 세웠다(에디 우 CEO가 T-Head 칩으로 차세대 모델 학습 중이라고 밝힘). 바이트댄스는 화웨이·캠브리콘 조달을 유지하며 자체칩(1세대 Ada 양산, 2세대 Ada 2S는 2026년 4분기 256칩 랙 배치 목표) 지출도 늘려, 업계 추정으로 2027년 칩 수요의 거의 절반을 자체 조달할 수 있다고 봤다. 세 회사 모두 '검토 중'·'목표'이며 확정된 집행은 아니다. 같은 기사는 국내 생산능력이 수요를 못 따라가는 점과, 삼성·TSMC 등 해외 파운드리 이용에 대한 美 제재 강화, SMIC 자체의 증설 제약을 과제로 꼽았고, 업계 전문가들은 국산칩 의존이 모델 개발을 늦출 수 있고 기술격차 축소를 보장하지 않는다고 경고했다.",
+          "sourceIds": [
+            "src-trendforce-tencent-domestic"
+          ]
+        },
+        {
+          "text": "Epoch AI(2026-09-04 발행, 9/24 갱신, 저자 Venkat Somala)는 H100 환산 연산량(H100e) 기준으로, 화웨이가 2026년 엔비디아의 4% 미만(중앙값 약 88만 H100e vs 엔비디아 약 2,300만 H100e)의 연산력을 낼 것으로 추정했다. 중국산 HBM에만 의존하는 2028년 시나리오에서는 여전히 엔비디아의 약 1%(약 150만 H100e) 수준에 머물고, HBM 밀수가 지금의 10배로 늘어나는 극단적 가정을 넣어도 약 16%(약 1,600만 H100e)로 '여전히 격차를 좁히지 못한다'고 평가했다. 이 추정은 CXMT의 HBM 배정 웨이퍼 투입량을 2025년말 월 5,000장→2026년 3만장→2028년 10만장으로 가정하는 등 SemiAnalysis의 산업 추정치에 기반한 모델이며, 2026년 기준 엔비디아가 화웨이보다 쓸 수 있는 HBM이 약 73배 많다고 봤다(2028년 약 11배로 축소).",
+          "sourceIds": [
+            "src-epoch-huawei-roadmap"
+          ]
+        },
+        {
+          "text": "Tom's Hardware(2025-09-10, SemiAnalysis·J.P.Morgan·Lennart Heim 분석 인용, 배경자료)는 생산능력 병목의 구체적 구조를 전한다 — SMIC의 첨단공정 생산능력은 2025년말 월 4.5만장→2026년 6만장→2027년 8만장으로 늘지만, SMIC에서 Ascend 910C 하나를 만드는 데 약 8개월(TSMC 7nm급은 90~100일)이 걸리고 7nm급 수율은 TSMC보다 낮다. 더 좁은 병목은 HBM이다 — 화웨이가 비축한 HBM 약 1,170만개(이 중 700만개는 2024년말 美규제 전 삼성이 한달 만에 출하) 재고가 2025년말 고갈될 것으로 예상됐고, 중국 최대 D램업체 CXMT의 2026년 HBM 생산량은 약 220만개로 Ascend 910C 패키지 약 25만~40만개만 지원 가능해 화웨이 수요에 크게 못 미친다고 추정됐다(당시 기준, 삼성·SK하이닉스 수준의 규모·효율에는 아직 못 미친다는 평가 포함).",
+          "sourceIds": [
+            "src-tomshw-bottleneck"
+          ]
+        },
+        {
+          "text": "Tom's Hardware(2025-08-18, Financial Times 보도 인용, 배경자료)는 하드웨어 생산능력과는 별개인 소프트웨어 제약도 전한다 — 딥시크가 R2 모델 학습을 위해 당국 권고로 화웨이 Ascend 910 시리즈·CANN 툴킷으로 전환을 시도했으나 불안정한 성능·칩간 연결속도 저하·CANN의 한계로 학습은 다시 엔비디아로 돌아가고 추론만 Ascend를 쓰는 것으로 알려졌다(딥시크 공식 확인은 아님). 알리바바·바이두도 자체 가속기를 주로 추론에만 쓰며 여전히 H20을 대량 구매한다고 전했다 — 생산능력이 채워져도 CUDA 생태계 이전 비용이 별도의 전환 장벽으로 남는다는 뜻이다.",
+          "sourceIds": [
+            "src-tomshw-cuda"
+          ]
+        }
+      ],
+      "limitations": [
+        "노무라 보고서 원문(PDF/리서치노트)은 직접 열람하지 못했다. letsdatascience의 재보도로 수치(200억달러 상한, 41→64%, 53%→16% 격차)를 확인했는데, 이 기사도 정확한 발행일을 'Tuesday'로만 적어 노무라 보고서 자체의 발행일시는 특정하지 못했다.",
+        "텐센트·알리바바·바이트댄스의 2027년 예산 전환은 모두 '검토 중'·'목표' 단계로 보도됐고, 로이터·닛케이·21jingji 등 복수 소식통을 인용한 2차 보도다. 오늘(12/6) 일간 브리핑이 링크한 SCMP 원문(해당 보도의 또 다른 전재처)은 이번 조사에서도 두 차례 모두 접속이 막혀(HTTP 403) TrendForce의 전재 기사로 대체 확인했다 — SCMP 자체 표현·추가 디테일과 완전히 같은지는 대조하지 못했다.",
+        "Epoch AI의 연산력 격차 추정은 CXMT 웨이퍬 투입량·화웨이 배정비율 등 여러 가정을 쌓은 모델 추정치이며, 보고서 스스로도 2028년 이후 가정(루빈 울트라 사양 등)이 바뀌면 결과가 크게 달라질 수 있다고 밝혔다. 노무라의 '53%→16%' 수치와 Epoch AI의 '4%→1%(또는 16%)' 수치는 서로 다른 방법론·기준(생산능력 대비 출하량 vs 엔비디아 대비 연산력)이라 두 수치를 같은 척도로 직접 비교해 검증하지는 못했다.",
+        "딥시크의 Ascend 전환·복귀 사례는 2025년 8월 FT 보도를 인용한 1년 이상 된 배경자료이며 딥시크가 공식 확인한 적은 없다. 2026년 12월 현재 딥시크나 다른 중국 AI기업의 최신 학습 인프라 구성에 대한 업데이트된 1차 확인은 이번 조사에서 찾지 못했다.",
+        "BIS 원격접근 규칙의 관보(Federal Register) 원문 PDF는 압축 바이너리로 저장돼 직접 텍스트를 추출하지 못했다 — 법률자문(MoFo)과 정책추적사이트(digitalpolicyalert)의 규정 해설로 대체 확인했으며, 두 자료는 규칙 발표일을 각각 11/19·11/16으로 약간 다르게 적어 완전히 일치하지는 않았다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "11/19 발효된 '원격접근' 수출규제가 클라우드로 미국산 반도체 연산력을 쓰는 길까지 막자, 중국 기업들의 국산 AI가속기 전환 '검토'가 텐센트·알리바바·바이트댄스로 번지고 있다 — 다만 노무라·Epoch AI 양쪽 모두 이 전환이 생산능력(특히 HBM) 한계에 부딪힌다고 보는 점에서, 지금 단계는 '방향 전환의 선언'이 '실제 물량 이전'을 아직 앞서가는 국면으로 풀이된다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "텐센트·알리바바·바이트댄스 중 한 곳이라도 2027년 예산 전환을 실제 집행(또는 철회)한다고 공식화하거나, CXMT·SMIC의 HBM·로직 생산능력이 노무라·Epoch AI의 전망치를 뚜렷이 벗어나는 수치로 확인되면 — 어느 쪽으로든 — 지금의 '전환 의지 vs 생산 능력' 격차 판단은 다시 봐야 한다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "中 상무부가 11/19 규제에 대한 '대응조치'를 경고한 지 2주가 넘었지만(워치리스트, 만기 12/19) 구체적 공식 조치는 아직 보이지 않는다. 또한 노무라의 '53%→16%' 생산능력 격차와 Epoch AI의 '4%→1%(또는 16%)' 연산력 격차를 같은 기준으로 직접 대조한 자료도 아직 보이지 않는다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "텐센트·알리바바·바이트댄스의 2027년 엔비디아 예산 전환 검토가 실제 집행으로 공식화되는지, 그리고 中 상무부의 '대응조치' 경고가 구체적 조치로 나오는지?",
+      "nextCheck": "2026-12-19",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "target": "웹검색(다수회) — BIS 원격접근 수출규제 관보, 노무라 中AI가속기 국산화 전망, Huawei Ascend/SMIC/CXMT 생산능력, CUDA·딥시크 전환 반론, IC설계사 승인지위 시한 교차확인",
+          "note": "검색으로 후보·배경을 추려 원문 직접 열람으로 교차확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura",
+          "note": "HTTP 403 — SCMP 전면 접근차단, letsdatascience 재보도로 대체 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.willkie.com/publications/2026/11/bis-moves-to-close-the-remote-access-gap-for-advanced-chips",
+          "note": "PDF가 압축 바이너리로 저장돼 본문 텍스트 추출 실패 — MoFo·digitalpolicyalert 자료로 대체 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-letsdatascience-nomura",
+          "target": "https://letsdatascience.com/news/nomura-us-curbs-could-shift-us20-billion-of-china-chip-spend-38f9636b",
+          "note": "노무라 보고서 재보도 원문 직접 열람 — 200억달러 산출방식, 41→64%/55→34% 점유율, 53%→16% 생산능력 격차, 분석가명(Donnie Teng) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-mofo-remote-access",
+          "target": "https://www.mofo.com/resources/insights/261119-bis-issues-interim-final-rule",
+          "note": "법률자문(Morrison Foerster) 원문 직접 열람 — 신설 §744.24 적용범위(ECCN 3A090/4A090), TPP 1,200만 기준, 90일 그랜드파더링, AI Diffusion Rule 폐지 항목 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.scmp.com/tech/big-tech/article/3363491/chinas-top-ai-still-trained-nvidia-chips-what-delaying-switch-local-tech",
+          "note": "HTTP 403 — SCMP 전면 접근차단, Tom's Hardware(FT 인용) 기사로 대체 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-dpa-remote-access",
+          "target": "https://digitalpolicyalert.org/event/45969-bureau-of-industry-and-securitys-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-entered-into-force",
+          "note": "정책추적 사이트 원문 직접 열람(일부 유료장벽으로 본문 일부만) — 발효일(11/19)·발표일(11/16)·RIN(0694-AK50) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-tomshw-cuda",
+          "target": "https://www.tomshardware.com/tech-industry/artificial-intelligence/fragmented-ecosystems-and-limited-supply-why-china-cannot-break-free-from-nvidia-hardware-for-ai",
+          "note": "Tom's Hardware 원문 직접 열람(FT 인용, 2025-08-18 배경자료) — 딥시크 Ascend/CANN 전환 시도·복귀 사례, CUDA 생태계 종속 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-epoch-huawei-roadmap",
+          "target": "https://epoch.ai/publications/huaweis-roadmap-to-2031",
+          "note": "Epoch AI 보고서 원문 직접 열람 — H100e 기준 화웨이 연산력 추정(2026년 4%미만, 2028년 중국산HBM만 1%), HBM 격차(73배→11배) 방법론 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-trendforce-tencent-domestic",
+          "target": "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/",
+          "note": "TrendForce 원문 직접 열람(로이터·닛케이·21jingji 인용) — 텐센트 300억위안 중 최대절반 전환 검토, 알리바바 T-Head 전면전환 목표, 바이트댄스 자체칩 Ada/Ada2S 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-tomshw-bottleneck",
+          "target": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinas-chip-champions-ramp-up-production-of-ai-accelerators-at-domestic-fabs-but-hbm-and-fab-production-capacity-are-towering-bottlenecks",
+          "note": "Tom's Hardware 원문 직접 열람(SemiAnalysis·JPM 인용, 2025-09-10 배경자료) — SMIC 생산주기(8개월)·수율, 화웨이 HBM 재고(1,170만개) 고갈 전망, CXMT 2026년 HBM생산 220만개 추정 확인"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-letsdatascience-nomura",
+          "name": "LetsDataScience, \"Nomura: US curbs could shift US$20 billion of China chip spend\" (노무라 Donnie Teng팀 리서치노트 재보도)",
+          "url": "https://letsdatascience.com/news/nomura-us-curbs-could-shift-us20-billion-of-china-chip-spend-38f9636b",
+          "publishedAt": "2026-12-03",
+          "kind": "언론보도(2차, 노무라 리서치노트 재보도, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-06T00:06:00Z"
+        },
+        {
+          "id": "src-mofo-remote-access",
+          "name": "Morrison Foerster, \"BIS Issues Interim Final Rule Targeting Remote Access to Advanced Computing\"",
+          "url": "https://www.mofo.com/resources/insights/261119-bis-issues-interim-final-rule",
+          "publishedAt": "2026-11-19",
+          "kind": "법률자문(1차 규정문 해설, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-06T00:08:00Z"
+        },
+        {
+          "id": "src-dpa-remote-access",
+          "name": "Digital Policy Alert, \"Bureau of Industry and Security's Interim Final Rule Addressing Remote Access to Advanced Semiconductors Entered into Force\"",
+          "url": "https://digitalpolicyalert.org/event/45969-bureau-of-industry-and-securitys-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-entered-into-force",
+          "publishedAt": "2026-11-19",
+          "kind": "정책추적(2차, 직접 열람, 일부 유료장벽)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-06T00:14:00Z"
+        },
+        {
+          "id": "src-tomshw-cuda",
+          "name": "Tom's Hardware, \"Fragmented ecosystems and limited supply: Why China cannot break free from Nvidia hardware for AI\" (Financial Times 인용)",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/fragmented-ecosystems-and-limited-supply-why-china-cannot-break-free-from-nvidia-hardware-for-ai",
+          "publishedAt": "2025-08-18",
+          "kind": "배경자료(언론보도 2차, CUDA 생태계·딥시크 사례, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-06T00:16:00Z"
+        },
+        {
+          "id": "src-epoch-huawei-roadmap",
+          "name": "Epoch AI, \"Will Huawei catch up to Nvidia by 2030?\" (저자 Venkat Somala)",
+          "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031",
+          "publishedAt": "2026-09-04",
+          "kind": "연구기관 보고서(1차 추정 방법론, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-06T00:18:00Z"
+        },
+        {
+          "id": "src-trendforce-tencent-domestic",
+          "name": "TrendForce, \"Tencent, Alibaba, ByteDance Reportedly Shift 2027 Nvidia Budgets Toward Domestic AI Chips as U.S. Curbs Tighten\" (로이터·닛케이·21jingji 인용)",
+          "url": "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/",
+          "publishedAt": "2026-12-02",
+          "kind": "시장조사기관 뉴스(2차, 로이터 등 인용, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-06T00:21:00Z"
+        },
+        {
+          "id": "src-tomshw-bottleneck",
+          "name": "Tom's Hardware, \"China's chip champions ramp up production of AI accelerators at domestic fabs, but HBM and fab production capacity are towering bottlenecks\" (SemiAnalysis·J.P.Morgan 인용)",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinas-chip-champions-ramp-up-production-of-ai-accelerators-at-domestic-fabs-but-hbm-and-fab-production-capacity-are-towering-bottlenecks",
+          "publishedAt": "2025-09-10",
+          "kind": "배경자료(언론보도 2차, SMIC·CXMT 생산능력 추정, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-06T00:22:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-07",
-      "checkedAt": "2026-10-07T00:25:00Z",
-      "status": "published",
-      "reportIds": [
-        "dram-market-share-methodology-2026-10-07"
-      ],
-      "reason": "이날 첫 실행. 조사대기.json에는 ai-work·ai-infrastructure·energy-geopolitics 3개 질문이 여전히 반복 등록돼 있어, 직전 3회차(10/4 AI/디지털기술, 10/5 글로벌경제/시장, 10/6 세계정치/지정학)와 겹치지 않는 '반도체/컴퓨팅 인프라' 분야를 직접 선택했다. 상태/추적.md의 활성 호 '메모리 슈퍼사이클과 AI 인프라 원가 전가' 10/4 항목의 'D램 시장점유율 SK하이닉스25%·마이크론24%, 1%p차'라는 수치가 출처 기관을 밝히지 않은 것을 계기로, 이 수치가 트렌드포스 자체 발표인지 확인했다. 트렌드포스 공식 보도자료(2026-09-07)를 직접 열람한 결과 트렌드포스 자체 수치는 24.9%/23.3%(격차 1.6%p)로 추적.md의 '25%/24%'와 다르며, 같은 '25%/24%' 수치는 카운터포인트리서치를 인용한 한국 기사(10/2)에서 나온 것임을 확인했다. 같은 카운터포인트를 인용한 8/4 기사는 같은 2분기를 또 다른 수치(26%/25%)로 보도해 수치 불일치가 한 겹 더 있다는 점도 확인했다. 반대근거 성격의 검색(옴디아 비트출하량 기준 수치)은 해당 분기 자료를 찾지 못해 findings에서 제외하고 한계로 기록했다. 검색 6회·원문열기 8회(실패 2회 포함), 합계 14회를 사용했다."
-    },
     {
       "date": "2026-10-08",
       "checkedAt": "2026-10-08T00:25:00Z",
@@ -19652,6 +19875,15 @@ const RESEARCH_DATA = {
         "tesla-spacex-exchange-ratio-fairness-mechanism-2026-12-05"
       ],
       "reason": "12개 분야 중 'global-corporate-startups'(글로벌 기업/스타트업/자본)가 2026-11-23 이후 12일간 가장 오래 비어있었다. 12/5 일간 브리핑의 테슬라-스페이스X 합병 협상 가속 소식(교환비율이 핵심 쟁점이라고만 전함)을 CNBC·Fortune·TechCrunch·Decrypt·SEC 10-Q 원문 직접 열람으로 대조해, 머스크가 양쪽 지배주주인 구조에서 공정성이 특별위원회+테슬라의 높은 주주승인 기준(발행주식 전체 과반)이라는 절차에 의존함을 확인했다. 반대근거 탐색에서 개리 블랙의 '복합기업 할인' 계산(2026-03)과 2016년 솔라시티 인수 때 델라웨어 법원의 심사기준(배경자료)도 대조했다. 검색·원문열기 합계 약 18회(opened 17·failed 1: 테슬라 10-Q 중 합병 관련 Note13 본문 접근 실패, 2차 보도로 대체 확인) 사용. 머스크의 스페이스X 의결권 비율이 출처마다(50%대 초과~85%) 다르고, 특별위원회의 실제 평가기준은 아직 공개되지 않아 한계로 남겼다."
+    },
+    {
+      "date": "2026-12-06",
+      "checkedAt": "2026-12-06T00:30:00Z",
+      "status": "published",
+      "reportIds": [
+        "china-ai-chip-localization-capacity-gap-2026-12-06"
+      ],
+      "reason": "12개 분야 중 '중국 반도체 산업'(china-semiconductor)이 2026-11-24 이후 12일간 가장 오래 비어있었다. 비공개 조사대기 큐(2026-12-05 19:31 UTC 기준)에는 해당 ruleId 요청이 없어 12/6 일간 브리핑의 노무라 中AI가속기 국산화 보도를 좁혀 검증했다. BIS 원격접근 규제의 작동 메커니즘(법률자문 MoFo·정책추적 digitalpolicyalert 직접열람)과 노무라 수치(letsdatascience 재보도), 텐센트·알리바바·바이트댄스 2027년 예산 전환 세부(TrendForce, 로이터·닛케이·21jingji 인용) 원문을 직접 대조했다. 반대근거 탐색에서 독립 연구기관 Epoch AI의 화웨이 연산력 추정(2026년 엔비디아의 4%미만, 중국산HBM만 쓸 2028년 시나리오에서도 약1%)과 CUDA 생태계 종속·딥시크 Ascend 전환실패 사례(2025년 배경자료)를 확인해, 노무라가 밝힌 '53%→16% 생산능력 격차'를 뒷받침했다. 검색·원문열기 합계 약 18회(opened 10·failed 3: scmp.com 2건 전면차단, willkie.com PDF바이너리) 사용. 노무라 보고서 원문 자체는 직접 열람하지 못해 재보도로만 확인했고, SCMP 원문도 두 기사 모두 접근이 막혀 각각 대체 출처로 교차검증했다."
     }
   ]
 };
