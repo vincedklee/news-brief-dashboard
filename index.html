@@ -3111,7 +3111,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "857ff98446be32b88305a9007896dba43767890e5ed5ee0e16b5726a995f0bb8",
+  "registryHash": "9b7021d37511b7635dae9c9331731997fef9cb1e2909a094ebc5b899c9fb7549",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -19286,18 +19286,179 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-06T00:22:00Z"
         }
       ]
+    },
+    {
+      "id": "ai-traffic-growth-rate-vs-share-2026-12-07",
+      "ruleId": "society-culture-consumer",
+      "topic": "사회 / 문화 / 소비",
+      "question": "홀리데이 쇼핑 'AI 트래픽 증가율' 수치(68%·72%·91%)는 각각 무엇을 재는 것이며, 매체마다 다르게 인용되는 이유는 무엇인가?",
+      "basis": "12개 분야 중 '사회 / 문화 / 소비'(society-culture-consumer)가 2026-11-25(suneung-ai-cheating-detection-limits) 이후 자동조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-07) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-06 18:16 UTC 기준)에는 이 ruleId 요청이 없어 최신 일간 브리핑에서 직접 질문을 골랐다. 12/6 일간 브리핑의 '美 사이버먼데이 온라인소비 역대 최대 156억달러' 항목이 '어도비는 AI를 통한 소매사이트 유입 트래픽이 전년比91%(일부 매체는 68~91%로 다르게 인용) 늘었다고 밝혔다'고 적으면서도 그 격차가 왜 생기는지는 설명하지 않아 이 질문으로 좁혀 검증했다. 12/7 브리핑은 '사회/문화/소비' 주제에서 신규 1차 발표를 찾지 못해 \"확인이 더 필요한 항목\"으로 남겼는데, 이 자동조사는 새 사실을 찾는 것이 아니라 이미 실린 수치의 출처·정의 차이를 대조하는 것이라 일간 검색 공백과 무관하게 진행했다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "scope": "current",
+      "summary": "어도비(Adobe)가 2026년 홀리데이 시즌에 발표한 'AI 트래픽' 관련 수치 중 68%·72%·91%가 각각 어떤 날짜·어떤 지표를 가리키는지 어도비의 사이버먼데이 공식 발표문과 블랙프라이데이 수치를 재보도한 독립 매체 기사를 원문 대조했다. 또한 '트래픽이 급증했다'는 서술과 'AI 트래픽은 아직 전체의 1% 미만'이라는 서술이 같은 시기에 함께 나오는 이유를 베인앤드컴퍼니(Bain & Company)의 분석으로 확인했다.",
+      "learning": [
+        {
+          "title": "'트래픽 증가율'과 '전환율 우위'는 서로 다른 지표다",
+          "text": "어도비가 발표하는 'AI 트래픽' 관련 수치는 적어도 세 종류다. ① 증가율: AI 경유(생성형 AI 챗봇·브라우저에서 링크를 클릭해 들어온) 방문이 전년 대비 몇 % 늘었는지(사이버먼데이 91%, 2년 기준 1,373%). ② 전환율 우위: AI 경유 방문자가 구매로 이어질 확률이 비AI 방문자(소셜미디어·유료검색·이메일 등을 묶은 집단)보다 몇 % 높은지(사이버먼데이 72%, 전년 17%). ③ 방문당 매출 우위: AI 경유 방문이 평균적으로 비AI 방문보다 매출을 몇 % 더 내는지(사이버먼데이 103%, 전년 35%). 셋은 서로 다른 것을 재므로 '증가율'과 '우위율'을 같은 종류의 숫자로 섞어 비교할 수 없다.",
+          "sourceIds": [
+            "src-adobe-cybermonday",
+            "src-sej-cybermonday"
+          ]
+        },
+        {
+          "title": "68%는 블랙프라이데이, 91%는 사이버먼데이 — 다른 날, 다른 보고서의 숫자다",
+          "text": "어도비는 이번 시즌 블랙프라이데이(11/27)와 사이버먼데이(12/1)를 각각 별도 발표문으로 냈다. 블랙프라이데이 발표(11/28 공개)는 'AI 경유 방문의 전환율이 비AI보다 68% 높다(전년 38%)'는 수치를, 사이버먼데이 발표(12/1 공개)는 '전환율 우위 72%(전년 17%)'·'트래픽 증가율 91%'라는 별도 수치를 담았다. 두 발표는 날짜도 다르고 '68%'·'72%'는 같은 종류(전환율 우위)이면서도 서로 다른 날의 값이며, '91%'는 아예 다른 종류(트래픽 증가율)다. 일부 매체·집계 사이트가 이 구분 없이 '68~91%'로 범위를 묶어 인용하면서 혼동이 생긴 것으로 보인다 — 이번 조사에서는 '68%'가 사이버먼데이 수치로 쓰인 사례 자체는 찾지 못했다.",
+          "sourceIds": [
+            "src-adobe-cybermonday",
+            "src-cmswire-blackfriday",
+            "src-sej-cybermonday"
+          ]
+        },
+        {
+          "title": "성장률이 커도 기저가 작으면 '비중'은 여전히 작을 수 있다",
+          "text": "베인앤드컴퍼니는 시장분석업체 Similarweb의 추정을 인용해 ChatGPT·Claude 같은 AI 어시스턴트가 소매업체 '직접 연결' 웹트래픽에서 차지하는 비중이 아직 1% 미만이라고 밝혔다. 즉 '전년 대비 91% 증가'·'2년 기준 1,373% 증가' 같은 수치는 매우 낮은 기저에서 출발한 성장률일 수 있다는 뜻이며, 이 성장률만으로는 AI 경유 트래픽이 전체 쇼핑에서 차지하는 실제 비중을 알 수 없다. 어도비도 사이버먼데이·블랙프라이데이 발표문 어디에서도 AI 트래픽이 전체 방문·매출에서 차지하는 비중(절대 수치)은 공개하지 않았다.",
+          "sourceIds": [
+            "src-bain-similarweb",
+            "src-sej-cybermonday"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "어도비(2026-12-01 발표)는 어도비 애널리틱스(美 소매사이트 방문 1조건 이상, SKU 1억개 추적)로 측정한 사이버먼데이(12/1) 온라인소비가 156억달러(전년比9.5%↑)로 역대 최고치라고 밝혔다. 같은 발표에서 AI 경유 트래픽(소비자가 AI 챗봇·브라우저 링크를 클릭해 들어온 방문)이 전년 대비 91% 늘었고(2년 기준 1,373%↑), 전년 사이버먼데이의 670% 증가보다는 성장률이 둔화됐다고 자체적으로 밝혔다. AI 경유 방문의 전환율은 비AI 대비 72% 높았고(전년 17%), 방문당 매출은 103% 높았다(전년 35%). 사이버위크(추수감사절~사이버먼데이 5일) 전체 온라인소비는 486억달러(전년比9.9%↑)였다.",
+          "sourceIds": [
+            "src-adobe-cybermonday"
+          ]
+        },
+        {
+          "text": "어도비의 블랙프라이데이(11/27) 최종 집계(2026-11-28 공개, CMSWire·MarketScale 등 복수 매체가 동일 수치로 재보도)에 따르면 AI 경유 방문의 전환율이 비AI 대비 68% 높았다(전년 38%). 방문당 매출은 비AI 대비 126% 높았다(전년 74%). 이는 사이버먼데이 발표(72%·103%)와는 날짜·수치가 다른 별도 발표문의 수치다.",
+          "sourceIds": [
+            "src-cmswire-blackfriday"
+          ]
+        },
+        {
+          "text": "Search Engine Journal(2026-12-02)은 어도비 사이버먼데이 발표문을 원문 대조해, (1)비AI 비교군에 유료검색·소셜미디어·이메일이 모두 묶여 있어 채널별 차이를 알 수 없고, (2)AI 경유 트래픽이 전체 방문·매출에서 차지하는 비중은 공개되지 않았으며, (3)수치는 사이버먼데이 '하루' 기준이라 시즌 전체로 일반화하기 어렵고, (4)방문당 매출 우위(103%)는 총매출이 아니라 방문 단위 수치이고, (5)발표사인 어도비가 생성형엔진최적화(GEO) 제품을 판매하는 이해관계자라는 점을 한계로 짚었다.",
+          "sourceIds": [
+            "src-sej-cybermonday"
+          ]
+        },
+        {
+          "text": "베인앤드컴퍼니(2026-11-21)는 Similarweb 추정 분석을 근거로 'ChatGPT·Claude 등 AI 어시스턴트는 현재 소매업체의 직접 연결 웹트래픽 중 1% 미만을 차지한다'고 밝혔다. 다만 이 수치는 클릭 기반 집계여서, 소비자가 AI로 검색·요약을 받은 뒤 브라우저에 직접 URL을 입력해 방문하는 경우를 놓쳐 실제 영향력을 과소평가할 수 있다고 지적했다. 같은 글은 AI 경유 트래픽이 비AI보다 전환율이 약 90% 높다는 점도 언급했다(출처는 어도비 블로그로 연결되나 베인 본문에서 어도비를 직접 명시하지는 않음).",
+          "sourceIds": [
+            "src-bain-similarweb"
+          ]
+        }
+      ],
+      "limitations": [
+        "어도비의 블랙프라이데이 발표문 원문은 직접 열람하지 못했다. eMarketer 기사는 접근이 막혔고(HTTP 403), 리테일터치포인트는 도메인 안전성 검사가 빈도제한에 걸려 열람하지 못했으며, 어도비가 배포한 '사이버위크 리캡' PDF는 압축 바이너리로 저장돼 본문 텍스트를 추출하지 못했다. 그래서 '68%·38%·126%·74%' 수치는 어도비 자체 발표문이 아니라, 이를 재보도한 CMSWire·MarketScale 등 복수의 독립 매체가 서로 일치하는 수치로 보도한 것을 교차확인한 결과다.",
+        "일간 브리핑(12/6)이 적은 '일부 매체는 68~91%로 다르게 인용'이라는 서술이 정확히 어떤 기사를 가리키는지는 특정하지 못했다. 이번 조사에서 '68%'가 사이버먼데이 트래픽 증가율로 잘못 인용된 사례 자체는 찾지 못했고, 가장 가능성 높은 설명(블랙프라이데이·사이버먼데이 두 발표문의 수치 혼용)을 재구성한 것이라 브리핑이 실제로 본 혼용 사례와 정확히 같은지는 확인할 수 없다.",
+        "베인의 'AI 어시스턴트 트래픽 1% 미만' 수치는 Similarweb의 추정에 의존하는데, Similarweb이 어떤 방법으로 AI 경유 방문을 식별·집계하는지는 베인 글에 설명돼 있지 않아 측정 방법 자체를 검증하지 못했다.",
+        "어도비·베인 모두 AI 서비스별(ChatGPT·Gemini·Perplexity 등) 세부 비중은 공개하지 않아, '91% 증가'가 특정 서비스 하나의 급증 때문인지 여러 서비스에 걸친 고른 증가인지는 확인하지 못했다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "이번 홀리데이 시즌 'AI 트래픽 급증' 보도는 증가율(91%, 2년 기준 1,373%)만 보면 극적이지만, 베인·Search Engine Journal이 짚은 '전체 트래픽 중 비중 1% 미만'·'전년 670%에서 91%로 성장률 자체는 둔화'를 함께 보면 지금 단계는 '낮은 기저에서의 빠른 성장'으로 풀이된다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "어도비나 Similarweb이 AI 경유 트래픽의 전체 대비 비중(절대 수치)을 처음으로 공개하거나, 2027년 주요 쇼핑일에서 증가율이 91%보다 뚜렷이 다시 치솟으면(혹은 반대로 급격히 둔화되면) 지금의 '낮은 기저' 해석은 다시 봐야 한다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "어도비의 블랙프라이데이·사이버먼데이 발표문 모두 AI 경유 트래픽이 전체 방문·매출에서 차지하는 비중은 밝히지 않았다. 매출 수치도 대부분 상대 비율(%)로만 제시돼, 방문당 매출 우위가 전체 매출에 실제로 얼마를 더했는지는 어느 발표에서도 보이지 않는다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "2027년 설/연초 세일 시즌에도 어도비의 AI 트래픽 증가율 둔화세(670%→91%)가 이어지는지, 어도비·Similarweb 중 한 곳이라도 AI 경유 트래픽의 전체 대비 비중(절대 수치)을 공개하는지?",
+      "nextCheck": "2027-01-10",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "src-adobe-cybermonday",
+          "target": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+          "note": "어도비 사이버먼데이 공식 발표문 원문 직접 열람(2차례, 세부 수치·블랙프라이데이 언급 여부 재확인) — 156억달러·91%·72%·103%·BNPL 11억달러 등 확인, 블랙프라이데이 수치(68%)는 이 발표문에 없음을 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.emarketer.com/content/ai-traffic-on-cyber-monday-was-substantive-though-sales-impact-remains-unclear",
+          "note": "HTTP 403 — eMarketer 접근 차단"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-sej-cybermonday",
+          "target": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better/599983/",
+          "note": "Search Engine Journal 원문 직접 열람 — 67%/72%/91%/103% 수치별 정의, 한계·이해관계 비판 확인. '68%'는 본문과 무관한 광고 배너 문구임을 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.retailtouchpoints.com/?p=621887",
+          "note": "도메인 안전성 검사 빈도제한(rate-limited)으로 열람 실패"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://news.adobe.com/news/downloads/pdfs/2026/12/adobe-cyber-week-recap.pdf",
+          "note": "PDF가 압축 바이너리로 저장돼 본문 텍스트 추출 실패"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-bain-similarweb",
+          "target": "https://www.bain.com/insights/ai-is-the-new-search-heres-how-retailers-win-the-answer/",
+          "note": "베인앤드컴퍼니 원문 직접 열람 — Similarweb 인용 'AI 트래픽 1% 미만' 문장, 클릭데이터의 과소평가 가능성, 전환율 약90%↑ 언급 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "src-cmswire-blackfriday",
+          "target": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+          "note": "CMSWire 원문 직접 열람(2026-11-28 공개, 어도비 블랙프라이데이 최종수치 재보도) — 68%(전년38%)·126%(전년74%) 수치와 발표일(11/28), 비교대상(AI 경유 vs 소셜·유료검색 등) 확인"
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-adobe-cybermonday",
+          "name": "Adobe Newsroom, \"U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY\"",
+          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+          "publishedAt": "2026-12-01",
+          "kind": "기업 발표문(1차, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-07T00:05:00Z"
+        },
+        {
+          "id": "src-sej-cybermonday",
+          "name": "Search Engine Journal, \"Cyber Monday AI Visits Converted Better Than Other Traffic\" (Matt G. Southern)",
+          "url": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better/599983/",
+          "publishedAt": "2026-12-02",
+          "kind": "언론보도(2차, 어도비 발표문 분석·비판, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-07T00:08:00Z"
+        },
+        {
+          "id": "src-bain-similarweb",
+          "name": "Bain & Company, \"AI Is the New Search. Here's How Retailers Win the Answer\" (Similarweb 추정 인용)",
+          "url": "https://www.bain.com/insights/ai-is-the-new-search-heres-how-retailers-win-the-answer/",
+          "publishedAt": "2026-11-21",
+          "kind": "컨설팅사 분석(2차 추정 인용, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-07T00:12:00Z"
+        },
+        {
+          "id": "src-cmswire-blackfriday",
+          "name": "CMSWire, \"Who Won Black Friday Conversions? AI in a Landslide\" (Dom Nicastro, 어도비 블랙프라이데이 최종수치 재보도)",
+          "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+          "publishedAt": "2026-11-28",
+          "kind": "언론보도(2차, 어도비 발표문 재보도, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-07T00:16:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-08",
-      "checkedAt": "2026-10-08T00:25:00Z",
-      "status": "published",
-      "reportIds": [
-        "kgx-1220trillion-breakdown-2026-10-08"
-      ],
-      "reason": "이날 첫 실행. 오늘(10/8) 일간 브리핑의 'K-GX 민관 1,220조원' 항목을 계기로, 지금까지 한 번도 선택되지 않은 '한국 산업/정책/SK' 분야를 골랐다(직전 3회차는 글로벌경제·세계정치지정학·반도체/컴퓨팅인프라). 1,220조원의 구성(재정 200조원+기후금융 790조원+α, 기업 220조원)을 원문 대조한 결과, 핵심 요소인 기후금융 790조원이 10/7 신규 발표가 아니라 올해 초 이미 발표되고(아주경제) 9월 집행진도(74.1%, 파이낸셜뉴스)까지 보도된 기존 계획임을 확인했다. 비건뉴스의 비판적 분석(반대근거 탐색)을 통해 '+α' 부분과 220조원 기업투자의 신규성이 설명되지 않았다는 한계도 함께 확인했다. 검색 19회·원문열기(성공 7·실패 1) 8회, 합계 27회를 사용했다."
-    },
     {
       "date": "2026-10-09",
       "checkedAt": "2026-10-09T00:30:00Z",
@@ -19828,6 +19989,15 @@ const RESEARCH_DATA = {
         "china-ai-chip-localization-capacity-gap-2026-12-06"
       ],
       "reason": "12개 분야 중 '중국 반도체 산업'(china-semiconductor)이 2026-11-24 이후 12일간 가장 오래 비어있었다. 비공개 조사대기 큐(2026-12-05 19:31 UTC 기준)에는 해당 ruleId 요청이 없어 12/6 일간 브리핑의 노무라 中AI가속기 국산화 보도를 좁혀 검증했다. BIS 원격접근 규제의 작동 메커니즘(법률자문 MoFo·정책추적 digitalpolicyalert 직접열람)과 노무라 수치(letsdatascience 재보도), 텐센트·알리바바·바이트댄스 2027년 예산 전환 세부(TrendForce, 로이터·닛케이·21jingji 인용) 원문을 직접 대조했다. 반대근거 탐색에서 독립 연구기관 Epoch AI의 화웨이 연산력 추정(2026년 엔비디아의 4%미만, 중국산HBM만 쓸 2028년 시나리오에서도 약1%)과 CUDA 생태계 종속·딥시크 Ascend 전환실패 사례(2025년 배경자료)를 확인해, 노무라가 밝힌 '53%→16% 생산능력 격차'를 뒷받침했다. 검색·원문열기 합계 약 18회(opened 10·failed 3: scmp.com 2건 전면차단, willkie.com PDF바이너리) 사용. 노무라 보고서 원문 자체는 직접 열람하지 못해 재보도로만 확인했고, SCMP 원문도 두 기사 모두 접근이 막혀 각각 대체 출처로 교차검증했다."
+    },
+    {
+      "date": "2026-12-07",
+      "checkedAt": "2026-12-07T00:18:00Z",
+      "status": "published",
+      "reportIds": [
+        "ai-traffic-growth-rate-vs-share-2026-12-07"
+      ],
+      "reason": "12개 분야 중 '사회 / 문화 / 소비'(society-culture-consumer)가 2026-11-25(suneung-ai-cheating-detection-limits) 이후 자동조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-07) 가장 오래 비어있었다. 비공개 조사대기 큐(2026-12-06 18:16 UTC 기준)에는 이 ruleId 요청이 없어, 12/6 일간 브리핑의 '美 사이버먼데이 역대최대 156억달러' 항목이 'AI 트래픽 전년比91%(일부 매체는 68~91%로 다르게 인용)'라고만 적고 그 격차 이유를 설명하지 않은 점을 질문으로 좁혀 검증했다. 어도비의 사이버먼데이 공식 발표문(news.adobe.com, 2026-12-01)과 블랙프라이데이 수치를 재보도한 CMSWire(2026-11-28), 비판적 분석을 한 Search Engine Journal(2026-12-02), 반대근거로 AI트래픽의 전체 비중이 1%미만이라는 베인앤드컴퍼니(2026-11-21, Similarweb 인용)를 직접 열람해 대조했다. '68%'는 블랙프라이데이 전환율 우위(전년38%), '91%'는 사이버먼데이 트래픽 증가율로 서로 다른 날·다른 지표의 수치임을 확인했고, 어도비 블랙프라이데이 발표문 원문 자체는 접근 제한(403·빈도제한·PDF바이너리)으로 직접 열람하지 못해 복수의 독립 재보도로 교차확인했다는 한계를 남겼다. 검색·원문열기 합계 약 13회(opened 6·failed 3·검색 다수) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
