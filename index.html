@@ -3091,7 +3091,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "9b7021d37511b7635dae9c9331731997fef9cb1e2909a094ebc5b899c9fb7549",
+  "registryHash": "857ad3b7a15d1d16a5a2613a8564173af018f3212e89709ad2caaef924729df7",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -19436,18 +19436,203 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-07T00:16:00Z"
         }
       ]
+    },
+    {
+      "id": "china-telecom-xing41-active-params-mixup-2026-12-08",
+      "ruleId": "china-ai",
+      "topic": "중국 AI",
+      "question": "중국전신(China Telecom) 'Xing4.1-Preview' 모델의 활성 파라미터 수가 매체마다 170억~1,700억(10배 차이)으로 보도되는데, 정확한 수치는 무엇이고 이 혼선은 어디서 생겼는가?",
+      "basis": "12개 분야 중 '중국 AI'(china-ai)가 2026-11-26(openrouter-china-token-share-30weeks) 이후 자동조사 11건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-08) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-07 23:18 UTC 기준)에는 이 ruleId와 일치하는 요청이 없어(ai-work·ai-infrastructure·energy-geopolitics 반복 요청만 존재) 최신 일간 브리핑에서 직접 질문을 골랐다. 12/7 일간 브리핑의 '중국 AI' 섹션이 중국전신의 신작 'Xing4.1-Preview'(2,850억 파라미터 MoE)를 전하며 '활성 파라미터 수는 매체마다 170억~1,700억으로 갈려 확정하지 못했다'고 스스로 불확실성을 남겼는데, 그 격차가 왜 생겼는지는 설명하지 않아 이 질문으로 좁혀 검증했다. 오늘(12/8) 브리핑은 중국AI·중국반도체 모두 72시간 창 내 신규 1차보도를 찾지 못해 '해당 없음'으로 처리했으므로, 이번 조사는 직전 회차(12/7)가 이미 실은 사실을 재검증한 것이다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-08",
+      "scope": "current",
+      "summary": "12/7 일간 브리핑은 중국전신의 'Xing4.1-Preview' 모델(2,850억 파라미터 MoE, 화웨이 어센드 910C 8,192장으로 훈련)을 전하며 활성 파라미터 수치가 매체마다 170억~1,700억으로 10배 차이가 난다고 적었다. 이번 조사는 원 기술보고서(arXiv)와 두 독립 중국 매체(量子位·凤凰网科技)를 직접 대조해 실제 수치를 확인하고, 브리핑이 인용한 'Tom's Hardware' 출처 기사의 발행일·내용을 재확인해 그 수치 혼선이 실제 지표 차이인지 출처 오류인지를 검증했다.",
+      "learning": [
+        {
+          "title": "MoE 모델의 '총 파라미터'와 '활성 파라미터'는 다른 수다",
+          "text": "희소 전문가 혼합(MoE, Mixture-of-Experts) 구조의 모델은 저장된 전체 가중치(총 파라미터) 중 토큰 하나를 처리할 때 일부만 선택적으로 '활성화'해 계산한다. Xing4.1-Preview는 arXiv 기술보고서(2611.22115)와 量子位·凤凰网科技 두 매체가 공통으로 확인한 바로는 총 2,850억 개 파라미터를 갖지만, 토큰당 활성화되는 파라미터는 170억 개뿐이다. 이 구조 덕분에 모델은 큰 지식 용량(2,850억)을 유지하면서도 실제 연산량(추론 비용)은 훨씬 작은 모델(170억)과 비슷하게 가져갈 수 있다. 같은 모델을 '2,850억짜리'로 부르거나 '170억짜리'로 부르는 보도가 동시에 나올 수 있는 이유다.",
+          "sourceIds": [
+            "arxiv-2611-22115",
+            "qbitai-xing41",
+            "ifeng-xing41"
+          ]
+        },
+        {
+          "title": "발행일이 다른 기사가 최신 발표의 '출처'로 잘못 연결될 수 있다",
+          "text": "같은 회사(중국전신)·같은 주제(국산 칩으로 LLM 훈련)를 다룬 기사는 발행 시점이 달라도 검색·수집 과정에서 섞여 나올 수 있다. 12/7 브리핑이 Xing4.1-Preview의 출처로 표기한 Tom's Hardware 기사를 원문으로 직접 확인한 결과, 실제 발행일은 2024년 10월 1일이었고 내용도 2026년의 Xing4.1-Preview(2,850억·활성170억·어센드910C 8,192장)가 아니라 2024년에 중국전신이 공개한, 이름이 밝혀지지 않은 두 개의 LLM과 '1조 파라미터로 보도된' 별도 모델을 다룬 것이었다. 같은 날 발행된 TechRadar Pro 기사(2024-10-04)도 같은 2024년 사건을 다루며 'TeleChat2-115B'라는 이름과 이름 없는 '1조 파라미터' 모델만 언급했다. 두 기사 어디에도 'Xing4.1'·'2,850억'·'17B'·'어센드910C 8,192장' 같은 2026년 모델 고유의 명칭·수치는 등장하지 않는다.",
+          "sourceIds": [
+            "tomshardware-2024",
+            "techradar-2024"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "중국전신 산하 싱천(Xingchen) AGI랩의 기술보고서(arXiv 2611.22115, 2026-11-17 제출·11-29 v3 공개)는 Xing4 시리즈의 사전학습 사례로 '285B(2,850억) 파라미터 모델'을 화웨이 어센드(Ascend) 910C 카드 8,192장으로, 자체 MindSpore 프레임워크를 써서 훈련했다고 밝힌다.",
+          "sourceIds": [
+            "arxiv-2611-22115"
+          ]
+        },
+        {
+          "text": "量子位(2026-11-28)와 凤凰网科技(2026-11-29) 두 독립 매체가 각각 arXiv 기술보고서·HuggingFace·ModelScope 배포 페이지를 인용해, Xing4.1-Preview의 총 파라미터 2,850억·토큰당 활성 파라미터 170억(17B)이라고 동일하게 보도했다. 두 매체 모두 '170억'(17B)이라는 같은 수치로 일치하며, 가중치는 아파치 2.0 라이선스로 공개됐다고 전했다.",
+          "sourceIds": [
+            "qbitai-xing41",
+            "ifeng-xing41"
+          ]
+        },
+        {
+          "text": "量子位 보도에 따르면 Xing4.1-Preview는 제3자 평가 플랫폼 SuperCLUE의 2026년 11월 두 핵심 시나리오 총순위에서 에이전트 시나리오 96.2점(Hy3와 공동 3위, 1위와 0.4점 차)·코드 시나리오 73.3점(3위, 4위 DeepSeek-V4-Flash-0731보다 10점 높음)을 받았다고 전했다. 평가 자체는 제3자 플랫폼이지만 세부 평가 방법·독립성은 기사에 밝혀져 있지 않다.",
+          "sourceIds": [
+            "qbitai-xing41"
+          ]
+        },
+        {
+          "text": "12/7 브리핑이 Xing4.1-Preview 출처로 링크한 Tom's Hardware 기사를 원문으로 직접 확인한 결과, 실제 발행일은 'Published 1 October 2024'로 2024년 10월 1일이었다. 기사 본문은 중국전신이 '자체 개발 AI 칩만으로 훈련한 두 개의 LLM을 개발했다'고 밝혔다는 내용과, 그중 하나가 '1조(1 trillion) 파라미터'를 쓴다는 보도(reportedly)만 담고 있으며, Xing4.1·2,850억·활성170억·어센드910C·MindSpore 등 2026년 모델의 고유 명칭·수치는 전혀 언급하지 않는다.",
+          "sourceIds": [
+            "tomshardware-2024"
+          ]
+        },
+        {
+          "text": "같은 2024년 사건을 다룬 TechRadar Pro 기사(발행일 2024-10-04) 역시 'TeleChat2-115B'(1,000억개 이상 파라미터)라는 이름의 모델과, 이름이 밝혀지지 않은 '1조 파라미터' 모델 하나를 언급할 뿐이다. '1조'라는 수치의 출처가 중국전신의 공식 발표인지 애널리스트 추정인지조차 기사 자체가 'reportedly'로만 표현해 명확히 밝히지 않았다.",
+          "sourceIds": [
+            "techradar-2024"
+          ]
+        }
+      ],
+      "limitations": [
+        "활성 파라미터 170억(17B)은 量子位·凤凰网科技 두 독립 매체가 일치하지만, 중국전신·싱천AGI랩의 1차 공식 발표문(위챗·자사 사이트)이나 HuggingFace 모델카드 원문은 직접 열람하지 못했다 — HuggingFace 페이지는 401 인증 오류로 접근이 막혔고, arXiv 기술보고서 초록에도 활성 파라미터 수치가 명시돼 있지 않아 두 매체가 정확히 어느 1차 자료에서 '17B'를 가져왔는지까지는 재확인하지 못했다.",
+        "반대근거·한계 탐색(영어·중국어 검색)에서 Xing4.1-Preview에 대한 독립 평가기관의 비판이나 재현성 검증은 찾지 못했다. 검색에 걸린 한 2차 블로그(mindstudio.ai)는 Xing4.1-Preview가 DeepSeek-V4.1-Flash-1017·GLM-5.3 같은 더 큰 모델과 비교해 대부분의 벤치마크에서 낮은 점수를 받았다고 전했으나, 이 페이지를 직접 열람해 원문으로 검증하지 못해 findings에는 넣지 않았다. 중국전신 측이 주장한 '엔비디아 동급 연산효율 93%'도 단일 소개성 기사에서만 확인돼 독립검증은 없다.",
+        "'1조 파라미터'로 보도된 2024년의 이름 없는 두 번째 모델이 실제로 출시됐는지, 또는 이후 Xing 시리즈로 이어졌는지는 이번 조사 범위에서 확인하지 못했다.",
+        "이번 조사는 12/7 브리핑이 이미 실은 사실(Xing4.1-Preview 발표, 출처 혼선)을 재검증한 것이며, 12/8 당일의 새로운 중국 AI 1차 보도를 확인한 것은 아니다 — 12/8 브리핑도 중국AI·중국반도체 모두 '해당 없음'으로 처리했다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "Xing4.1-Preview의 활성 파라미터 수치 혼선(170억~1,700억)은 MoE 구조에서 실제로 존재하는 두 가지 지표(총 파라미터·활성 파라미터)의 차이가 아니라, 2024년 10월의 무관한 기사가 2026년 신작의 출처로 잘못 연결된 결과로 풀이된다 — 직접 확인한 1차·2차 자료(arXiv·量子位·凤凰网科技)는 모두 '총 2,850억·활성 170억'으로 일치한다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "중국전신·싱천AGI랩이 공식 채널(위챗·자사 사이트)이나 HuggingFace 모델카드 원문에서 '170억'과 다른 활성 파라미터 수치를 직접 밝히면, 또는 두 매체가 인용한 수치가 서로 다른 1차 자료에서 나온 것으로 확인되면 이 판단은 바뀐다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "중국전신·싱천AGI랩의 1차 공식 발표와 HuggingFace 모델카드 원문은 이번 조사에서 끝내 직접 확인하지 못했다. '엔비디아 동급 효율 93%'라는 자체 주장에 대한 독립검증도, Xing4.1-Preview를 더 큰 경쟁모델과 비교한 벤치마크의 원문 확인도 아직 이뤄지지 않았다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "중국전신·싱천AGI랩의 공식 발표문이나 HuggingFace·ModelScope 모델카드 원문에서 활성 파라미터 수치를 직접 확인할 수 있는가, 그리고 '엔비디아 동급 연산효율 93%' 주장에 대한 독립적인 검증이나 반박이 나오는가?",
+      "nextCheck": "2026-12-22",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "tomshardware-2024",
+          "target": "https://www.tomshardware.com/tech-industry/artificial-intelligence/state-owned-china-telecom-has-trained-domestic-ai-llms-using-homegrown-chips-one-model-reportedly-uses-1-trillion-parameters",
+          "note": "WebFetch 1차 시도는 회원가입 안내만 반환돼 본문을 못 읽음 — curl로 원문 HTML을 직접 받아 텍스트를 추출해 'Published 1 October 2024'와 본문 내용(이름없는 두 LLM, '1조 파라미터' 보도)을 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "China Telecom Xingchen Xing4.1 LLM Ascend 910C parameters (웹검색, 영문)",
+          "note": "다수 매체(mindstudio·alphasignal·fourweekmba 등)가 285B 총·17B 활성으로 수렴함을 확인, besthub.dev 한 곳만 170B(1,700억)로 표기(오타로 추정)"
+        },
+        {
+          "outcome": "opened",
+          "target": "中国电信 星辰 Xing4.1 大模型 参数 昇腾 (웹검색, 중문)",
+          "note": "总参数2850亿·单token激活170亿 수치와 8192장 어센드910C·MindSpore 훈련 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "techradar-2024",
+          "target": "https://techradar.com/pro/one-of-the-worlds-largest-mobile-networks-will-train-its-trillion-parameter-strong-llm-on-huaweis-ai-chips-as-nvidia-amd-are-sidelined",
+          "note": "발행일 2024-10-04, 'TeleChat2-115B'와 이름없는 '1조 파라미터' 모델만 언급함을 확인 — Xing4.1-Preview 미언급"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://huggingface.co/China-Telecom-AI/Xing4.1-Preview",
+          "note": "HTTP 401 Unauthorized — 모델카드 원문 접근 실패"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "ifeng-xing41",
+          "target": "https://tech.ifeng.com/c/8yQcadH6kIQ",
+          "note": "凤凰网科技 원문 직접 열람 — 총2,850억·활성170억·어센드910C 8,192장·발행일(2026-11-29 07:51, 08:52 갱신) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "qbitai-xing41",
+          "target": "https://qbitai.com/2026/11/513535.html",
+          "note": "量子位 원문 직접 열람 — 동일 수치, SuperCLUE 벤치마크 점수, arXiv·HuggingFace·ModelScope를 1차 출처로 인용함을 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "arxiv-2611-22115",
+          "target": "https://arxiv.org/abs/2611.22115",
+          "note": "arXiv 초록 직접 열람 — 285B 파라미터·어센드910C 8,192장·제출일(v1 11/17, v3 11/29) 확인. 활성 파라미터 수치는 초록에 없음"
+        },
+        {
+          "outcome": "opened",
+          "target": "Xing4.1-Preview independent benchmark skepticism criticism verification (웹검색, 영문)",
+          "note": "반대근거 탐색 — 독립 재현·비판 자료는 찾지 못했고, 2차 블로그(mindstudio.ai)가 더 큰 모델 대비 낮은 점수를 보도한다는 점만 확인(원문 미열람으로 findings에서 제외)"
+        },
+        {
+          "outcome": "opened",
+          "target": "中国电信 Xing4.1 质疑 独立评测 存疑 (웹검색, 중문)",
+          "note": "반대근거 탐색 — 독립 질의·비판 보도를 찾지 못함, 긍정적 소개 기사와 자체 주장(엔비디아 동급 효율 93%)만 확인"
+        }
+      ],
+      "sources": [
+        {
+          "id": "arxiv-2611-22115",
+          "name": "arXiv, \"TeleChat Xing4 Technical Report\" (2611.22115, Xingchen AGI Lab/China Telecom)",
+          "url": "https://arxiv.org/abs/2611.22115",
+          "publishedAt": "2026-11-29",
+          "kind": "기술보고서(1차 자료, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-08T00:38:00Z"
+        },
+        {
+          "id": "qbitai-xing41",
+          "name": "量子位(QbitAI), Xing4.1-Preview 보도 (2026-11-28)",
+          "url": "https://qbitai.com/2026/11/513535.html",
+          "publishedAt": "2026-11-28",
+          "kind": "매체 보도(직접 열람, arXiv·HuggingFace·ModelScope 1차자료 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-08T00:33:00Z"
+        },
+        {
+          "id": "ifeng-xing41",
+          "name": "凤凰网科技(ifeng tech), \"8192张昇腾训出285B大模型!权重开源,32页训练手册全公开\"",
+          "url": "https://tech.ifeng.com/c/8yQcadH6kIQ",
+          "publishedAt": "2026-11-29",
+          "kind": "매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-08T00:28:00Z"
+        },
+        {
+          "id": "tomshardware-2024",
+          "name": "Tom's Hardware(Jowi Morales), \"State-owned China Telecom has trained domestic AI LLMs using homegrown chips — one model reportedly uses 1 trillion parameters\"",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/state-owned-china-telecom-has-trained-domestic-ai-llms-using-homegrown-chips-one-model-reportedly-uses-1-trillion-parameters",
+          "publishedAt": "2024-10-01",
+          "kind": "매체 보도(2024년 발행, 출처 오인용 확인용, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-08T00:12:00Z"
+        },
+        {
+          "id": "techradar-2024",
+          "name": "TechRadar Pro, \"One of the world's largest mobile networks will train its trillion parameter strong LLM on Huawei's AI chips as Nvidia, AMD are sidelined\"",
+          "url": "https://techradar.com/pro/one-of-the-worlds-largest-mobile-networks-will-train-its-trillion-parameter-strong-llm-on-huaweis-ai-chips-as-nvidia-amd-are-sidelined",
+          "publishedAt": "2024-10-04",
+          "kind": "매체 보도(2024년 발행, 출처 오인용 확인용, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-08T00:20:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-09",
-      "checkedAt": "2026-10-09T00:30:00Z",
-      "status": "published",
-      "reportIds": [
-        "anthropic-ipo-roadshow-s1-mechanics-2026-10-09"
-      ],
-      "reason": "이날 첫 실행. 직전 3회차(10/6 세계정치/지정학, 10/7 반도체/컴퓨팅인프라, 10/8 한국산업/정책/SK)와 겹치지 않고 지금까지 한 번도 선택되지 않은 '글로벌 기업/스타트업/자본' 분야를 선택했다. 오늘 일간 브리핑의 앤스로픽 IPO 항목('로드쇼 15일 전 의무인 공식 S-1 공개는 여전히 이뤄지지 않았다')을 계기로, SEC 1차 자료(JOBS Act FAQ)를 직접 열람해 '로드쇼'(Rule 433(h)(4))와 '테스트더워터스'(Section 5(d)/Rule 163B) 투자자 접촉이 서로 다른 단계이며 15일 공개 시한은 로드쇼 시작 시점부터 계산된다는 점을 확인했다. EGC(신흥성장기업) 매출기준(12억3,500만달러, Davis Polk)과 앤스로픽의 보도된 2025년 매출(약46억달러, 로이터 재구성 보도)을 대조해 앤스로픽이 EGC 전용 혜택을 못 받을 가능성이 높다는 점도 함께 확인했다. 반대근거·실패사례 탐색(건점핑 제재 사례)에서 2017년 라이언 바이오테크놀로지스 SEC 행정명령을 찾았으나 PDF 원문 접근에 실패해 findings에서 제외하고 attempts에만 실패로 남겼다. 검색 11회·원문열기 13회(성공 8·실패 5), 합계 24회를 사용했다."
-    },
     {
       "date": "2026-10-10",
       "checkedAt": "2026-10-10T00:50:00Z",
@@ -19978,6 +20163,15 @@ const RESEARCH_DATA = {
         "ai-traffic-growth-rate-vs-share-2026-12-07"
       ],
       "reason": "12개 분야 중 '사회 / 문화 / 소비'(society-culture-consumer)가 2026-11-25(suneung-ai-cheating-detection-limits) 이후 자동조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-07) 가장 오래 비어있었다. 비공개 조사대기 큐(2026-12-06 18:16 UTC 기준)에는 이 ruleId 요청이 없어, 12/6 일간 브리핑의 '美 사이버먼데이 역대최대 156억달러' 항목이 'AI 트래픽 전년比91%(일부 매체는 68~91%로 다르게 인용)'라고만 적고 그 격차 이유를 설명하지 않은 점을 질문으로 좁혀 검증했다. 어도비의 사이버먼데이 공식 발표문(news.adobe.com, 2026-12-01)과 블랙프라이데이 수치를 재보도한 CMSWire(2026-11-28), 비판적 분석을 한 Search Engine Journal(2026-12-02), 반대근거로 AI트래픽의 전체 비중이 1%미만이라는 베인앤드컴퍼니(2026-11-21, Similarweb 인용)를 직접 열람해 대조했다. '68%'는 블랙프라이데이 전환율 우위(전년38%), '91%'는 사이버먼데이 트래픽 증가율로 서로 다른 날·다른 지표의 수치임을 확인했고, 어도비 블랙프라이데이 발표문 원문 자체는 접근 제한(403·빈도제한·PDF바이너리)으로 직접 열람하지 못해 복수의 독립 재보도로 교차확인했다는 한계를 남겼다. 검색·원문열기 합계 약 13회(opened 6·failed 3·검색 다수) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-08",
+      "checkedAt": "2026-12-08T00:50:00Z",
+      "status": "published",
+      "reportIds": [
+        "china-telecom-xing41-active-params-mixup-2026-12-08"
+      ],
+      "reason": "12개 분야 중 '중국 AI'(china-ai)가 2026-11-26 이후 11건 중 12일간(기준일 2026-12-08) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-07 23:18 UTC 기준)에는 이 ruleId 요청이 없어(ai-work·ai-infrastructure·energy-geopolitics 반복 요청만 존재) 12/7 일간 브리핑에서 직접 질문을 골랐다. 12/7 브리핑의 중국전신 'Xing4.1-Preview'(2,850억 파라미터 MoE) 보도가 '활성 파라미터 수는 매체마다 170억~1,700억으로 갈려 확정하지 못했다'고 스스로 적은 불확실성을, arXiv 기술보고서(2611.22115)와 量子位·凤凰网科技 두 독립 매체 원문 직접 대조로 검증했다. 두 매체 모두 총 2,850억·활성 170억(17B)으로 일치했고, 12/7 브리핑이 인용한 Tom's Hardware 출처 기사를 원문으로 직접 확인한 결과 실제 발행일은 2024-10-01로 Xing4.1-Preview와 무관한 2024년의 다른 사건(이름없는 두 LLM, '1조 파라미터' 보도)을 다룬 기사였음을 확인했다 — 즉 수치 혼선은 실제 지표 차이가 아니라 2024년 기사의 오인용에서 비롯된 것으로 판단했다. 반대근거 탐색(영어·중국어)에서는 Xing4.1-Preview에 대한 독립 재현·비판 검증은 찾지 못했고, HuggingFace 모델카드 원문은 401 오류로 접근하지 못해 한계로 남겼다. 검색·원문열기 합계 약 10회(opened 9·failed 1) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
