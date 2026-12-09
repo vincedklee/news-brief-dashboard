@@ -3089,7 +3089,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "857ad3b7a15d1d16a5a2613a8564173af018f3212e89709ad2caaef924729df7",
+  "registryHash": "e7518df0f9ca05cf9393801c2037943d7250f21d14f24c077eed2e0592d8f859",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -19628,18 +19628,287 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-08T00:20:00Z"
         }
       ]
+    },
+    {
+      "id": "saxony-anhalt-afd-premier-vote-mechanism-2026-12-09",
+      "ruleId": "saxony-anhalt-afd-premier-vote-mechanism",
+      "topic": "세계 정치 / 지정학",
+      "question": "작센안할트주에서 AfD 소속 주지사가 자당 의석(39석)보다 많은 44표로 선출된 메커니즘은 무엇이며, '2차대전 후 독일 첫 극우 주정부'라는 평가는 어떤 근거에 선 것인가?",
+      "basis": "12개 분야 중 '세계 정치 / 지정학'이 2026-11-20(shenzhen-trilateral-declaration) 이후 자동조사 12건 중 한 번도 선정되지 않아 19일간(기준일 2026-12-09) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-08 20:53 UTC 기준)에는 이 분야와 일치하는 요청이 없어(ai-infrastructure·energy-geopolitics·ai-work 반복 요청만 존재) 오늘 일간 브리핑에서 직접 질문을 골랐다. 12/9 브리핑 '세계 정치 / 지정학' 섹션이 '독일 작센안할트주, AfD 소속 주지사 선출 — 2차대전 후 독일 첫 극우 주정부'라고 전했는데, 왜 AfD가 과반 의석 없이도 과반 득표로 당선됐는지, 그리고 '첫 극우 주정부'라는 평가의 근거가 무엇인지는 설명하지 않아 이 질문으로 좁혀 검증했다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-09",
+      "scope": "current",
+      "summary": "12/9 브리핑이 전한 작센안할트 AfD 주지사(울리히 지그문트) 선출을 ORF·taz 원문 직접 대조로 검증해, AfD가 83석 중 39석뿐인데도 2차 투표에서 과반(44표)을 얻어 당선된 득표 구조와 주헌법상 투표 절차를 확인했다. 아울러 '2차대전 후 독일 첫 극우 주정부'라는 평가의 근거를 법률매체·배경자료로 대조했다.",
+      "learning": [
+        {
+          "title": "독일 주지사 선거는 비밀투표라 소속 정당과 다르게 투표해도 드러나지 않는다",
+          "text": "작센안할트 주헌법 제65조에 따라 주지사는 의회에서 비공개(비밀) 투표로 선출된다. 1·2차 투표는 재적의원 과반(83명 중 42표)이 필요하고, 이를 못 채우면 7일 내 재투표, 그래도 안 되면 14일 내 의회 조기해산을 표결(역시 과반 필요)하며, 해산이 부결되면 즉시 3차 투표로 넘어가 투표자 중 다수(기권 제외)로 결정된다. 비밀투표이기 때문에 의원 개인이 소속 정당의 공개 입장과 다르게 투표해도 사후에 누가 그렇게 했는지 공식적으로 확인할 방법이 없다.",
+          "sourceIds": [
+            "beck-aktuell",
+            "orf"
+          ]
+        },
+        {
+          "title": "의석 39석으로도 투표에서는 44표를 받을 수 있는 셈법",
+          "text": "AfD는 83석 중 39석으로 과반(42표)에 3표가 부족했지만, 2차 투표에서 지그문트는 44표를 받아 당선됐다. 기권 5표는 사전에 지그문트 반대·보이콧 입장을 밝힌 BSW(5석)와 숫자가 일치한다. 남은 83-39-5=39석(CDU·SPD·녹색·좌파) 중 지셩(CDU측 후보) 25표·폰 안게른(좌파) 9표를 더해도 34표뿐이라, 나머지 5표가 비밀투표를 통해 다른 정당 의원에게서 AfD 후보로 넘어간 것으로 계산된다. 즉 의석 수 자체가 아니라 비밀투표에서의 이탈표가 과반을 만들었다.",
+          "sourceIds": [
+            "orf",
+            "taz"
+          ]
+        },
+        {
+          "title": "'극우'라는 평가는 의견이 아니라 헌법보호청의 공식 분류에 근거한다",
+          "text": "ORF는 AfD를 '확실한 극우(gesichert rechtsextremistisch)'로 분류된 정당이라고 전했다. 이는 독일에서 정당을 '극우'로 지칭할 때 통상 헌법보호청(Verfassungsschutz)의 공식 등급 분류를 근거로 삼는다는 것을 보여주는 사례다 — 다만 이번 조사에서 헌법보호청 분류 문서 원문까지 직접 확인하지는 못했다.",
+          "sourceIds": [
+            "orf"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "1차 투표(12/8): 지그문트 41표로 과반 42표에 1표 못 미쳐 낙선. taz는 경쟁 후보 득표를 지셩(CDU) 26표, 폰 안게른(좌파) 10표로 기록했다(ORF는 1차 경쟁후보 득표를 보도하지 않음).",
+          "sourceIds": [
+            "orf",
+            "taz"
+          ]
+        },
+        {
+          "text": "2차 투표(같은 날): 지그문트 44표로 과반(42표)을 넘겨 당선. 지셩(CDU) 25표, 폰 안게른(좌파) 9표, 기권 5표 — 이 수치는 ORF·taz 두 독립 매체가 동일하게 확인했다(41+25+9+5=... 2차 합산 44+25+9+5=83으로 재적 전원과 일치).",
+          "sourceIds": [
+            "orf",
+            "taz"
+          ]
+        },
+        {
+          "text": "AfD 의석은 39석뿐이라 44표 중 최소 5표는 다른 정당 의원에게서 나온 것으로 계산된다. 녹색당·SPD는 그 표가 CDU에서 나왔다고 주장했고, CDU 원내대표 슐체는 이탈표를 던진 의원들이 '투표함 뒤에 숨었다'고 비판했지만, CDU 측은 자당 의원 전원이 지셩에게 투표했다고 주장해 상충된다. 비밀투표라 공식적으로 누구인지는 확인되지 않았다.",
+          "sourceIds": [
+            "taz"
+          ]
+        },
+        {
+          "text": "주헌법(Landesverfassung Sachsen-Anhalt) 제65조는 1·2차 투표에 재적의원 과반(42/83), 3차 투표부터는 투표자 중 다수(기권 불포함)를 요구한다고 법률매체 beck-aktuell이 설명했다. 이번 선거는 3차 투표까지 가지 않고 2차에서 과반을 얻어 끝났다.",
+          "sourceIds": [
+            "beck-aktuell"
+          ]
+        },
+        {
+          "text": "당선 이후 메르츠 총리는 '깊은 단절(tiefe Zäsur)'이라 평가했고, 바이델·키클(AfD)은 '역사적인 날'이라 밝혔다. 슈타인마이어 대통령은 기본법 수호 의무를 강조했으며, 이스라엘 야드바셈·독일유대인중앙위원회·신티·로마 중앙위원회가 우려를 표명했다.",
+          "sourceIds": [
+            "orf"
+          ]
+        },
+        {
+          "text": "taz가 확인한 지그문트 내각(12/8 15:55 기준)은 전원 남성으로, 주정부수반실장 노트두르프트(과거 금지된 신나치 단체 소속 전력), 재정경제부 장관 쿠르트(과거 CDU 정치인, 이후 극우권과 접촉 전력) 등을 포함한다.",
+          "sourceIds": [
+            "taz"
+          ]
+        }
+      ],
+      "limitations": [
+        "5표의 정확한 출처(어느 정당·누구)는 비밀투표 특성상 공식적으로 확인되지 않았다. 녹색당·SPD는 CDU 이탈표라고 주장하고 CDU는 이를 부인해, 상호 비난만 있을 뿐 독립적으로 검증된 사실은 아니다.",
+        "'2차대전 후 독일 첫 극우 주정부'라는 표현은 Al Jazeera 등 매체가 그대로 썼지만, 그 역사적 비교의 전수조사 근거를 직접 제시한 1차 자료는 찾지 못했다. 독일 연방정치교육원(bpb)의 극우정당 역사 자료(2026-09-09 갱신)는 SRP·DRP·NPD·DVU 등 과거 극우정당이 주의회 진입까지는 했다고 서술하지만 주정부를 구성·주도한 사례는 언급하지 않는다 — 이는 그런 전례가 없었다는 간접적 근거일 뿐, 그 자료가 '전례 없음'을 명시적으로 확인한 것은 아니다.",
+        "1932년 안할트주에서 나치당(NSDAP)이 연정에 참여했다는 주장이 한 기사의 독자 댓글에서 제기됐으나, 이는 2차대전 종전(1945) 이전 사례이고 신뢰할 수 있는 1차 출처로 직접 확인하지 못해 findings에서 제외했다.",
+        "오늘 브리핑이 인용한 Financial Times 원문은 접근이 막혀(도구 제한) 직접 열람하지 못했고, 작센안할트 주헌법 PDF 원문도 바이너리 인코딩 문제로 직접 읽지 못해 제65조 내용은 법률매체(beck-aktuell)의 재서술로만 확인했다.",
+        "지그문트는 3차 투표의 '투표자 단순다수' 규정에 의존하지 않고 2차 투표에서 재적 과반(44표)으로 당선됐다 — 즉 소수의석 정당이 3차 투표의 느슨한 기준을 활용한 사례가 아니라, 비밀투표에서 이탈표를 얻어 과반 자체를 직접 달성한 사례다. 왜 다른 정당 의원들이 공개적으로는 반대 입장을 유지하면서 비밀투표에서는 찬성했는지는 이번 조사에서 추정 이상으로 확인하지 못했다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "ORF·taz가 교차확인한 득표(44 대 필요 42)로 볼 때, AfD는 의석 자체의 힘으로 과반을 만든 것이 아니라 비밀투표에서 다른 정당 의원 최소 5명의 이탈표를 얻어 당선된 것으로 풀이된다 — '극우 정당이 다수를 얻었다'기보다 '비밀투표가 다른 정당들의 반(反)AfD 공동전선에 균열을 냈다'는 쪽에 더 가깝다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "이탈표를 던진 의원의 신원·소속 정당이 당 차원의 조사·탈당·제명 등으로 공개 확인되거나, CDU가 주장하는 '전원 지셩에게 투표했다'는 설명을 뒷받침하는 추가 증거(예: 정족수 불일치 해명)가 나오면 이 풀이는 수정돼야 한다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "5표의 정확한 출처는 비밀투표라 공식적으로 끝내 확인되지 않을 수 있다. '2차대전 후 첫 극우 주정부'라는 평가의 역사적 전례 전수조사를 제시한 1차 자료도 아직 나오지 않았고, 소수여당 체제인 지그문트 정부가 예산안 등 실제 입법에서 이탈표에 계속 의존할 수 있을지도 확인되지 않았다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "이탈표를 던진 의원의 소속 정당이 추후 당 내부조사·탈당·제명 등으로 공개 확인되는가, 그리고 AfD 소수여당 체제가 예산안 등 실제 입법 표결에서도 과반을 계속 얻을 수 있는가?",
+      "nextCheck": "2026-12-23",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "target": "Saxony-Anhalt AfD Minister-President elected December 2026 (웹검색, 영문)",
+          "note": "선거 결과(9/6, 43.8%, 39석)와 당선 요건(42표) 배경 확인, 12/8 당일 투표 결과는 미확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Sachsen-Anhalt Landtag Ministerpräsident Wahl AfD 8. Dezember 2026 (웹검색, 독문)",
+          "note": "3차 투표까지의 절차 개요만 확인, 당일 결과 미확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Siegmund Ministerpräsident gewählt AfD Sachsen-Anhalt 8. Dezember Ergebnis Wahlgang (웹검색, 독문)",
+          "note": "결과 미확인, 절차 재확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Verfassung Sachsen-Anhalt Ministerpräsident Wahl drei Wahlgänge einfache Mehrheit (웹검색, 독문)",
+          "note": "제65조 투표 라운드별 다수결 기준(1·2차 절대다수, 3차 단순다수) 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Rechtsgrundlagen/Gesetze_8.WP/20260601_Landesverfassung_LV1.pdf",
+          "note": "PDF 바이너리 인코딩 문제로 조문 원문 직접 열람 실패"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "beck-aktuell",
+          "target": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/landtag-sachsen-anhalt-ministerpraesident-wahl-siegmund-afd-patt-2026-09-08",
+          "note": "법률매체 원문 직접 열람 — 주헌법 제65조 투표 절차(1·2차 과반 42표, 3차 투표자 다수·기권 불포함) 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Siegmund zum Ministerpräsidenten gewählt zweiter Wahlgang Stimmen (웹검색, 독문)",
+          "note": "결과 미확인, 산술적 셈법(39+BSW5=44 가능성 등) 배경만 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Siegmund Ministerpräsident AfD gewählt Magdeburg historisch seit 1945 (웹검색, 독문)",
+          "note": "결과 미확인, '역사적'이라는 사전 프레이밍만 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f",
+          "note": "도구 접근 제한(Unable to fetch from www.ft.com)으로 원문 열람 실패 — 오늘 브리핑 인용 출처였으나 교차검증에서 제외"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "aljazeera-wwii-frame",
+          "target": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii",
+          "note": "직접 열람 — 지그문트 취임선서, '2차대전 후 첫 극우 주정부' 표현 확인, 단 역사적 비교 근거는 제시하지 않음을 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Reuters OR DW Siegmund Saxony-Anhalt premier AfD December 8 vote count abstentions (웹검색, 영문)",
+          "note": "결과 미확인, BSW 기권 방침과 당선 요건만 재확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "tagesschau Siegmund Ministerpräsident Sachsen-Anhalt Wahlergebnis Stimmen Enthaltung (웹검색, 독문)",
+          "note": "결과 미확인, 의석수·필요표수 배경만 재확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Ministerpräsident Sachsen-Anhalt Siegmund Wahlgang Dezember 2026 vereidigt (웹검색, 독문)",
+          "note": "결과 미확인, 투표 전 보도만 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Siegmund first AfD state premier Germany sworn in third round votes cast (웹검색, 영문)",
+          "note": "2020년 튀링엔 케메리히 사례(3차 투표 45대44, AfD 표가 FDP 후보에게 이동)를 반론·비교 사례로 확인, 이번 사건 결과는 미확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Landtag Sachsen-Anhalt Siegmund Ministerpräsident gewählt 42 Stimmen ODER 40 Stimmen (웹검색, 독문, 확장검색)",
+          "note": "ORF 기사(44/25/9/5표) 최초 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "orf",
+          "target": "https://orf.at/stories/3450436/",
+          "note": "직접 열람 — 1차(41표)·2차(44/25/9/5표) 투표 결과, 메르츠·바이델·슈타인마이어 반응, AfD '확실한 극우' 분류 언급 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "taz",
+          "target": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236811/",
+          "note": "직접 열람(앞 100,000자) — ORF와 동일한 2차 투표 수치 교차확인, 내각 명단, 5표 출처를 둘러싼 정당 간 비난 공방 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Sachsen-Anhalt Siegmund fünf Stimmen geheime Wahl Abgeordnete CDU SPD Grüne Überraschung (웹검색, 독문)",
+          "note": "반대근거·한계 탐색 — 10/6 주의회 의장(Rausch) 선출 때도 유사한 이탈표(4표) 논란이 있었음을 확인, 이번 주지사 선거의 5표와는 별개 사건"
+        },
+        {
+          "outcome": "opened",
+          "target": "erste rechtsextreme Landesregierung seit 1945 Vergleich NPD DRP Geschichte Deutschland (웹검색, 독문)",
+          "note": "반대근거·한계 탐색 — NPD는 7개 주의회 진입에 그쳤고 주정부 참여 기록은 검색에서 확인되지 않음"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "news4teachers",
+          "target": "https://www.news4teachers.de/2026/05/was-droht-wenn-rechtsextreme-erstmals-nach-1945-wieder-ein-bundesland-regieren/",
+          "note": "직접 열람 — 선거 전(5/21) '2차대전 후 첫 극우 주정부'라는 프레이밍이 이미 전문가 경고 보도에서 쓰였음을 확인, 역사적 전례 비교 자료는 제시되지 않음을 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Siegmund Minderheitsregierung Kritik 'nicht wirklich' Mehrheit AfD Regierung fragil Kommentar (웹검색, 독문)",
+          "note": "반대근거·한계 탐색 — 소수여당 안정성에 대한 논쟁 배경만 확인, 오늘 결과와 직접 연결되는 비판은 찾지 못함"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "bpb-rechtsextremismus",
+          "target": "https://www.bpb.de/themen/rechtsextremismus/dossier-rechtsextremismus/581268/rechtsextremismus-in-deutschland-seit-1945/",
+          "note": "직접 열람 — SRP·DRP·NPD·DVU의 주의회 진입 사례는 서술하나 주정부 구성·주도 사례는 언급하지 않음을 확인(2026-09-09 갱신)"
+        }
+      ],
+      "sources": [
+        {
+          "id": "orf",
+          "name": "ORF(news.ORF.at), \"Sachsen-Anhalt: Siegmund erster AfD-Ministerpräsident\"",
+          "url": "https://orf.at/stories/3450436/",
+          "publishedAt": "2026-12-08",
+          "kind": "매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-09T00:05:00Z"
+        },
+        {
+          "id": "taz",
+          "name": "taz, \"Wahl in Sachsen-Anhalt: Siegmund stellt Kabinett vor: teils Ex-CDUler, alles Männer\"",
+          "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236811/",
+          "publishedAt": "2026-12-08",
+          "kind": "매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-09T00:08:00Z"
+        },
+        {
+          "id": "beck-aktuell",
+          "name": "beck-aktuell, \"Landtag Sachsen-Anhalt: Ministerpräsidentenwahl Siegmund/AfD — Patt?\"",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/landtag-sachsen-anhalt-ministerpraesident-wahl-siegmund-afd-patt-2026-09-08",
+          "publishedAt": "2026-09-08",
+          "kind": "법률매체 보도(직접 열람, 헌법 조항 설명·배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-08T23:50:00Z"
+        },
+        {
+          "id": "aljazeera-wwii-frame",
+          "name": "Al Jazeera, \"Germany's far-right AfD takes power in a state, a first since WWII\"",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii",
+          "publishedAt": "2026-12-08",
+          "kind": "매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-08T23:40:00Z"
+        },
+        {
+          "id": "news4teachers",
+          "name": "news4teachers, \"Was droht, wenn Rechtsextreme erstmals nach 1945 wieder ein Bundesland regieren\"",
+          "url": "https://www.news4teachers.de/2026/05/was-droht-wenn-rechtsextreme-erstmals-nach-1945-wieder-ein-bundesland-regieren/",
+          "publishedAt": "2026-05-21",
+          "kind": "매체 보도(직접 열람, 선거 전 배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-09T00:12:00Z"
+        },
+        {
+          "id": "bpb-rechtsextremismus",
+          "name": "bpb(독일 연방정치교육원), \"Rechtsextremismus in Deutschland seit 1945\"",
+          "url": "https://www.bpb.de/themen/rechtsextremismus/dossier-rechtsextremismus/581268/rechtsextremismus-in-deutschland-seit-1945/",
+          "publishedAt": "2026-09-09",
+          "kind": "공공기관 자료(직접 열람, 배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-09T00:16:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-10",
-      "checkedAt": "2026-10-10T00:50:00Z",
-      "status": "published",
-      "reportIds": [
-        "ai-work-productivity-conditions-2026-10-10"
-      ],
-      "reason": "이날 첫 실행. 조사대기.json에 10/3부터 매일 재등록된 ai-work 질문이 7일 넘게 처리되지 않아 선택했다. 직전 3회차(10/7 반도체/컴퓨팅인프라, 10/8 한국산업/정책/SK, 10/9 글로벌기업/스타트업/자본)와 겹치지 않는 'AI/디지털기술' 분야다. 2026년 NBER 워킹페이퍼 2건(34836·34984, 서로 다른 임원 설문)과 세인트루이스 연은의 실적콜 분석(1차 자료 직접 열람)을 대조해 '지난 3년간 효과 없음'과 '효과 있음'이라는 상반된 임원 설문 결과, 그리고 'AI 생산성 발언의 95%가 미래지향'이라는 점을 확인했다. 2025년 MIT NANDA '95% 실패율' 보고서는 원문 PDF 접근에 실패해 Fortune 인터뷰 기사로 대체 확인했고, 와튼스쿨 교수·Futuriom의 방법론 비판(반대 근거)도 함께 확인했다. 검색 6회·원문열기 10회(성공 9·실패 1), 합계 16회를 사용했다."
-    },
     {
       "date": "2026-10-11",
       "checkedAt": "2026-10-11T00:17:00Z",
@@ -20170,6 +20439,15 @@ const RESEARCH_DATA = {
         "china-telecom-xing41-active-params-mixup-2026-12-08"
       ],
       "reason": "12개 분야 중 '중국 AI'(china-ai)가 2026-11-26 이후 11건 중 12일간(기준일 2026-12-08) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-07 23:18 UTC 기준)에는 이 ruleId 요청이 없어(ai-work·ai-infrastructure·energy-geopolitics 반복 요청만 존재) 12/7 일간 브리핑에서 직접 질문을 골랐다. 12/7 브리핑의 중국전신 'Xing4.1-Preview'(2,850억 파라미터 MoE) 보도가 '활성 파라미터 수는 매체마다 170억~1,700억으로 갈려 확정하지 못했다'고 스스로 적은 불확실성을, arXiv 기술보고서(2611.22115)와 量子位·凤凰网科技 두 독립 매체 원문 직접 대조로 검증했다. 두 매체 모두 총 2,850억·활성 170억(17B)으로 일치했고, 12/7 브리핑이 인용한 Tom's Hardware 출처 기사를 원문으로 직접 확인한 결과 실제 발행일은 2024-10-01로 Xing4.1-Preview와 무관한 2024년의 다른 사건(이름없는 두 LLM, '1조 파라미터' 보도)을 다룬 기사였음을 확인했다 — 즉 수치 혼선은 실제 지표 차이가 아니라 2024년 기사의 오인용에서 비롯된 것으로 판단했다. 반대근거 탐색(영어·중국어)에서는 Xing4.1-Preview에 대한 독립 재현·비판 검증은 찾지 못했고, HuggingFace 모델카드 원문은 401 오류로 접근하지 못해 한계로 남겼다. 검색·원문열기 합계 약 10회(opened 9·failed 1) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-09",
+      "checkedAt": "2026-12-09T00:20:00Z",
+      "status": "published",
+      "reportIds": [
+        "saxony-anhalt-afd-premier-vote-mechanism-2026-12-09"
+      ],
+      "reason": "12개 분야 중 '세계 정치 / 지정학'이 2026-11-20(shenzhen-trilateral-declaration) 이후 자동조사 12건 중 한 번도 선정되지 않아 19일간(기준일 2026-12-09) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-08 20:53 UTC 기준)에는 이 분야와 일치하는 요청이 없어(ai-infrastructure·energy-geopolitics·ai-work 반복 요청만 존재) 오늘 일간 브리핑에서 직접 질문을 골랐다. 12/9 브리핑 '세계 정치 / 지정학' 섹션이 '독일 작센안할트주, AfD 소속 주지사 선출 — 2차대전 후 독일 첫 극우 주정부'라고 전했는데, 왜 AfD가 과반 의석 없이도 과반 득표로 당선됐는지, 그리고 '첫 극우 주정부'라는 평가의 근거가 무엇인지는 설명하지 않아 이 질문으로 좁혀 검증했다."
     }
   ]
 };
