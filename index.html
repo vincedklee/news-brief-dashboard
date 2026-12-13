@@ -3717,7 +3717,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "63ba6420622038ddf9c39511235474ac3e7089c07eebc6482fab9db231033d05",
+  "registryHash": "a6d3871c02e134df8c8bc3db37196099de472022b5117df6f5cbb19757470c76",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -21242,18 +21242,224 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-12T00:15:00Z"
         }
       ]
+    },
+    {
+      "id": "china-bev-12month-vs-ice-hybrid-crossover-2026-12-13",
+      "ruleId": "industry-mobility",
+      "topic": "산업 / 모빌리티 / 로봇",
+      "question": "중국에서 전기차(BEV)가 내연·하이브리드차를 '12개월 기준'으로 처음 추월했다는 12/10 집계는 정확히 무엇을 재는 것이며, 2024년 7월 '신에너지차(NEV)가 내연기관차를 추월했다'는 보도와는 어떻게 다른 사건인가?",
+      "basis": "12개 관심분야 중 '산업 / 모빌리티 / 로봇'(industry-mobility)이 2026-11-30(gxo-humanoid-efficiency-vs-roi-gap) 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 13일간(기준일 2026-12-13) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-12 11:30 UTC 기준) 3건은 전부 ai-work·ai-infrastructure·energy-geopolitics(세계정치/지정학)에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 대신 12/13 일간 브리핑의 '산업 / 모빌리티 / 로봇' 섹션이 전한 '중국, 처음으로 12개월 기준 전기차가 내연·하이브리드차 추월'(에너지 싱크탱크 엠버 집계, 발표 12/11 Electrek 보도) 항목이 '12개월 기준'이라는 표현이 정확히 무엇을 비교한 것인지, 그리고 월간 기준 추월(4월)과 어떻게 다른지를 설명하지 않아 이를 질문으로 좁혀 검증했다. 개인 열람 기록을 학습한 결과는 아니다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-13",
+      "scope": "current",
+      "summary": "12/13 브리핑이 전한 '중국 BEV, 12개월 기준 내연·하이브리드차 첫 추월'(엠버, 12/10 발표) 수치를, 엠버의 원 보도자료와 엠버 자체 방법론 문서(2026-10-07)로 직접 대조했다. 방법론 문서는 중국 데이터가 CPCA(중국승용차협회) 집계를 가공한 것이며 '12개월 롤링'은 계절성을 지우기 위한 별도 지표임을 밝힌다. 이를 CPCA 자신의 11월·10월 소매·도매·수출 수치(CnEVPost 보도)와 비교해 엠버 수치가 도매가 아닌 소매(retail) 쪽에 가깝다는 정황을 확인했고, 2024년 7월 '신에너지차(NEV, BEV+PHEV 합산)가 내연기관차를 추월'했다는 보도(당시 50.84%→확정 51.1%)와 이번 'BEV 단독이 내연+하이브리드를 12개월 누적 추월'이 서로 다른 비교 기준·다른 사건임을 확인했다.",
+      "learning": [
+        {
+          "title": "'12개월 롤링(rolling 12-month)'은 월간 1위 교대와 다른 지표다",
+          "text": "엠버의 방법론 문서(2026-10-07)는 '롤링 12개월' 수치를 '최근 12개월 누적 등록·비중, 최소 12개월 데이터가 쌓여야 표시되며 계절적 변동을 제거한다'고 정의한다. 반면 엠버의 12/10 보도자료는 BEV가 월간 기준으로 내연기관차를 처음 앞선 시점은 2026년 4월이라고 따로 밝혔다. 즉 '4월 월간 역전'과 '12월 발표된 12개월 누적 역전'은 같은 추세의 서로 다른 두 이정표이며, 롤링 지표는 한두 달의 일시적 역전이 아니라 누적된 추세 전환을 보여주려는 설계다.",
+          "sourceIds": [
+            "ember",
+            "embermethod"
+          ]
+        },
+        {
+          "title": "중국 데이터에서 '내연기관+하이브리드 40%'가 뜻하는 것",
+          "text": "엠버 방법론 문서의 국가별 출처표는 중국 항목에 'CPCA(중국승용차협회) 자료를 로비 앤드류의 차량등록 데이터 경유로 수집하며, 플러그인이 아닌 하이브리드는 별도의 Hybrid 항목이 아니라 Combustion(unspecified)에 포함된다'고 명시한다. 유럽 다수 국가는 '하이브리드'를 별도 항목으로 집계하는 것과 달리, 중국은 하이브리드가 애초에 '내연기관'쪽에 섞여 집계되는 구조다. 그래서 '내연·하이브리드차 40%'라는 표현은 엠버가 임의로 묶은 것이 아니라, 중국 쪽 원자료 자체가 비플러그인 하이브리드와 순수 내연차를 구분하지 않는 데서 비롯된다.",
+          "sourceIds": [
+            "embermethod"
+          ]
+        },
+        {
+          "title": "'NEV가 추월'과 'BEV가 추월'은 다른 사건이다",
+          "text": "2024년 7월 CPCA 예비 집계는 중국 정부 정의상 'NEV(신에너지차)'—BEV와 PHEV(플러그인하이브리드)를 합산한 범주—의 소매 침투율이 50.84%(최종 51.1%)로 처음 내연기관차를 넘었다고 보도됐다. 이번 엠버 집계(2026)는 PHEV를 뺀 'BEV 단독'이 내연기관+비플러그인하이브리드를 12개월 누적으로 넘었다는 것으로, 비교 대상(NEV 전체 vs BEV 단독)과 집계 방식(월간 vs 12개월 롤링)이 모두 다르다. 'EV가 내연기관차를 추월했다'는 식으로 두 보도를 섞으면 실제로는 2년 넘게 간격을 둔 서로 다른 두 이정표를 하나로 오인하게 된다.",
+          "sourceIds": [
+            "carnewschina",
+            "ember"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "엠버(Ember)는 2026년 12월 10일 보도자료에서, 2026년 11월까지 12개월 누적 기준으로 중국 신규 등록 승용차 중 BEV(순수전기차)가 41%를 차지해 휘발유·디젤·일반 하이브리드를 합친 40%를 처음으로 앞질렀다고 밝혔다. 플러그인하이브리드(PHEV)는 약 20%로 이 기간 큰 변동이 없었다고 설명했다. 내연기관(+하이브리드) 비중은 2024년 12월 52%에서 40%로 떨어졌다. 11월 한 달만 보면 BEV가 899,000대 팔려 사상 처음 월간 전체 판매의 절반을 넘겼고, 내연기관차는 471,000대에 그쳐 BEV의 거의 절반이었다. BEV가 월간 기준으로 처음 앞선 것은 2026년 4월이었다. 2026년 1~11월 중국 전체 승용차 판매는 전년 대비 22% 줄었지만 BEV 판매 감소는 2.7%에 그쳤다.",
+          "sourceIds": [
+            "ember"
+          ]
+        },
+        {
+          "text": "엠버의 자체 방법론 문서(2026-10-07, 'Monthly EV sales: methodology')는 데이터 수집 범위를 '해당 월에 처음 등록된 신규 승용차(신규 등록)'로 정의하고, 국가별 출처표에서 중국 항목에 '중국승용차협회(CPCA), 로비 앤드류(CICERO)의 차량등록 데이터 경유'라고 명시한다. 같은 표의 비고란은 '중국의 경우 비(非)플러그인 하이브리드는 Combustion(unspecified)에 포함된다'고 적어, 중국 데이터에는 다른 다수 유럽국가와 달리 별도의 'Hybrid' 항목이 없음을 밝힌다. 문서는 또한 '이미 발표된 수치도 추후 수정될 수 있다'와 '롤링 12개월 수치는 적어도 12개월치 데이터가 쌓여야 표시되며 계절적 변동을 제거한다'는 점을 한계로 명시한다.",
+          "sourceIds": [
+            "embermethod"
+          ]
+        },
+        {
+          "text": "CnEVPost(2026-12-02)에 따르면 CPCA는 2026년 11월 중국 승용 신에너지차(NEV, BEV+PHEV) 소매 판매를 약 115만 대로 추정했다(CPCA의 11월 19일 사전 추정치). 같은 기사는 도매(제조사 출하) 판매를 약 185만 대(전년 대비 8%·전월 대비 4% 증가)로 전했다. 엠버가 밝힌 11월 BEV 등록 899,000대는 CPCA의 NEV 소매 추정치(115만 대, BEV+PHEV 합산) 안에 들어가는 규모여서, 엠버의 중국 월간 수치가 도매가 아닌 소매 쪽 집계와 규모가 맞아떨어진다는 정황이 있다 — 다만 두 수치가 동일한 산정 방식인지는 이번 조사로 직접 확인하지 못했다.",
+          "sourceIds": [
+            "cnevpost-nov"
+          ]
+        },
+        {
+          "text": "CnEVPost(2026-11-09)가 전한 CPCA 확정치에 따르면 2026년 10월 중국 승용 NEV 소매 판매는 110.9만 대로 전년 대비 13.7% 감소(10개월 연속 감소)했지만 소매 침투율은 67.5%로 사상 최고치를 기록했다. 같은 달 도매 판매는 177.2만 대로 전년 대비 9.8% 증가했고, 수출은 58.2만 대로 전년 대비 144.7% 급증해 업체 도매 판매 중 수출 비중이 1년 전 15%에서 33%로 올랐다. 즉 중국 승용 NEV 시장 전체로 보면 소매(내수)는 줄어드는데 도매·수출은 늘어나는 괴리가 10월 기준으로 뚜렷했다.",
+          "sourceIds": [
+            "cnevpost-oct"
+          ]
+        },
+        {
+          "text": "carnewschina(2024-08-07)에 따르면 2024년 7월 CPCA 예비 집계에서 중국 정부 정의상 신에너지차(NEV, BEV+PHEV+FCEV 포함, 사실상 BEV·PHEV)의 승용차 소매 판매 비중이 50.84%(879,000대 ÷ 전체 승용차 1,729,000대)로 집계돼 '중국 시장에서 신에너지차 판매가 처음으로 내연기관차를 추월했다'고 보도됐다. 이는 월간 기준 집계였고, 기사는 최종 수치가 그달 말 CPCA에 의해 확정 발표될 예정이라고 전했다(다른 보도에 따르면 최종치는 51.1%). 이 사건은 PHEV를 포함한 NEV 전체와 내연기관차를 비교한 것으로, 2026년 엠버 집계(BEV 단독 vs 내연+하이브리드, 12개월 누적)와는 비교 범주·집계 기간이 다르다.",
+          "sourceIds": [
+            "carnewschina"
+          ]
+        }
+      ],
+      "limitations": [
+        "엠버의 중국 데이터가 CPCA의 '소매(retail)'와 '도매(wholesale)' 중 어느 계열에 기반하는지는 방법론 문서에 명시돼 있지 않다. 인도네시아 항목에는 '도매(공장→딜러), 등록 아님'이라고 명확히 표기돼 있는 것과 달리 중국 항목에는 그런 표기가 없어, 이번 조사에서는 CPCA 자체 소매·도매 수치와의 규모 비교로 '소매에 가깝다'는 정황만 확인했을 뿐 엠버·CPCA 양쪽의 공식 확인은 얻지 못했다.",
+        "반대근거·한계 탐색: 중국 자동차 '판매' 통계 전반에는 '제로마일리지(zero-mileage) 중고차 수출'이 통계를 부풀린다는 비판이 있다. Carscoops(2025-06-25, 중국자동차딜러협회 컨설턴트 인용)에 따르면 2024년 중국의 중고 승용·상용차 수출 436,000대 중 약 90%가 주행거리 0km인 '제로마일리지' 차량으로 추정됐다. 다만 이 관행은 기사에서 완성차업체의 판매 기록·도매/수출 통계에 영향을 주는 것으로 설명되며, 소비자 대상 소매 통계에 직접 영향을 준다는 서술은 이 기사에서 확인되지 않았다 — 그래서 엠버가 쓰는 것으로 추정되는 소매 계열 수치가 이 왜곡의 직접 영향권에 있는지는 확인하지 못했다.",
+        "2024년 7월 NEV 침투율이 예비치(50.84%)에서 최종치(51.1%, 다른 매체 인용)로 바뀐 구체적 산정 근거나 수정 사유는 이번 조사로 확인하지 못했다.",
+        "엠버가 '세계(World)' 수치를 산정할 때 쓰는 보정식과 달리 중국은 개별 국가 수치이므로 이번 조사 대상이 아니지만, 엠버 자신이 '이미 발표된 수치도 추후 수정될 수 있다'고 명시한 만큼 이번 11월 BEV 899,000대·41% 대 40%라는 격차도 다음 달 공개되는 CPCA 확정치나 엠버의 재계산 과정에서 바뀔 가능성이 있다.",
+        "CPCA의 공식 홈페이지 원문이나 엠버의 중국 전용 공식 발표문에는 직접 접근하지 못했고, 두 기관의 수치는 모두 2차 보도(엠버 자체 사이트 보도자료 제외, CnEVPost·carnewschina)를 통해 대조했다."
+      ],
+      "insight": [
+        {
+          "label": "그래서 뭐?",
+          "text": "중국 전기차 보급은 'NEV(BEV+PHEV) 전체가 내연기관차를 앞선' 2024년 7월 이정표에서, '순수전기차(BEV) 단독이 내연기관+하이브리드를 12개월 누적으로 앞선' 2026년 12월 이정표로 한 단계 더 나아간 것으로 읽힌다 — 서로 다른 기준의 연속된 진전으로 보인다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "엠버가 스스로 밝히듯 발표된 수치는 추후 수정될 수 있다. CPCA가 2026년 11월 확정치를 발표(통상 다음달 초)했을 때 BEV 41%·결합연소 40%라는 1%포인트 격차가 좁혀지거나 역전되면, 또는 12월 이후 월간 BEV 비중이 다시 내연+하이브리드 밑으로 내려가면 '12개월 기준 첫 추월'이라는 이번 이정표 서술은 다시 봐야 한다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "엠버의 중국 데이터가 소매·도매 중 어느 계열인지가 1차 자료로 명시돼 있지 않다. 동시에 CPCA 자체 집계에서는 10월 기준 도매·수출이 소매보다 훨씬 빠르게 늘고 있어(수출 전년대비 +144.7%), 어느 계열을 기준으로 삼느냐에 따라 'BEV가 앞섰다'는 그림의 설득력이 달라질 수 있는데 이 구분이 보도에서는 보이지 않는다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "CPCA가 2026년 11월 중국 승용차 NEV·BEV 확정치를 발표하면 엠버가 밝힌 899,000대·BEV 41% 대 내연+하이브리드 40%라는 수치가 그대로 유지되는지, 그리고 엠버의 중국 데이터가 CPCA 소매·도매 중 어느 계열에 해당하는지 확인한다.",
+      "nextCheck": "2026-12-27",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "ember",
+          "target": "https://ember-energy.org/latest-updates/fully-electric-cars-outsell-combustion-cars-in-china-for-the-first-time-over-a-12-month-period",
+          "note": "직접 열람 — 엠버 12/10 보도자료 원문, BEV 41% vs 내연+하이브리드 40%, 11월 월간 수치, 4월 월간 역전 시점 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "embermethod",
+          "target": "https://ember-energy.org/app/uploads/2026/10/ev_sales_methodology_2026-10-07.pdf",
+          "note": "직접 열람 — 엠버 자체 방법론 문서, 중국 데이터 출처(CPCA·로비 앤드류)·비플러그인하이브리드가 Combustion에 포함된다는 비고·롤링 12개월 정의·수정 가능성 한계 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "cnevpost-nov",
+          "target": "https://cnevpost.com/2026/12/02/cpca-estimates-china-nov-2026-nev-wholesale-1-85-million/",
+          "note": "직접 열람 — CPCA 11월 NEV 소매(115만)·도매(185만) 추정치 확인, 엠버 BEV 수치와 규모 대조"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "cnevpost-oct",
+          "target": "https://cnevpost.com/2026/11/09/china-oct-2026-nev-retail-sales-cpca/",
+          "note": "직접 열람 — CPCA 10월 확정치(소매 110.9만·도매 177.2만·수출 58.2만) 확인, 소매·도매·수출 괴리 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "carnewschina",
+          "target": "https://carnewschina.com/2024/08/07/chinese-new-energy-vehicle-car-sales-50-84-july-preliminary-figures-show/",
+          "note": "직접 열람(배경자료) — 2024년 7월 NEV(BEV+PHEV) 50.84% 침투율, 'NEV가 내연기관 추월'의 정확한 비교 범주 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "China EV sales data wholesale retail registration discrepancy zero mileage used car export overcapacity criticism 2026 (웹검색)",
+          "note": "반대근거·표본한계 탐색(의무 1회) — 제로마일리지 중고차 수출 이슈 소재 확인, 영향 범위(도매/수출 중심) 파악"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "carscoops",
+          "target": "https://www.carscoops.com/2025/06/chinas-used-car-export-scheme-inflates-sales-but-at-what-cost/",
+          "note": "직접 열람 — 제로마일리지 중고차 수출 구체 수치(2024년 436,000대 중 약 90%) 확인, 소매 통계에는 직접 영향 서술 없음을 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Ember EV sales data tracker methodology China CPCA registrations (웹검색)",
+          "note": "방법론 문서 소재 탐색"
+        },
+        {
+          "outcome": "opened",
+          "target": "China BEV outsold combustion cars April 2026 monthly first time Ember CPCA (웹검색)",
+          "note": "월간 역전(4월)과 NEV 2024년 이정표 구분 탐색"
+        },
+        {
+          "outcome": "opened",
+          "target": "carnewschina OR technode China NEV July 2024 50.84% penetration first time outsold combustion CPCA (웹검색)",
+          "note": "2024년 NEV 이정표 1차 소재 탐색"
+        },
+        {
+          "outcome": "opened",
+          "target": "Ember China electric vehicles outsell ICE hybrid 12 months report December 2026 (웹검색)",
+          "note": "엠버 12월 보도자료 소재 탐색"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ember",
+          "name": "Ember, \"Fully electric cars outsell combustion cars in China for the first time over a 12-month period\"",
+          "url": "https://ember-energy.org/latest-updates/fully-electric-cars-outsell-combustion-cars-in-china-for-the-first-time-over-a-12-month-period",
+          "publishedAt": "2026-12-10",
+          "kind": "에너지 싱크탱크 보도자료(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-13T00:05:00Z"
+        },
+        {
+          "id": "embermethod",
+          "name": "Ember, \"Monthly EV sales: methodology\"",
+          "url": "https://ember-energy.org/app/uploads/2026/10/ev_sales_methodology_2026-10-07.pdf",
+          "publishedAt": "2026-10-07",
+          "kind": "1차 방법론 문서(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-13T00:07:00Z"
+        },
+        {
+          "id": "cnevpost-nov",
+          "name": "CnEVPost, \"CPCA estimates China Nov 2026 NEV wholesale 1.85 million\"",
+          "url": "https://cnevpost.com/2026/12/02/cpca-estimates-china-nov-2026-nev-wholesale-1-85-million/",
+          "publishedAt": "2026-12-02",
+          "kind": "산업전문매체 보도, CPCA 추정치 인용(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-13T00:09:00Z"
+        },
+        {
+          "id": "cnevpost-oct",
+          "name": "CnEVPost, \"China Oct 2026 NEV retail sales (CPCA)\"",
+          "url": "https://cnevpost.com/2026/11/09/china-oct-2026-nev-retail-sales-cpca/",
+          "publishedAt": "2026-11-09",
+          "kind": "산업전문매체 보도, CPCA 확정치 인용(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-13T00:11:00Z"
+        },
+        {
+          "id": "carnewschina",
+          "name": "CarNewsChina, \"Chinese New Energy Vehicle Car Sales 50.84% July Preliminary Figures Show\"",
+          "url": "https://carnewschina.com/2024/08/07/chinese-new-energy-vehicle-car-sales-50-84-july-preliminary-figures-show/",
+          "publishedAt": "2024-08-07",
+          "kind": "산업전문매체 보도(직접 열람, 배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-13T00:13:00Z"
+        },
+        {
+          "id": "carscoops",
+          "name": "Carscoops, \"What Happens When China Floods The World With New Cars Pretending To Be Old\"",
+          "url": "https://www.carscoops.com/2025/06/chinas-used-car-export-scheme-inflates-sales-but-at-what-cost/",
+          "publishedAt": "2025-06-25",
+          "kind": "종합 자동차매체 보도, 업계관계자 인용(직접 열람, 반대근거/한계)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-13T00:15:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-14",
-      "checkedAt": "2026-10-14T00:19:00Z",
-      "status": "published",
-      "reportIds": [
-        "nk-missile-trajectory-hypersonic-signal-2026-10-14"
-      ],
-      "reason": "이날 첫 실행. '세계정치/지정학' 분야가 10/6(hormuz-toll-claim-verification) 이후 8일간 선택되지 않았고 직전 3회차(10/11 과학/바이오/건강, 10/12 사회/문화/소비, 10/13 에너지/기후/자원)와도 겹치지 않아 선택했다. 조사대기.json에는 ai-work·ai-infrastructure·energy-geopolitics(호르무즈 유류) 3건만 반복 등록돼 있어 energy-geopolitics(세계정치/지정학으로 분류되나 유가·해협통항 각도로 10/2·10/6에 이미 두 차례 다룸)를 반복하지 않고, 오늘(10/14) 일간 브리핑의 '북한, 한국 극초음속 시험 며칠 뒤 탄도미사일 연쇄 발사' 항목에서 '일본 방위성이 불규칙한 궤적을 근거로 극초음속 가능성을 제기했다'는 사실만 전하고 설명하지 않은 부분을 질문으로 골랐다. CSIS Missile Threat(화성-16나, 배경자료)·NK News(2022년 전문가 설명, 배경자료)·AP(10/8 한국 극초음속 시험 보도, 직접 열람)를 대조해 '불규칙한 궤적'이 극초음속만을 가리키지 않는다는 점과 북·한·일 비행거리·고도 추정치가 거의 매 시험마다 엇갈려 온 패턴을 확인했다. 반대근거·실패사례 탐색에서 일본 방위성이 2021년 레이더 오판으로 발사 횟수 발표를 번복한 사례(Janes)를 찾아 한계로 기록했다. 10/12 발사체의 실제 명칭과 궤적 세부사항은 한국 합참·일본 방위성 원문 접근 실패(403)로 확인하지 못해 한계로 남겼다. 검색 16회·원문열기 10회(성공 5·실패 5), 합계 26회를 사용했다."
-    },
     {
       "date": "2026-10-15",
       "checkedAt": "2026-10-15T00:45:00Z",
@@ -21784,6 +21990,15 @@ const RESEARCH_DATA = {
         "eu-diversifyeu-solar-inverter-dependency-mechanism-2026-12-12"
       ],
       "reason": "12개 분야 중 '에너지 / 기후 / 자원'(energy-grid-review)이 2026-11-29 이후 자동조사 12건 중 한 번도 선정되지 않아 13일간(기준일 2026-12-12) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-11 21:27 UTC 기준) 17건은 전부 ai-infrastructure·energy-geopolitics(세계정치/지정학)·ai-work 세 분야에만 반복돼 이 분야와 일치하는 요청이 없어, 12/12 일간 브리핑의 'EU DiversifyEU 패키지' 항목을 질문으로 좁혀 검증했다. Protothema·Brussels Times·pv magazine으로 패키지 원문을, 중국 상무부 5/7 성명(CGTN)·외교부 마오닝 12/9 발언(China Daily HK)으로 중국측 반응의 시점을 각각 직접 대조했다. pv magazine이 인용한 '80%·60%' 수치는 기사 내부에서도 대상(패널/인버터/배터리)이 어긋났고, 유로뉴스(6/4)의 61%(수입비중)·80%(업계단체의 설치의존 주장)·98%(부품공급망 전체) 세 수치와도 측정 대상이 서로 달랐다. 중국의 '근거 없다'는 반박은 5/7 상무부 성명(4월 조치에 대한 반응)에서 나온 것이었고, 12/9 외교부 발언은 패키지 발표 예상 시점의 일반적 보호무역주의 경고였을 뿐 인버터나 수치를 언급하지 않아, 일간 브리핑이 전한 '중국 반박'이 실제로 12월 패키지에 대한 새 반응인지는 확인하지 못했다는 한계를 남겼다. 안보근거로 거론되는 '미공개 통신장치' 보도(PV Tech, 2025-05-14)는 이론적 위험 수준이고 실제 피해 사례는 확인되지 않았다. 검색·원문열기 합계 약 19회(opened 10·failed 4·웹검색 다수) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-13",
+      "checkedAt": "2026-12-13T00:16:03Z",
+      "status": "published",
+      "reportIds": [
+        "china-bev-12month-vs-ice-hybrid-crossover-2026-12-13"
+      ],
+      "reason": "12개 분야 중 '산업 / 모빌리티 / 로봇'(industry-mobility)이 2026-11-30 이후 자동조사 12건 중 한 번도 선정되지 않아 13일간(기준일 2026-12-13) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-12 11:30 UTC 기준) 3건은 전부 ai-work·ai-infrastructure·energy-geopolitics에만 걸려 있어 이 분야와 일치하는 요청이 없어, 12/13 일간 브리핑의 '중국, 처음으로 12개월 기준 전기차가 내연·하이브리드차 추월' 항목을 질문으로 좁혀 검증했다. 엠버(Ember) 12/10 보도자료와 자체 방법론 문서(2026-10-07) 원문을 직접 대조해 '12개월 롤링'의 정의, 중국 데이터가 CPCA 경유 수치이며 비플러그인 하이브리드가 Combustion에 포함된다는 점을 확인했고, CPCA 자체 11월·10월 소매·도매·수출 수치(CnEVPost)와 대조해 엠버 수치가 도매가 아닌 소매 쪽에 가깝다는 정황을 확인했다. 2024년 7월 'NEV(BEV+PHEV)가 내연기관 추월' 보도(carnewschina)와 이번 'BEV 단독 12개월 누적 추월'이 다른 비교 기준의 다른 사건임을 확인했다. 반대근거 탐색에서는 중국 자동차 통계 전반에 대한 '제로마일리지 중고차 수출' 비판(Carscoops)을 확인했으나 이는 도매/수출 통계에 영향을 주는 것으로 설명돼 엠버가 쓰는 것으로 추정되는 소매 계열과의 직접 연관은 확인하지 못했다는 한계를 남겼다. 검색·원문열기 합계 약 12회(opened 12) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
