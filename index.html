@@ -3717,7 +3717,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "a6d3871c02e134df8c8bc3db37196099de472022b5117df6f5cbb19757470c76",
+  "registryHash": "2dc2a072b22427fe61d6a43804d50a5e018a22e0d1c7341e8a1ab0ec379c46c3",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -21457,18 +21457,259 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-13T00:15:00Z"
         }
       ]
+    },
+    {
+      "id": "fomc-dotplot-nscale-selloff-mechanism-2026-12-14",
+      "ruleId": "global-economy",
+      "topic": "글로벌 경제 / 시장",
+      "question": "12/9 연준의 금리인상·점도표와 12/10~11 글로벌 증시 급락은 정확히 어떻게 연결되며, 언론이 공통 원인으로 꼽은 '11월 CPI발 긴축 우려'는 실제로 무엇을 가리키는가?",
+      "basis": "12개 분야 중 '글로벌 경제 / 시장'(global-economy)이 2026-12-02(global-economy) 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-14) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-13 18:29 UTC 기준) 16건은 전부 ai-work·ai-infrastructure·energy-geopolitics(세계정치/지정학) 세 분야에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 대신 최근 2회차 일간 브리핑(12/12, 12/13)의 '글로벌 경제 / 시장' 섹션이 12/10~11 코스피·코스닥·원/달러·국제유가 동반 급락을 'AI 과잉투자·연준 매파적 금리전망(점도표 내년 최대3회 인상 시사)' 때문이라고 전하면서도, '美증시 셀오프의 정확한 촉발 계기(어느 기업·보고서 때문인지)'와 '코스피 사이드카 발동 여부'를 이번 조사로 확인하지 못했다고 명시해, 이 두 공백을 질문으로 좁혀 검증했다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-14",
+      "scope": "current",
+      "summary": "12/12~13 브리핑이 전한 '美증시發 AI 과잉투자·연준 매파적 금리전망'을 연준·노동통계국(BLS) 1차 자료와 직접 대조하고, 셀오프의 구체적 촉발 계기와 코스피 사이드카 발동 여부를 확인했다. 연준의 12/9 점도표 분포, Nscale의 자금조달 중단 발표, 11월 CPI의 전년대비·전월대비 수치를 각각 원문에서 확인해 '긴축 우려'의 실제 근거가 무엇이었는지 좁혔다.",
+      "learning": [
+        {
+          "title": "'점도표(dot plot)'는 중앙값 하나가 아니라 18명 각각의 전망이다",
+          "text": "연준 SEP의 점도표는 위원 18명이 각자 생각하는 연말 적정금리에 점을 하나씩 찍어 만드는 분포도다. 언론이 흔히 인용하는 '중앙값'은 이 18개 점을 줄 세웠을 때 가운데 값일 뿐이어서, 중앙값이 2회 인상을 가리켜도 분포 자체는 3회 인상을 보는 위원이 거의 절반에 이를 수 있다. 2026년 12월 전망이 그런 경우였다 — 중앙값은 '2회 인상'(2027년말 4.625%)이었지만 참가자 18명 중 9명이 그 값을, 8명이 한 단계 위인 '3회 인상'(4.875%)을 택해 위원 한 명의 선택만 바뀌어도 중앙값이 넘어갈 수 있는 구조였다. 그래서 같은 발표를 두고 '2회 인상 시사'와 '최대 3회 인상 시사'라는 서로 다른 서술이 동시에 나올 수 있다.",
+          "sourceIds": [
+            "fed-sep"
+          ]
+        },
+        {
+          "title": "'매도 사이드카'는 폭락을 막는 게 아니라 5분 늦추는 장치다",
+          "text": "한국거래소의 매도 사이드카는 코스피200 선물 가격이 전일 종가 대비 5% 이상 변동한 상태가 1분간 지속되면 유가증권시장의 프로그램 매도호가 효력을 5분간 정지시키는 제도다. 12/11 개장 직후 이 조건이 충족돼 사이드카가 발동됐지만, 코스피는 그날 결국 5.36% 하락으로 마감했다 — 사이드카는 프로그램 매매발 추가 낙폭을 잠시 멈추는 안전장치일 뿐, 하락 자체를 막지는 못한다는 뜻이다.",
+          "sourceIds": [
+            "mt-kospi"
+          ]
+        },
+        {
+          "title": "CPI의 '전년대비'와 '전월대비'는 다른 이야기를 할 수 있다",
+          "text": "11월 미 CPI는 전년동월대비로는 3.7%로 전월과 같았지만, 전월대비로는 10월 +0.4%에서 11월 -0.1%로 오히려 하락했다(근원CPI 전월대비도 0.3%→0.2%로 둔화). 전년대비 수치만 보면 '인플레이션이 여전히 높다'로 읽히지만, 전월대비 수치는 최근 한 달의 물가 흐름이 둔화됐다는 정반대에 가까운 신호를 준다. 이번 급락을 '11월 CPI발 긴축 우려'로 설명한 보도들은 대체로 전년대비 수치만 근거로 들었을 뿐, 전월대비 둔화는 언급하지 않았다.",
+          "sourceIds": [
+            "bls-cpi"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "연준(FOMC)은 2026년 12월9일 연방기금금리 목표범위를 0.25%포인트 인상해 4~4.25%로 올렸다고 밝혔다 — 12-0 만장일치 의결이었다. 보도자료는 경제활동이 강한 속도로 확장되고 있고 생산성 증가와 자본투자가 활발하다고 평가하면서도, 물가상승률이 '여전히 높은 수준'이라고 적시했다.",
+          "sourceIds": [
+            "fed-statement"
+          ]
+        },
+        {
+          "text": "연준이 함께 내놓은 경제전망요약(SEP)의 금리 점도표를 보면, 2027년말 기준금리 중앙값은 9월 전망 4.1%에서 12월 전망 4.625%로 0.5%포인트(0.25%p 인상 2회분) 올랐다. 참가자 18명의 분포를 보면 9명이 4.625%(2회 인상)에, 8명이 4.875%(3회 인상)에 점을 찍어 사실상 양분됐고 1명만 3.625%를 택했다. 2028년말·장기 중앙값도 각각 3.9%→4.1%, 3.2%→3.4%로 함께 올랐다.",
+          "sourceIds": [
+            "fed-sep"
+          ]
+        },
+        {
+          "text": "미 노동통계국(BLS)이 12월10일 발표한 11월 소비자물가지수(CPI)는 전년동월대비 3.7%로 전월과 동일했지만, 전월대비로는 10월 +0.4%에서 11월 -0.1%로 하락 전환했다(에너지 지수 -4.6%, 휘발유 -8.6% 영향). 근원CPI(식품·에너지 제외) 전월대비 상승률도 10월 0.3%에서 11월 0.2%로 둔화됐다 — 시장 예상에 부합하는 수치로, 인플레이션이 추가로 악화된 서프라이즈는 아니었다.",
+          "sourceIds": [
+            "bls-cpi"
+          ]
+        },
+        {
+          "text": "엔비디아가 후원하는 AI 클라우드 기업 Nscale은 12월9일 늦게 미 웨스트버지니아 '모나크 컴퓨트 캠퍼스' 공사를 일시 중단한다고 밝혔다 — 앤스로픽과 맺은 450억달러 규모 컴퓨팅 계약의 핵심 시설로, 전체 자금조달이 아직 확보되지 않았다는 이유였다. Nscale은 같은 시기 16억5천만달러 규모 Anyscale 인수를 철회하고 미 상장도 연기했으며, 자금조달이 2027년 1분기에 마무리될 것으로 예상한다고 밝혔다. 엔비디아가 이 캠퍼스에 일종의 보증을 제공하는 방안을 논의 중이나 조건은 확정되지 않았다.",
+          "sourceIds": [
+            "standard-nscale"
+          ]
+        },
+        {
+          "text": "2026년 12월10일(현지시간) 미 증시는 다우존스산업평균 49,140.21(-1,594.96, -3.14%), S&P500 7,048.73(-209.34, -2.88%), 나스닥종합 23,333.80(-729.58, -3.03%)로 급락해 한 달 만에 최악의 하루를 기록했다. 보도는 급락 요인으로 Nscale의 공사 중단에 따른 AI·데이터센터 장비 관련주(캐터필러 등) 동반 하락, 전날 연준의 매파적 금리 전망, 연말 세금손실 매도가 겹쳤다고 설명했다 — 엔비디아는 네오클라우드 업체들의 자금·부지·전력 확보난이 매출 성장을 늦출 수 있다고 경고했다.",
+          "sourceIds": [
+            "virginiabiz-market"
+          ]
+        },
+        {
+          "text": "미 증시 급락은 12월11일 한국 증시로 이어져, 코스피는 전일대비 286.77포인트(5.36%) 내린 5,064.32에 마감했고(개장 직후 코스피200 선물이 1분간 5% 넘게 떨어져 매도 사이드카가 발동됐다), 코스닥도 25.90포인트(3.53%) 내린 707.88에 마감했다. 외국인이 코스피에서 약 2조6,918억원 순매도한 반면 개인은 약 2조3,549억원 순매수했고, 삼성전자(-5.89%)·SK하이닉스(-8.12%)도 동반 급락했다 — 기사는 Nscale발 자금조달 불안과 美 추가 긴축 우려를 원인으로 지목했다.",
+          "sourceIds": [
+            "mt-kospi"
+          ]
+        }
+      ],
+      "limitations": [
+        "미국 증시 마감수치는 매체별로 소폭 다르다 — 직접 열람한 버지니아비즈니스 기사는 다우 49,140.21(-3.14%)·S&P500 7,048.73(-2.88%)·나스닥 23,333.80(-3.03%)으로 전했으나, 검색에서만 확인된 다른 매체는 다우 49,148.59(-3.13%)·S&P500 7,046.57(-2.91%)로 약간 다른 수치를 보도해 이번 조사는 직접 열람한 수치를 우선했다.",
+        "필라델피아 반도체지수(SOX) 12/10 하락폭(약 -4.69%로 보도됨)은 검색 결과에서만 확인됐고, 이번 조사에서 원문을 직접 열람하지 못했다.",
+        "코스피 매도 사이드카의 정확한 발동 시각(오전 9시7분대)과 당시 코스피200 선물 수치는 여러 매체 검색 결과에 등장했으나, 직접 열람한 머니투데이 기사는 '개장 직후 선물이 1분간 5% 넘게 하락'이라고만 적어, 초 단위 시각과 선물 지수는 한국거래소 1차 공지로 직접 확인하지 못했다.",
+        "Nscale 계약 금액은 매체마다 450억달러·446억달러로 다르게 보도됐고, 모나크 캠퍼스 총 자본투자 규모(690억달러 이상 추정)와 앤스로픽 컴퓨팅 계약 금액(450억달러)은 서로 다른 숫자라는 점이 혼동되기 쉽다.",
+        "반대근거·한계 탐색에서는 'AI 거품이 꺼지는 신호'라는 비관론과 함께 '일시적 로테이션일 뿐'이라는 낙관론(씨타델증권 전략가 등 인용)도 확인됐지만, 이 논평은 12/8(급락 이전) 시점이어서 12/10~11 급락 이후에 나온 반론은 이번 조사로 확인하지 못했다 — 반론을 못 찾은 것과 반론이 없다는 판단은 구별해야 한다.",
+        "연준 보도자료 본문에는 향후 금리경로에 대한 명시적 전향적 가이던스 문구가 없었다 — '매파적'이라는 평가는 점도표 수치 변화에 대한 시장·언론의 해석이며, 연준이 스스로 '매파적'이라고 표현한 것은 아니다."
+      ],
+      "insight": [
+        {
+          "label": "그래서 뭐?",
+          "text": "12/10~11 글로벌 증시 급락은 언론이 공통으로 지목한 '11월 CPI발 긴축 우려'보다는, 하루 전 연준이 내놓은 매파적 점도표(2027년 중앙값 2회 추가인상, 18명 중 8명은 3회까지 전망)와 Nscale발 AI 데이터센터 자금조달 경색이 겹친 결과로 읽힌다 — CPI 자체는 전년대비는 높지만 전월대비로는 둔화된 지표였다.",
+          "sourceIds": []
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "Nscale이 예고한 대로 2027년 1분기 안에 자금조달을 마무리해 공사를 재개하거나, 다음 1월 고용·소비 지표가 둔화돼 2027년 3월(16~17일) SEP에서 점도표 중앙값이 하향 조정되면, 이번 급락을 'AI 자금조달 경색과 매파적 연준의 복합 신호'로 보는 이번 해석은 재검토해야 한다.",
+          "sourceIds": []
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "점도표 참가자 18명 중 9명(2회)과 8명(3회)이 사실상 팽팽히 갈려 있다는 점, 그리고 Nscale의 450억달러 앤스로픽 계약 자체는 취소되지 않고 공사만 일시 중단됐다는 점은 '공포에 의한 투매'와 '구조적 자금조달 전환' 중 어느 쪽에 더 가까운지 아직 결정하지 못하게 만드는데, 이 팽팽함이 '매파적 전망', 'AI 과잉투자 우려'라는 요약어 안에서는 잘 보이지 않는다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "Nscale의 모나크 캠퍼스 자금조달이 실제로 2027년 1분기 안에 마무리되는지, 그리고 2027년 3월 SEP에서 점도표 중앙값이 '2회'와 '3회' 중 어느 쪽으로 움직이는지 확인한다.",
+      "nextCheck": "2027-01-31",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "fed-statement",
+          "target": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "note": "직접 열람 — 연준 12/9 FOMC 보도자료 원문, 0.25%p 인상·4~4.25%·12-0 만장일치·경제평가 문구 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+          "note": "Implementation Note PDF — 바이너리 스트림으로 텍스트 추출 실패, IORB·역레포 금리 수치는 확인하지 못함"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "fed-sep",
+          "target": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+          "note": "직접 열람 — 연준 SEP 점도표 표 원문, 2027년말 중앙값 4.625%(9명)·3회 인상 해당 4.875%(8명) 분포, 9월 대비 중앙값 변화(2026~2029년·장기) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "bls-cpi",
+          "target": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "note": "직접 열람 — BLS 11월 CPI 보도자료 원문, 전년대비 3.7%·전월대비 -0.1%(10월 +0.4%에서 하락 전환)·근원CPI 수치 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "standard-nscale",
+          "target": "https://www.thestandard.com.hk/finance/article/351035/Nvidia-backed-Nscale-halts-work-on-Anthropic-data-center-over-funding-crunch",
+          "note": "직접 열람 — Nscale 모나크 캠퍼스 공사 중단 발표 경위, 앤스로픽 450억달러 계약·엔비디아 보증 논의·Anyscale 인수 철회·미 상장 연기 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://news.mtn.co.kr/article/2026121109331896700",
+          "note": "MTN 속보 기사 — 헤드라인·바이라인만 확인되고 본문 텍스트를 가져오지 못해 사이드카 발동 시각 등 세부 수치는 이 출처로 확인하지 못함"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "mt-kospi",
+          "target": "https://www.mt.co.kr/article/2026121115435141074",
+          "note": "직접 열람 — 머니투데이 12/11 마감 기사, 코스피·코스닥 마감수치·투자자별 매매동향·삼성전자·SK하이닉스 하락률·사이드카 발동 경위 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.yna.co.kr/view/AKR20261211077100008",
+          "note": "연합뉴스 — 접근 차단(Claude Code에서 해당 도메인 fetch 불가)으로 본문 대조 실패"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "virginiabiz-market",
+          "target": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/",
+          "note": "직접 열람 — 12/10 미 증시 마감수치(다우·S&P500·나스닥)와 급락 원인(Nscale·연준 전망·세금손실매도·엔비디아 경고) 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "FOMC December 10 2026 dot plot rate decision (웹검색)",
+          "note": "연준 12월 회의 날짜·금리결정 소재 탐색"
+        },
+        {
+          "outcome": "opened",
+          "target": "December 10 2026 stock market selloff AI overinvestment trigger (웹검색)",
+          "note": "12/10 미 증시 급락 촉발 계기 소재 탐색 — Nscale 자금조달 이슈 최초 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "Nscale Anthropic $45 billion data center pause funding Reuters (웹검색)",
+          "note": "Nscale 공사 중단 보도 교차확인 소재 탐색"
+        },
+        {
+          "outcome": "opened",
+          "target": "Fed December 2026 Summary of Economic Projections dot plot 2027 rate hikes median (웹검색)",
+          "note": "점도표 2027년 중앙값·분포 소재 탐색, 8/18명 3회 인상 전망 교차확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "AI bubble selloff overdone recovery analyst view December 2026 bond market pricing higher for longer (웹검색)",
+          "note": "반대근거·표본한계 탐색(의무 1회) — 'AI 거품 vs 일시적 로테이션' 양쪽 논평 확인, 다만 급락 이전(12/8) 시점 한계 발견"
+        },
+        {
+          "outcome": "opened",
+          "target": "코스피 12월11일 급락 사이드카 발동 매도 프로그램 (웹검색)",
+          "note": "코스피 사이드카 발동 여부·경위 소재 탐색"
+        },
+        {
+          "outcome": "opened",
+          "target": "Wall Street rebound December 12 13 2026 AI stocks recover after selloff (웹검색)",
+          "note": "12/12~13 반등 여부 탐색 — 해당 기간 보도 확인 못함(주말로 거래 없음과 별개)"
+        },
+        {
+          "outcome": "opened",
+          "target": "US November 2026 CPI inflation report 3.7% release December 10 (웹검색)",
+          "note": "11월 CPI 수치 교차확인 소재 탐색"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fed-statement",
+          "name": "Federal Reserve, \"Federal Reserve issues FOMC statement\" (December 9, 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "publishedAt": "2026-12-09",
+          "kind": "연준 공식 보도자료(1차, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-14T00:16:00Z"
+        },
+        {
+          "id": "fed-sep",
+          "name": "Federal Reserve, Summary of Economic Projections — accompanying projections table (December 9, 2026)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+          "publishedAt": "2026-12-09",
+          "kind": "연준 공식 경제전망표(1차, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-14T00:18:00Z"
+        },
+        {
+          "id": "bls-cpi",
+          "name": "U.S. Bureau of Labor Statistics, \"Consumer Price Index — November 2026\"",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "publishedAt": "2026-12-10",
+          "kind": "미 노동통계국 공식 보도자료(1차, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-14T00:20:00Z"
+        },
+        {
+          "id": "standard-nscale",
+          "name": "The Standard (HK), \"Nvidia backed Nscale halts work on Anthropic data center over funding crunch\"",
+          "url": "https://www.thestandard.com.hk/finance/article/351035/Nvidia-backed-Nscale-halts-work-on-Anthropic-data-center-over-funding-crunch",
+          "publishedAt": "2026-12-10",
+          "kind": "경제매체 보도, 로이터 통신 경유(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-14T00:21:00Z"
+        },
+        {
+          "id": "mt-kospi",
+          "name": "머니투데이, \"또 검은 금요일…코스피, 매도 사이드카 이어 5%대 급락 마감\"",
+          "url": "https://www.mt.co.kr/article/2026121115435141074",
+          "publishedAt": "2026-12-11",
+          "kind": "국내 경제매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-14T00:23:00Z"
+        },
+        {
+          "id": "virginiabiz-market",
+          "name": "Virginia Business, \"Wall St tumbles as AI fears jolt tech, more rate hikes seen\"",
+          "url": "https://virginiabusiness.com/wall-street-tumbles-ai-financing-fears-rate-hikes/",
+          "publishedAt": "2026-12-10",
+          "kind": "경제매체 보도, 로이터 통신 경유(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-14T00:25:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-15",
-      "checkedAt": "2026-10-15T00:45:00Z",
-      "status": "published",
-      "reportIds": [
-        "mind-robotics-pre-product-valuation-2026-10-15"
-      ],
-      "reason": "이날 첫 실행. '산업/모빌리티/로봇'이 10/3 이후 12일간 선택되지 않아 10개 분야 중 가장 오래 비어 있었고 직전 3회차(10/12 사회/문화/소비, 10/13 에너지/기후/자원, 10/14 세계정치/지정학)와도 겹치지 않아 선택했다. 조사대기.json에는 ai-work·ai-infrastructure·energy-geopolitics만 등록돼 이 분야 대기 요청은 없어, 오늘(10/15) 일간 브리핑의 '산업/모빌리티/로봇' 섹션 Rivian 로봇자회사 Mind Robotics 투자유치 항목을 계기로 질문을 직접 선정했다. SEC EDGAR의 Rivian 3분기(2025) 주주서한(1차 자료)을 직접 열람해 Mind Robotics가 제품·매출을 공개하지 않은 채 분사했다는 사실과 시드펀딩 규모(1.1억달러)를 확인했고, TechCrunch(2025/11/4)로 상표출원이 '달걀 부화기'까지 포괄할 만큼 사업 범위가 불명확했다는 점을 확인했다. Pulse2(시리즈A 5억달러, 20억달러 밸류에이션)와 마켓스크리너(로이터 재게시, 2개월 뒤 34억달러로 70%↑)로 밸류에이션 점프를 대조했다. 비교 사례로 제품·매출 없이 320억달러로 평가된 Safe Superintelligence(TechCrunch)를, '팀·전략 프리미엄' 평가방식의 배경으로 Finro/Statista 통계를 인용한 TechCrunch 기사를 확인했다. 반대근거·실패사례 탐색에서 로봇 분야 자체의 다운라운드·셧다운 사례는 찾지 못했으나(오히려 Humanoid·Neura Robotics 등 추가 상향 라운드만 확인), 인접 분야인 자율주행의 Argo AI(2022년, '신규 투자자 유치 실패'로 해체)를 대조 사례로 확인하고 업종이 다르다는 한계를 명시했다. 공식 보도자료 원문(Business Wire)은 HTTP403으로 접근이 막혀 Pulse2 재게시로 대체했다. 검색 8회·원문열기 8회(성공7·실패1), 합계 16회를 사용했다."
-    },
     {
       "date": "2026-10-16",
       "checkedAt": "2026-10-16T00:30:00Z",
@@ -21999,6 +22240,15 @@ const RESEARCH_DATA = {
         "china-bev-12month-vs-ice-hybrid-crossover-2026-12-13"
       ],
       "reason": "12개 분야 중 '산업 / 모빌리티 / 로봇'(industry-mobility)이 2026-11-30 이후 자동조사 12건 중 한 번도 선정되지 않아 13일간(기준일 2026-12-13) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-12 11:30 UTC 기준) 3건은 전부 ai-work·ai-infrastructure·energy-geopolitics에만 걸려 있어 이 분야와 일치하는 요청이 없어, 12/13 일간 브리핑의 '중국, 처음으로 12개월 기준 전기차가 내연·하이브리드차 추월' 항목을 질문으로 좁혀 검증했다. 엠버(Ember) 12/10 보도자료와 자체 방법론 문서(2026-10-07) 원문을 직접 대조해 '12개월 롤링'의 정의, 중국 데이터가 CPCA 경유 수치이며 비플러그인 하이브리드가 Combustion에 포함된다는 점을 확인했고, CPCA 자체 11월·10월 소매·도매·수출 수치(CnEVPost)와 대조해 엠버 수치가 도매가 아닌 소매 쪽에 가깝다는 정황을 확인했다. 2024년 7월 'NEV(BEV+PHEV)가 내연기관 추월' 보도(carnewschina)와 이번 'BEV 단독 12개월 누적 추월'이 다른 비교 기준의 다른 사건임을 확인했다. 반대근거 탐색에서는 중국 자동차 통계 전반에 대한 '제로마일리지 중고차 수출' 비판(Carscoops)을 확인했으나 이는 도매/수출 통계에 영향을 주는 것으로 설명돼 엠버가 쓰는 것으로 추정되는 소매 계열과의 직접 연관은 확인하지 못했다는 한계를 남겼다. 검색·원문열기 합계 약 12회(opened 12) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-14",
+      "checkedAt": "2026-12-14T00:30:00Z",
+      "status": "published",
+      "reportIds": [
+        "fomc-dotplot-nscale-selloff-mechanism-2026-12-14"
+      ],
+      "reason": "12개 분야 중 '글로벌 경제 / 시장'(global-economy)이 2026-12-02(global-economy) 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-14) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-13 18:29 UTC 기준) 16건은 전부 ai-work·ai-infrastructure·energy-geopolitics(세계정치/지정학) 세 분야에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 대신 최근 2회차 일간 브리핑(12/12, 12/13)의 '글로벌 경제 / 시장' 섹션이 12/10~11 코스피·코스닥·원/달러·국제유가 동반 급락을 'AI 과잉투자·연준 매파적 금리전망(점도표 내년 최대3회 인상 시사)' 때문이라고 전하면서도, '美증시 셀오프의 정확한 촉발 계기(어느 기업·보고서 때문인지)'와 '코스피 사이드카 발동 여부'를 이번 조사로 확인하지 못했다고 명시해, 이 두 공백을 질문으로 좁혀 검증했다."
     }
   ]
 };
