@@ -3961,7 +3961,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "2dc2a072b22427fe61d6a43804d50a5e018a22e0d1c7341e8a1ab0ec379c46c3",
+  "registryHash": "ed7c96055e34c776702db894b84ad8595d0a1845b38547f2d1fbeec51067d61c",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -21951,18 +21951,237 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-14T00:25:00Z"
         }
       ]
+    },
+    {
+      "id": "nvidia-vera-rubin-lease-not-sell-diversion-2026-12-15",
+      "ruleId": "ai-infrastructure",
+      "topic": "반도체 / 컴퓨팅 인프라",
+      "question": "엔비디아가 베라루빈(Vera Rubin) AI 시스템을 '판매' 대신 '리스/소유권 유지'로 공급하겠다는 새 방침은 정확히 무엇을 바꾸며, 이것이 중국으로의 칩 밀반출(diversion)을 막는다는 주장에는 어떤 근거와 한계가 있는가?",
+      "basis": "12개 관심분야 중 '반도체 / 컴퓨팅 인프라'(ai-infrastructure)가 2026-12-03 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-15) 가장 오래 비어있었다. 게다가 2026-12-15 일간 브리핑 자체가 '오늘은 반도체/컴퓨팅 인프라 분야에서 72시간 창 안에 검증 가능한 새 1차 보도를 찾지 못했다'고 수집 공백을 명시해, 이 분야를 오늘 조사로 보완할 필요가 있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-14 08:17 UTC 기준)의 ai-infrastructure 큐에는 이 질문과 정확히 일치하는 개별 후보 작업(job)은 없었지만, 같은 큐의 'history' 트리거 URL 목록에 CNBC·마켓워치·톰스하드웨어 등이 보도한 '엔비디아 칩 공급방식 변경'·'젠슨 황 하원 청문회' 관련 기사가 다수 포함돼 있어, 이를 질문으로 좁혀 직접 검증했다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-15",
+      "scope": "current",
+      "summary": "젠슨 황 엔비디아 CEO가 2026-12-03 상원 은행위원회 공개 청문회에서 자사 칩이 든 컴퓨터의 밀반출을 처음으로 인정한 지 일주일 만인 2026-12-10 하원 정보위원회 비공개 청문회에서, 최신 베라루빈 시스템을 지역 클라우드 업체에 판매하지 않고 소유권을 유지한 채 공급하겠다는 새 방침을 밝혔다. 이 보고서는 두 청문회에서 보도된 발언과 방침의 구체적 내용을 복수 매체로 대조하고, 그 효과에 대한 의회·업계의 반응과 아직 공개되지 않은 빈칸을 확인했다.",
+      "learning": [
+        {
+          "title": "수출통제에서 '소유권'이 중요한 이유 — 팔지 않으면 되팔 수 없다",
+          "text": "미국 수출통제 체계에서 반도체 같은 통제품목이 해외로 '전용(diversion)'되는 경로 중 하나는 정당하게 구매한 고객이 제품을 제3자에게 되팔거나 재수출하는 것이다. 엔비디아가 베라루빈 시스템을 '판매'가 아니라 사용권만 주는 방식으로 바꾸면, 법적 소유권이 끝까지 엔비디아에 남아 지역 클라우드 업체가 애초에 '자기 것이 아닌 물건'을 되팔 수 없게 된다. 젠슨 황은 이를 \"A cloud provider cannot resell systems it does not own(소유하지 않은 시스템을 클라우드 업체가 되팔 수는 없다)\"는 말로 설명했다. 다만 이 구조는 처음부터 되팔기를 막을 뿐, 같은 데이터센터 안에서 권한 없는 제3자가 접근하는 것까지 막지는 못한다.",
+          "sourceIds": [
+            "hwbusters-houseintel"
+          ]
+        },
+        {
+          "title": "'리스'라는 말이 꼭 가격표가 있는 임대차 계약을 뜻하지는 않는다",
+          "text": "일반적으로 '리스'는 임대료·계약기간·해지조건이 정해진 계약을 가리키지만, 2026년 12월 12일 기준 엔비디아는 베라루빈 공급 방침에 대해 가격, 계약기간, '지역 클라우드 업체'의 정의 중 어느 것도 공개 문서로 내놓지 않았다. 이 때문에 일부 매체는 '리스'라는 단어를 엄밀한 계약 용어가 아니라 '소유권을 끝까지 엔비디아가 쥔다'는 뜻의 약칭으로 읽어야 한다고 지적한다 — 아직 상업적 계약서 자체가 공개된 적이 없기 때문이다.",
+          "sourceIds": [
+            "techinsider-noprices"
+          ]
+        },
+        {
+          "title": "'플릿 인텔리전스'는 칩의 위치를 확인하는 도구이지, 밀반출을 막는 도구가 아니다",
+          "text": "엔비디아가 2025년 도입해 현재 10만 개 이상의 배치된 GPU에 적용 중이라고 밝힌 '플릿 인텔리전스(Fleet Intelligence)'는 출하된 칩의 식별정보와 물리적 위치를 사후에 검증하는 소프트웨어다. 이는 수출통제 준수를 감시(monitoring)하는 도구이지, 애초에 칩이 이동하는 것 자체를 기술적으로 차단하는 도구는 아니다. 젠슨 황 스스로도 2026년 12월 3일 상원 증언에서 '어느 한 기업도 혼자서는 밀반출을 막을 수 없다(no company alone can stop smuggling)'고 말하며 이 한계를 인정했다.",
+          "sourceIds": [
+            "uniteai-fourpillars"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "2026년 12월 3일 상원 은행위원회 공개 청문회(\"Protecting America's AI Advantage: Oversight of U.S. Export Controls\")에서 젠슨 황은 \"Regretfully, I do believe that computers are being smuggled with our chips in it(유감스럽지만 저는 우리 칩이 든 컴퓨터가 밀반출되고 있다고 믿습니다)\"라고 말해, 자사 칩을 품은 컴퓨터의 밀반출 자체를 처음으로 인정했다. 다만 그는 싱가포르 업체 메가스피드(Megaspeed)가 직접 중국으로 칩을 전용했다고는 믿지 않는다고 선을 그었다.",
+          "sourceIds": [
+            "cointelegraph-senate"
+          ]
+        },
+        {
+          "text": "같은 청문회에서 황은 수출통제 준수를 위한 '네 기둥'을 제시했다 — ①엔비디아·동종업계의 수출통제 엄격 준수, ②고객의 규칙 준수 보장, ③2025년 도입해 10만 개 이상 GPU에 적용 중인 추적 기술 '플릿 인텔리전스(Fleet Intelligence)'를 통한 칩 식별·위치 검증, ④정보기관 출신 인력으로 구성된 글로벌 인텔리전스 조직을 통한 공급망 감시·정부와의 공조. 황은 이와 함께 '어느 한 기업도 혼자서는 밀반출을 막을 수 없다'고 말했다.",
+          "sourceIds": [
+            "uniteai-fourpillars"
+          ]
+        },
+        {
+          "text": "2026년 12월 10일 하원 정보위원회 비공개 청문회를 위해 준비된 젠슨 황의 모두발언(Axios가 사전 입수해 보도)에 따르면, 엔비디아는 최신 AI 시스템 베라루빈을 지역 클라우드 업체에 완전 판매하지 않고 사용 수명이 다할 때까지 소유권을 유지하는 \"end-to-end compliance business model\"을 적용한다. 업체는 시스템에 접근하기 전 최종사용자를 엔비디아에 공개하고 미 상무부 라이선스를 확보해야 하며, 엔비디아는 정기 현장 점검과 플릿 인텔리전스로 위치를 확인하고 무단 사용이 의심되면 미 정부와 정보를 공유한다. 황은 이 모델이 메가스피드 사건 이전에 시행됐다면 우려가 칩 유출 전에 해결됐을 것이라고 주장했다.",
+          "sourceIds": [
+            "hwbusters-houseintel"
+          ]
+        },
+        {
+          "text": "이 발표를 보도한 CNBC(2026-12-11)에 따르면, 같은 비공개 청문회에 참석한 민주당 조시 고트하이머 하원의원(뉴저지)은 황의 답변이 \"was unsatisfying, to say the least(적어도 만족스럽지 않았다)\"며 칩 보안 정책에 \"a lot of holes(구멍이 많다)\"고 평가했고, 짐 하임스 하원의원(코네티컷)은 \"our ability to protect our supply chains, especially in this critical area of chips, is about as leaky as it can get(공급망을 지키는 우리 능력은, 특히 이 핵심적인 칩 분야에서는 더 이상 샐 수 없을 만큼 새고 있다)\"고 말했다. 공화당 위원들도 비판에 가세했다고 CNBC는 전했다.",
+          "sourceIds": [
+            "cnbc-houseintel-reaction"
+          ]
+        },
+        {
+          "text": "2026년 12월 12일 기준으로 엔비디아는 이 방침의 리스 가격, 계약기간, '지역 클라우드 업체'의 정확한 정의 중 어느 것도 공개 문서로 내놓지 않았다. 이 정책이 기존에 판매된 블랙웰(Blackwell) 시스템에도 소급 적용되는지, 미국 대형 하이퍼스케일러에도 같은 방침이 적용되는지도 확인되지 않는다.",
+          "sourceIds": [
+            "techinsider-noprices"
+          ]
+        },
+        {
+          "text": "TrendForce가 전한 블룸버그(2026-12-10) 보도에 따르면 이 방침으로 영향을 받을 수 있는 업체로 코어위브(CoreWeave)·네비우스(Nebius)·엔스케일(Nscale)·대만 GMI클라우드·인도 요타(Yotta)·네이사(Neysa)·말레이시아 YTL AI클라우드 등이 거론됐으며, 엔비디아가 하드웨어 소유권을 유지하면 이들 업체는 \"더 이상 엔비디아 소유 하드웨어를 담보로 제공할 수 없게(would no longer be able to pledge NVIDIA-owned hardware as collateral)\" 돼 자금조달 방식에 영향을 줄 수 있다고 분석했다. 같은 기사는 이런 조치들이 \"입법자들의 칩 전용·수출통제 우려를 아직 해소하지 못했다(these measures have yet to ease lawmakers' concerns over chip diversion and export compliance)\"고 전했다.",
+          "sourceIds": [
+            "trendforce-neocloud"
+          ]
+        }
+      ],
+      "limitations": [
+        "2026-12-10 하원 정보위원회 청문회는 비공개(classified)로 진행돼, 베라루빈 리스 방침의 세부 내용은 전부 황의 '모두발언 준비 자료'를 Axios가 사전 입수해 보도한 것에 의존한다 — 엔비디아의 공개 성명이나 공개된 계약서가 아니다. 한 매체(tech-insider.org)는 \"Nobody has published the commercial paperwork(아무도 상업적 계약서를 공개하지 않았다)\"고 지적했다.",
+        "2026-12-15 기준으로 이 방침이 실제로 적용된 베라루빈 출하 사례는 이번 조사로 확인하지 못했다 — 현재는 '제안된 방침'이며 '시행된 관행'이라는 근거는 아직 없다.",
+        "리스 가격·계약기간·'지역 클라우드 업체'의 정의·블랙웰 소급 적용 여부·미국 대형 하이퍼스케일러 적용 여부가 모두 미공개 상태다. 이 공백들을 '아직 확인되지 않음'으로 남겨뒀을 뿐, 정책이 없다거나 적용되지 않는다고 단정하지 않는다.",
+        "반대근거 탐색에서는 의원들 자신의 회의적 반응(CNBC) 외에 독립된 수출통제 전문가나 학계의 구체적 비판은 이번 검색으로 찾지 못했다 — 반론을 못 찾은 것과 반론이 없다는 판단은 구별해야 한다.",
+        "엔비디아의 2026-10-25 분기 10-Q(미 증권거래위원회 공시)가 메가스피드 관련 대배심 소환장(2025년 12월)과 SEC·법무부·상무부의 조사를 언급한다는 사실은 finimize·implicator.ai 등 2차 보도로만 확인했다 — SEC 공시 원문 접속을 여러 차례 시도했으나 법적 절차(Legal Proceedings) 항목에 도달하기 전에 페이지 변환이 끊겨 원문 전체를 직접 대조하지 못했고, 그래서 이 사실은 findings가 아니라 한계로만 남긴다.",
+        "메가스피드가 실제로 중국에 칩을 전용했는지는 미 법무부·싱가포르 당국 수사가 진행 중이며 기소나 결론은 이번 조사로 확인되지 않았다. 엔비디아는 메가스피드가 칩을 전용했다고 믿지 않는다고 밝혔고, 메가스피드도 불법행위를 부인했다."
+      ],
+      "insight": [
+        {
+          "label": "그래서 뭐?",
+          "text": "엔비디아의 수출통제 신뢰 위기는 12/3 상원 청문회에서 황이 '밀반출 자체는 인정하되 메가스피드는 아니다'라고 선을 그은 데서 시작해, 일주일 뒤 12/10 하원 비공개 청문회에서 '소유권 유지' 방침을 내놓는 두 번째 대응으로 이어졌다. 그런데 CNBC가 전한 그 자리의 반응(\"구멍이 많다\", \"줄줄 샌다\")을 보면, 두 번째 대응도 의회의 신뢰를 되찾지는 못한 것으로 보인다.",
+          "sourceIds": [
+            "cointelegraph-senate",
+            "hwbusters-houseintel",
+            "cnbc-houseintel-reaction"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "엔비디아가 리스 가격·계약기간·'지역 클라우드 업체'의 정의를 공식 문서로 공개하고, 실제 베라루빈 1호 출하가 이 새 조건 아래 이뤄졌다는 사실이 확인되면 — 지금은 비공개 청문회 발언 보도에 그친 이 방침이 '제안'에서 '시행'으로 바뀌었다고 볼 근거가 생긴다. 반대로 다음 분기 실적발표에서도 가격·기간 언급 없이 방침만 되풀이된다면, 의회 대응용 선언에 가깝다는 해석에 무게가 실린다.",
+          "sourceIds": [
+            "techinsider-noprices"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "리스 가격과 계약기간, '지역 클라우드 업체'의 정확한 정의, 기존 블랙웰 시스템 소급 적용 여부, 미국 대형 하이퍼스케일러 적용 여부가 2026-12-15 현재 전부 공개되지 않았다.",
+          "sourceIds": [
+            "techinsider-noprices"
+          ]
+        }
+      ],
+      "nextQuestion": "엔비디아가 베라루빈 리스 방침의 가격·계약기간·'지역 클라우드 업체' 정의를 공식 문서로 공개하는지, 그리고 그 조건 아래 실제 첫 출하 사례가 확인되는지",
+      "nextCheck": "2027-01-20",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "hwbusters-houseintel",
+          "target": "https://hwbusters.com/news/nvidia-will-keep-ownership-of-the-ai-systems-it-ships-to-regional-clouds-huang-tells-congress/",
+          "note": "직접 열람 — 12/10 하원 정보위 비공개 청문회용 모두발언(Axios 경유) 보도. 소유권 유지 방침·\"A cloud provider cannot resell systems it does not own\" 인용·최종사용자 공개/라이선스·플릿 인텔리전스·현장점검 네 요소 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "cnbc-houseintel-reaction",
+          "target": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+          "note": "직접 열람 — 고트하이머·하임스 하원의원의 비판 발언 원문 확인. 단 리스 방침 자체의 세부내용은 이 기사에 없음을 확인(비공개 증언이라 보도 제한)"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "techinsider-noprices",
+          "target": "https://tech-insider.org/nvidia-vera-rubin-lease-regional-cloud-providers-no-prices-disclosed/",
+          "note": "직접 열람 — 리스 가격·계약기간·'지역 클라우드 업체' 정의 미공개, \"Nobody has published the commercial paperwork\" 지적 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "trendforce-neocloud",
+          "target": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green",
+          "note": "직접 열람 — 블룸버그(12/10) 경유, 영향받는 네오클라우드 업체 목록과 담보 제공 불가로 인한 자금조달 영향, \"these measures have yet to ease lawmakers' concerns\" 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "uniteai-fourpillars",
+          "target": "https://unite.ai/nvidia-outlines-four-pillar-chip-safeguards-after-senate-testimony",
+          "note": "직접 열람 — 12/3 상원 은행위 청문회 네 기둥 안전장치, \"no company alone can stop smuggling\" 인용, 플릿 인텔리전스 2025년 도입·10만개 이상 GPU 적용 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "cointelegraph-senate",
+          "target": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
+          "note": "직접 열람 — 12/3 상원 청문회 \"Regretfully, I do believe that computers are being smuggled with our chips in it\" 원문 인용 확인, 메가스피드 전용 의혹에 대한 황의 부인 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+          "note": "페이지 변환이 제목·목차만 반환하고 본문이 잘려 원문 대조 실패"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa",
+          "note": "marketwatch.com 도메인 fetch 자체가 차단되어 접근 불가"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+          "note": "HTTP 403으로 접근 차단, 원문 대조 실패"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.techrepublic.com/article/news-nvidia-senate-chip-smuggling-apac-china/",
+          "note": "HTTP 403으로 접근 차단, 원문 대조 실패"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+          "note": "엔비디아 2026-10-25 분기 10-Q 원문. 여러 지점(offset)에서 재시도했으나 메가스피드·법적절차(Legal Proceedings) 항목 도달 전에 페이지 변환이 끊겨 해당 부분 원문 대조 실패 — 그래서 관련 내용은 findings가 아니라 limitations에 2차 출처로만 남김"
+        }
+      ],
+      "sources": [
+        {
+          "id": "hwbusters-houseintel",
+          "name": "HWBusters, \"Nvidia will keep ownership of the AI systems it ships to regional clouds, Huang tells Congress\" (Axios 경유)",
+          "url": "https://hwbusters.com/news/nvidia-will-keep-ownership-of-the-ai-systems-it-ships-to-regional-clouds-huang-tells-congress/",
+          "publishedAt": "2026-12-10",
+          "kind": "기술매체 보도, Axios 사전입수 모두발언 경유(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-15T00:30:00Z"
+        },
+        {
+          "id": "cnbc-houseintel-reaction",
+          "name": "CNBC, \"Nvidia's Jensen Huang faces House Intelligence Committee grilling over chips\"",
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+          "publishedAt": "2026-12-11",
+          "kind": "경제매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-15T00:35:00Z"
+        },
+        {
+          "id": "techinsider-noprices",
+          "name": "Tech Insider, \"Nvidia Vera Rubin lease regional cloud providers: no prices disclosed\"",
+          "url": "https://tech-insider.org/nvidia-vera-rubin-lease-regional-cloud-providers-no-prices-disclosed/",
+          "publishedAt": "2026-12-12",
+          "kind": "기술매체 분석기사(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-15T00:40:00Z"
+        },
+        {
+          "id": "trendforce-neocloud",
+          "name": "TrendForce, \"Nvidia Eyes Shift to AI Hardware Rentals for Regional Clouds: What's at Stake for Neoclouds and Team Green\" (Bloomberg 경유)",
+          "url": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green",
+          "publishedAt": "2026-12-11",
+          "kind": "산업리서치매체 보도, 블룸버그 경유(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-15T00:45:00Z"
+        },
+        {
+          "id": "uniteai-fourpillars",
+          "name": "Unite.AI, \"Nvidia Outlines Four-Pillar Chip Safeguards After Senate Testimony\"",
+          "url": "https://unite.ai/nvidia-outlines-four-pillar-chip-safeguards-after-senate-testimony",
+          "publishedAt": "2026-12-03",
+          "kind": "기술매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-15T00:50:00Z"
+        },
+        {
+          "id": "cointelegraph-senate",
+          "name": "Cointelegraph, \"Nvidia CEO tells Senate company's chips smuggled (to) China\"",
+          "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
+          "publishedAt": "2026-12-03",
+          "kind": "암호화폐·기술매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-15T00:55:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-16",
-      "checkedAt": "2026-10-16T00:30:00Z",
-      "status": "published",
-      "reportIds": [
-        "kospi-circuit-breaker-frequency-2026-10-16"
-      ],
-      "reason": "이날 첫 실행. 10개 관심분야 중 '글로벌 경제/시장'이 10/5(fx-mar-vs-close) 이후 11일간 선택되지 않아 가장 오래 비어 있었고 직전 3회차와도 겹치지 않아 선택했다. 조사대기.json에는 ai-work·ai-infrastructure·energy-geopolitics만 등록돼 이 분야 대기 요청은 없어, 오늘(10/16) 일간 브리핑 1순위 항목인 '코스피·코스닥 서킷브레이커 동반 발동'을 계기로 질문을 직접 선정했다. 2026년 1월 이후 보도(헤럴드경제·경기일보·경향신문·SBS Biz·토큰포스트)를 교차 대조해 코스피 1단계 서킷브레이커가 7/29 기준 역대 15번째·올해 9번째까지 누적된 사실과, 2015년 도입된 2단계(15%)·3단계(20%)는 지금까지 한 번도 발동되지 않았다는 점을 확인했다. 반대근거·비판여론 탐색에서 토큰포스트의 '제도 취지와 효과의 간극' 지적을 찾아 대조했다. 기획재정부 시사경제용어사전이 2015년 개편 이전 기준(10% 단일단계)을 그대로 싣고 있어 현재 운영기준과 차이가 있음도 확인했다. 10/15 발동의 정확한 2026년 순번과 8~9월 공백 구간의 추가 발동 여부는 검색으로 확인하지 못해 한계로 남겼다. 2012년 학술연구는 서지·초록만 확인해 findings에서 제외했다. 검색 9회·원문열기 10회, 합계 19회를 사용했다."
-    },
     {
       "date": "2026-10-17",
       "checkedAt": "2026-10-17T00:16:00Z",
@@ -22493,6 +22712,15 @@ const RESEARCH_DATA = {
         "fomc-dotplot-nscale-selloff-mechanism-2026-12-14"
       ],
       "reason": "12개 분야 중 '글로벌 경제 / 시장'(global-economy)이 2026-12-02(global-economy) 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-14) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-13 18:29 UTC 기준) 16건은 전부 ai-work·ai-infrastructure·energy-geopolitics(세계정치/지정학) 세 분야에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 대신 최근 2회차 일간 브리핑(12/12, 12/13)의 '글로벌 경제 / 시장' 섹션이 12/10~11 코스피·코스닥·원/달러·국제유가 동반 급락을 'AI 과잉투자·연준 매파적 금리전망(점도표 내년 최대3회 인상 시사)' 때문이라고 전하면서도, '美증시 셀오프의 정확한 촉발 계기(어느 기업·보고서 때문인지)'와 '코스피 사이드카 발동 여부'를 이번 조사로 확인하지 못했다고 명시해, 이 두 공백을 질문으로 좁혀 검증했다."
+    },
+    {
+      "date": "2026-12-15",
+      "checkedAt": "2026-12-15T01:00:00Z",
+      "status": "published",
+      "reportIds": [
+        "nvidia-vera-rubin-lease-not-sell-diversion-2026-12-15"
+      ],
+      "reason": "12개 관심분야 중 '반도체 / 컴퓨팅 인프라'(ai-infrastructure)가 2026-12-03 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-15) 가장 오래 비어있었다. 게다가 2026-12-15 일간 브리핑 자체가 '오늘은 반도체/컴퓨팅 인프라 분야에서 72시간 창 안에 검증 가능한 새 1차 보도를 찾지 못했다'고 수집 공백을 명시해, 이 분야를 오늘 조사로 보완할 필요가 있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-14 08:17 UTC 기준)의 ai-infrastructure 큐에는 이 질문과 정확히 일치하는 개별 후보 작업(job)은 없었지만, 같은 큐의 'history' 트리거 URL 목록에 CNBC·마켓워치·톰스하드웨어 등이 보도한 '엔비디아 칩 공급방식 변경'·'젠슨 황 하원 청문회' 관련 기사가 다수 포함돼 있어, 이를 질문으로 좁혀 직접 검증했다."
     }
   ]
 };
