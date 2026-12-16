@@ -3961,7 +3961,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "ed7c96055e34c776702db894b84ad8595d0a1845b38547f2d1fbeec51067d61c",
+  "registryHash": "f41b753fd41b3b90105a53891fe339de50d1c655556a95d118272c7734f859b1",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -22179,18 +22179,240 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-15T00:55:00Z"
         }
       ]
+    },
+    {
+      "id": "sk-hynix-capacitorless-dram-2010-echo-2026-12-16",
+      "ruleId": "korea-industry-sk",
+      "topic": "한국 산업 / 정책 / SK",
+      "question": "SK하이닉스가 IEDM 2026에서 내놓은 '커패시터 없는(capacitor-less) 4F² D램'은 정확히 무엇을 시연했으며, 같은 회사(옛 하이닉스)가 2010년에 거의 같은 개념(무커패시터 플로팅바디 메모리)을 시연하고도 상용화에 이르지 못한 것과 어떻게 같고 다른가?",
+      "basis": "12개 관심분야 중 '한국 산업 / 정책 / SK'(korea-industry-sk)가 2026-12-04(sk-hynix-dalian-veu-to-license-mechanism) 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-16) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-15 05:41 UTC 기준) 16건은 전부 ai-work·ai-infrastructure·energy-geopolitics 세 분야에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 대신 2026-12-15 일간 브리핑의 '한국 산업 / 정책 / SK' 섹션이 전하는 'SK하이닉스·삼성전자, IEDM 2026서 차세대 D램 기술 공개'(12/14 전자신문) 항목 — SK하이닉스가 '커패시터 없는 4F² D램'을 공개했다는 한 줄 — 을 질문으로 좁혔다. 이 항목은 상태/추적.md의 활성 호 '메모리 슈퍼사이클과 AI 인프라 원가 전가'(18주째 74번째 진전)에 속해 있어, 호 자체의 기술적 배경을 설명하는 질문으로도 적합했다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-16",
+      "scope": "current",
+      "summary": "2026-12-15 일간 브리핑이 전자신문(12/14) 보도를 인용해 SK하이닉스가 IEDM 2026에서 '커패시터 없는 4F² D램'을, 삼성전자가 '16층 수직 적층 D램'을 공개했다고 전했다. 이 보고서는 IEDM 2026 공식 기술프로그램의 해당 세션(Session 11) 논문 초록 원문을 직접 확인해 두 발표의 정확한 수치·구조를 대조하고, 하이닉스(SK하이닉스 전신)가 2010년에 이미 같은 방향(무커패시터 플로팅바디 메모리)을 시연했다가 상용화에 이르지 못했던 전력과 비교해 '이번이 처음이 아니다'라는 맥락을 확인했다.",
+      "learning": [
+        {
+          "title": "커패시터를 왜 없애려 하는가 — '4F²'와 '트랜지스터에 직접 저장'",
+          "text": "기존 D램 셀은 트랜지스터 1개와 커패시터 1개(1T1C)로 이뤄져, 전하를 커패시터에 저장하고 트랜지스터는 그 전하를 읽고 쓰는 스위치 역할만 한다. 미세화가 진행될수록 커패시터는 면적은 줄면서도 전하를 충분히 담기 위해 점점 더 좁고 깊은(고종횡비) 구조가 필요해져 10나노급 이하에서 공정 난이도가 급격히 커진다. SK하이닉스가 IEDM 2026에서 공개한 '커패시터 없는(capacitor-less) 4F² D램'은 이 커패시터 자체를 없애고, 대신 트랜지스터의 '몸체(floating body)'에 전하를 가둬 데이터를 저장하는 구조다 — 공식 초록은 이를 '플로팅 바디 셀(Floating Body Cell, FBC)'이라 부르며, 공정 흐름은 커패시터 형성 단계만 빼면 기존 1T1C 수직게이트(VG) D램 공정과 호환된다고 밝혔다.",
+          "sourceIds": [
+            "ieedm-program-2026"
+          ]
+        },
+        {
+          "title": "같은 발표 안의 두 숫자, 85도 170초와 25도 8000초가 보여주는 것",
+          "text": "IEDM 초록은 SK하이닉스의 새 셀이 85℃에서 170초, 25℃(상온)에서는 8000초의 데이터 유지시간(retention)을 달성했다고 밝혔다. 두 수치의 차이(약 47배)는 플로팅바디 셀이 온도에 매우 민감하다는 것을 보여준다 — 온도가 오르면 전하가 더 빨리 새어나가 유지시간이 급격히 짧아진다. 실제 D램 칩은 여름철 데이터센터처럼 더운 환경에서도 동작해야 하므로, 상온 수치만 보고 '유지시간이 길다'고 판단하면 안 되고, 고온 수치(이 경우 85℃·170초)가 실제 신뢰성 설계의 기준이 된다.",
+          "sourceIds": [
+            "ieedm-program-2026"
+          ]
+        },
+        {
+          "title": "'4F²'라는 같은 이름이 가리키는 구조는 회사·시기마다 다를 수 있다",
+          "text": "'4F²'는 셀 하나가 차지하는 면적(4F², F는 공정 최소선폭)을 가리키는 숫자일 뿐, 커패시터가 있는지 없는지는 알려주지 않는다. 2026년 5월 보도된 SK하이닉스의 4F² 수직게이트(VG) 연구는 커패시터를 유지한 채 그것을 제어하는 회로를 트랜지스터 기둥 아래에 두는 방식으로 설명됐지만, 이번 12월 IEDM 발표는 그 커패시터 자체를 없앤 버전이다. 같은 '4F²'라는 이름 아래 커패시터 유무가 다른 여러 세대의 연구가 존재할 수 있다는 뜻이며, 기사 제목만으로 두 시점의 '4F²'를 같은 기술로 단정하면 안 된다.",
+          "sourceIds": [
+            "wccftech-may-sk4f2",
+            "ieedm-program-2026"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "IEEE IEDM 2026 공식 기술프로그램(Final Program v3)에 따르면 SK하이닉스 논문(11-1, 2026-12-15(화) 9:30AM, Session 11: MT NAND & DRAM)의 제목은 'Demonstration of 4F2 Vertical Gate Capacitor-less DRAM with 170-s Retention Time at 85℃'이며, 저자 16명 전원이 SK하이닉스 소속이다. 초록은 비대칭 이중게이트 구조·강한 결합을 위해 얇게 만든 백게이트 산화막·GIDL(게이트유도누설전류)을 억제한 언더랩 접합을 통해 85℃에서 170초, 25℃에서 8000초의 '기록적인' 유지시간을 달성했다고 밝혔으며, 공정이 커패시터 형성 단계만 제외하면 기존 1T1C 수직게이트 D램 공정과 완전히 호환돼 비용 효율적인 미세화 경로를 제공한다고 설명했다.",
+          "sourceIds": [
+            "ieedm-program-2026"
+          ]
+        },
+        {
+          "text": "같은 세션의 삼성전자 논문(11-2, 같은 시각 9:30AM)의 제목은 'Design Strategies for Vertically Stacked DRAM Toward the Next DRAM Generation'이며, 저자 24명 전원이 삼성전자 소속이다. 초록은 커패시터를 유지한 채 (1)셀 어레이의 커패시터 구조·워드라인 패드 방식·비트라인(BL) 차폐로 마주보는 BL 간 결합잡음 억제, (2)플로팅바디 GAA(게이트올어라운드) 접근 트랜지스터의 저문턱전압·GIDL·플로팅바디 효과 등 네 가지 유지시간 제약 요인 개선, (3)페리온셀(Peri-on-cell) 본딩의 오버레이·비아유발 Ioff 열화·웰분리 문제 해결이라는 세 가지 설계변경을 제시했다고 밝혔다. 같은 세션 소개문은 삼성이 '16단으로 제작한 수직 적층 3D D램'을 공개한다고 명시했으며, 이는 독립 반도체 분석매체 VLSI Korea의 사전 해설 기사가 전한 '16층' 수치와도 일치했다.",
+          "sourceIds": [
+            "ieedm-program-2026",
+            "vlsikr-samsung-vsdram"
+          ]
+        },
+        {
+          "text": "전자신문(2026-12-14, 2026-12-15 지면 2면)은 두 발표를 '커패시터 제거'(SK) 대 '수직 적층'(삼성)의 '진검승부'로 보도하면서 SK하이닉스의 셀 면적이 기존 6F² 대비 약 3분의 1로 줄었고 85℃에서 170초 데이터를 유지한다고 전했다 — 85℃·170초 수치는 IEDM 공식 초록과 일치했으나, 25℃·8000초 수치와 '비대칭 이중게이트'·'GIDL 억제' 등 구체적 기술 요소는 이 기사에 나오지 않았다. 영문판(en.etnews.com, 2026-12-15)도 같은 수치를 반복했을 뿐 추가 정보는 없었다.",
+          "sourceIds": [
+            "etnews-1214",
+            "etnews-en-1215"
+          ]
+        },
+        {
+          "text": "IEEE Spectrum(2010-06-30, Neil Savage)에 따르면 옛 하이닉스(SK그룹 인수는 2012년)는 스위스 Innovative Silicon의 무(無)커패시터 메모리 'Z-RAM' 라이선스를 받아 값비싼 SOI 웨이퍼 대신 일반 벌크 실리콘 웨이퍼에서 만들 수 있도록 트랜지스터를 수직으로 배치한 시험용 칩을 제작해 2010년 6월 호놀룰루 VLSI 심포지엄에서 결과를 발표했다. 당시 발표된 동작 전압은 0.5V(기존 플로팅바디 메모리 대비 50~75% 낮음), 비트 유지시간은 기존 대비 약 1000배 늘었다고 보도됐으며, 회사는 40나노 이하 공정에서 기존 D램보다 25~30% 저렴할 것으로 추정하고 2년 안에 상용 기기 테스트용 샘플을 만들 것으로 예상된다고 전해졌다.",
+          "sourceIds": [
+            "spectrum-hynix-2010"
+          ]
+        },
+        {
+          "text": "2026-10-14 WccfTech 기사가 인용한 뱅크오브아메리카(BofA) 애널리스트 사이먼 우(Simon Woo)의 분석(2026-10-13자 소셜미디어 게시물 경유)에 따르면, 마이크론·삼성전자·SK하이닉스 세 회사가 지난 10년간 4F² 계열 구조를 연구해 왔지만 낮은 수율·높은 비용·고객 인증(qualification) 문제 때문에 양산에 나서지 못했다는 평가가 나온다. 이는 공식 발표가 아니라 애널리스트의 정성적 분석이라는 점을 밝혀둔다.",
+          "sourceIds": [
+            "wccftech-cxmt-micron"
+          ]
+        }
+      ],
+      "limitations": [
+        "두 논문 모두 학회 발표(연구 성과 시연) 단계이며, IEDM 공식 초록 어디에도 양산 적용 시기·수율·웨이퍼 단위 생산성 수치는 나오지 않는다. '시연'과 '상용화 로드맵 확정'은 다른 단계이며, 이번 조사로는 전자만 확인된다.",
+        "SK하이닉스의 170초(85℃)·8000초(25℃) 수치가 셀 1개 단위인지 소규모 어레이 단위인지, 측정에 쓰인 샘플 수·웨이퍼 규모는 초록에 나오지 않아 확인하지 못했다. 삼성의 유지시간 개선폭도 초록에 구체 수치 없이 '네 가지 제약요인을 모두 개선했다'는 정성적 서술만 있다.",
+        "무(無)커패시터·플로팅바디 D램 자체는 2000년대부터 반복 연구된 개념이며, 옛 하이닉스조차 2010년에 '2년 안에 상용 샘플'을 예상했던 같은 방향의 연구를 시연한 전례가 있다. 오늘날 양사가 '기존 1T1C 공정과 호환'이라고 설명하는 것 자체가(즉 주력 생산이 여전히 커패시터를 쓰는 1T1C라는 뜻) 2010년 이후 이 방향의 연구가 주류 양산으로 이어지지 않았음을 보여주지만, 2010년 프로젝트가 구체적으로 왜·언제 중단됐는지는 이번 조사의 출처(2010년 기사)만으로는 확인되지 않는다.",
+        "반대근거 탐색에서 IEDM 2026의 두 발표 자체에 대한 기술적 반박이나 동료 평가(peer review) 비판은 이번 검색으로 찾지 못했다. 대신 4F² 계열 구조 전반에 대한 산업계·애널리스트 수준의 회의론(마이크론의 4F² 로드맵 보류, BofA 애널리스트의 수율·비용·인증 문제 지적)은 확인했다 — 이는 이번 두 논문을 직접 겨냥한 반박이 아니라 더 넓은 범주에 대한 회의론이라는 점에서 구별해야 한다. 반론을 못 찾은 것과 반론이 없다는 판단은 다르다.",
+        "IEDM 공식 프로그램 웹페이지(ieee-iedm.org/program/)와 세션 목록 페이지(iedm26.mapyourshow.com)는 접속은 됐으나 탐색·메뉴 요소만 담고 있어 세션 상세 내용을 제공하지 않았다. 세션 11의 정확한 초록은 공식 PDF 프로그램(2026_IEDM_Program_v3.pdf) 원문 텍스트를 직접 추출해 확인했다.",
+        "논문 전체 본문(IEEE Xplore 프로시딩)은 학회 종료 후에나 공개되므로 이번 조사에서는 초록까지만 확인했다. 비대칭 이중게이트·GIDL 억제 메커니즘의 세부 공정 조건은 초록 수준의 서술 이상으로는 확인하지 못했다."
+      ],
+      "insight": [
+        {
+          "label": "그래서 뭐?",
+          "text": "두 발표를 겹쳐 보면, SK하이닉스와 삼성전자가 '평면 미세화의 물리적 한계'라는 같은 벽 앞에서 커패시터를 없애는 길(SK)과 커패시터는 두되 셀을 쌓는 길(삼성)로 각자 다른 우회로를 택한 것으로 읽힌다. 다만 옛 하이닉스가 2010년에 이미 거의 같은 '무커패시터' 방향을 시연하고 '2년 내 상용화'까지 예상했다가 16년이 지난 지금도 주력 D램이 여전히 커패시터를 쓰는 1T1C 구조라는 점을 함께 보면, 이번 결과를 '해결됐다'가 아니라 '같은 과제를 다시 시도하는 단계'로 보는 쪽이 근거에 더 가깝다.",
+          "sourceIds": [
+            "ieedm-program-2026",
+            "spectrum-hynix-2010"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "SK하이닉스나 삼성전자가 고객 샘플 출하·웨이퍼 단위 수율·구체적 양산 일정을 포함한 공식 로드맵을 발표하면, 이번 결과가 '연구 시연' 단계를 넘어섰다고 볼 근거가 생긴다. 반대로 다음 VLSI·IEDM 학회에서도 셀 하나·소규모 어레이 단위의 유지시간 개선치만 반복해서 나온다면, 2010년 Z-RAM과 같은 패턴(학회 발표는 이어지지만 양산 제품은 나오지 않는)이 되풀이된다는 해석에 무게가 실린다.",
+          "sourceIds": [
+            "spectrum-hynix-2010",
+            "wccftech-cxmt-micron"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "두 회사 모두 이번 발표에서 양산 적용 시점·웨이퍼 단위 수율·대량 생산 환경에서의 유지시간 유지 여부를 공개하지 않았다. '4F²'라는 같은 이름이 커패시터 유무에 따라 다른 구조를 가리킬 수 있다는 점도 일간 보도들에서는 분명히 구분되지 않았다.",
+          "sourceIds": [
+            "ieedm-program-2026",
+            "wccftech-may-sk4f2"
+          ]
+        }
+      ],
+      "nextQuestion": "SK하이닉스·삼성전자가 이번 IEDM 발표 이후 고객 샘플 출하 시점·수율·양산 로드맵을 공식적으로 밝히는지, 그리고 다음 학회(VLSI 2027 등)에서 더 큰 단위(어레이·웨이퍼)의 신뢰성 수치를 공개하는지",
+      "nextCheck": "2027-01-20",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "etnews-1214",
+          "target": "https://www.etnews.com/20261214000360",
+          "note": "직접 열람 — SK '무커패시터 4F²'·삼성 '16층 수직 적층' 보도, 85도 170초·6F² 대비 3분의1 수치 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "etnews-en-1215",
+          "target": "https://en.etnews.com/20261215200007",
+          "note": "직접 열람 — 전자신문 영문판, 한글판과 동일 수치 재확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "vlsikr-samsung-vsdram",
+          "target": "https://www.vlsi.kr/en/samsung-vs-dram-en/",
+          "note": "직접 열람 — IEDM 2026 공식 프로그램을 인용해 삼성 논문 11-2 세션번호·시간·16층 수치와 SK 논문 11-1의 85도 170초 수치를 교차 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "ieedm-program-2026",
+          "target": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf",
+          "note": "직접 열람(PDF 텍스트 추출) — Session 11 소개문과 논문 11-1(SK하이닉스)·11-2(삼성전자) 초록 원문 전체 확인. 저자 전원 소속·85도170초·25도8000초·16단 수치 1차 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "spectrum-hynix-2010",
+          "target": "https://spectrum.ieee.org/hynix-makes-nocapacitor-dram",
+          "note": "직접 열람 — 2010년 하이닉스 Z-RAM 라이선스·시험칩·VLSI 심포지엄 발표·2년내 상용화 예상 보도 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "wccftech-cxmt-micron",
+          "target": "https://wccftech.com/cxmts-pivot-towards-the-4f²-memory-cell-architecture-can-allow-it-to-transition-to-1d-dram-from-1c-but-yield-related-skepticism-persists/",
+          "note": "직접 열람 — BofA 애널리스트 사이먼 우의 4F² 10년간 미양산 평가(X게시물 인용) 확인. 마이크론 경영진 직접 인용구는 본문에 없어 findings에서 제외"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "wccftech-may-sk4f2",
+          "target": "https://wccftech.com/samsung-borrows-nand-trick-to-crack-next-gen-dram-while-sk-hynix-bets-on-vertical-stacking-to-win-the-ai-memory-war/amp/",
+          "note": "직접 열람 — 2026년 5월 시점 SK하이닉스 4F² 연구가 커패시터를 유지한 채 회로를 기둥 아래 배치하는 방식이었음을 확인(12월 무커패시터 버전과 대조)"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://ieee-iedm.org/program/",
+          "note": "직접 열람했으나 세션 상세 목록 없이 메뉴·탐색 링크만 확인돼 공식 PDF 프로그램으로 대체 확인"
+        },
+        {
+          "outcome": "opened",
+          "target": "https://iedm26.mapyourshow.com/8_0/sessions/",
+          "note": "직접 열람했으나 세션 정보 없이 탐색 요소만 로드돼 공식 PDF 프로그램으로 대체 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://news.skhynix.co.kr/?s=capacitor-less",
+          "note": "SK하이닉스 뉴스룸에서 이번 IEDM 발표 관련 자체 보도자료를 찾지 못함 — 검색으로만 확인, 특정 URL 열람 실패로 기록"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ieedm-program-2026",
+          "name": "IEEE IEDM 2026 공식 기술프로그램(Final Program v3), Session 11: MT NAND & DRAM",
+          "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf",
+          "publishedAt": "2026-11-24",
+          "kind": "학회 공식 기술프로그램 원문(1차 자료, 직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-16T00:35:00Z"
+        },
+        {
+          "id": "etnews-1214",
+          "name": "전자신문, \"삼성 '수직 적층' vs SK '무(無)커패시터'…IEDM 2026서 미래 D램 표준 진검승부\"",
+          "url": "https://www.etnews.com/20261214000360",
+          "publishedAt": "2026-12-14",
+          "kind": "국내 산업매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-16T00:15:00Z"
+        },
+        {
+          "id": "etnews-en-1215",
+          "name": "Electronic Times(영문판), \"Samsung, SK hynix vie to set next-generation DRAM standards at IEDM 2026\"",
+          "url": "https://en.etnews.com/20261215200007",
+          "publishedAt": "2026-12-15",
+          "kind": "국내 산업매체 영문판 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-16T00:45:00Z"
+        },
+        {
+          "id": "vlsikr-samsung-vsdram",
+          "name": "VLSI Korea, \"Samsung Vertically Stacked DRAM Design at IEDM 2026\"",
+          "url": "https://www.vlsi.kr/en/samsung-vs-dram-en/",
+          "publishedAt": "2026-12",
+          "kind": "독립 반도체 기술분석 매체, IEDM 공식 프로그램 인용 해설(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-16T00:40:00Z"
+        },
+        {
+          "id": "spectrum-hynix-2010",
+          "name": "IEEE Spectrum, \"Hynix Makes No-Capacitor DRAM\" (Neil Savage)",
+          "url": "https://spectrum.ieee.org/hynix-makes-nocapacitor-dram",
+          "publishedAt": "2010-06-30",
+          "kind": "기술전문지 보도, 배경자료(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-16T00:50:00Z"
+        },
+        {
+          "id": "wccftech-cxmt-micron",
+          "name": "WccfTech, \"CXMT's Pivot Towards The 4F² Memory Cell Architecture Can Allow It To Transition To 1D DRAM From 1C, But Yield-Related Skepticism Persists\"",
+          "url": "https://wccftech.com/cxmts-pivot-towards-the-4f²-memory-cell-architecture-can-allow-it-to-transition-to-1d-dram-from-1c-but-yield-related-skepticism-persists/",
+          "publishedAt": "2026-10-14",
+          "kind": "기술매체 보도, 애널리스트 분석 인용(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-16T00:55:00Z"
+        },
+        {
+          "id": "wccftech-may-sk4f2",
+          "name": "WccfTech, \"Samsung Borrows NAND Trick To Crack Next-Gen DRAM, While SK hynix Bets on Vertical Stacking To Win the AI Memory War\"",
+          "url": "https://wccftech.com/samsung-borrows-nand-trick-to-crack-next-gen-dram-while-sk-hynix-bets-on-vertical-stacking-to-win-the-ai-memory-war/amp/",
+          "publishedAt": "2026-05-07",
+          "kind": "기술매체 보도(직접 열람)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-16T00:58:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-17",
-      "checkedAt": "2026-10-17T00:16:00Z",
-      "status": "published",
-      "reportIds": [
-        "micron-segment-margin-figures-2026-10-17"
-      ],
-      "reason": "이날 첫 실행. 10개 관심분야 중 '반도체/컴퓨팅인프라'가 10/7(dram-market-share-methodology) 이후 10일간 선택되지 않아 가장 오래 비어 있었고 직전 3회차(10/14 세계정치/지정학, 10/15 산업/모빌리티/로봇, 10/16 글로벌경제/시장)와도 겹치지 않아 선택했다. 조사대기.json에는 ai-infrastructure 질문('AI 인프라 증설에서 실제로 부족한 것은 무엇이며, 투자 발표가 공급·수익성으로 전환됐는가?')이 10/10부터 매일 재등록돼 있어 이 분야와도 맞았다. 오늘(10/17) 일간 브리핑의 '머스크, 메모리 가격 \"폭리\" 비판' 항목이 인용한 '마이크론 데이터센터 영업이익률 38%→87%, 클라우드메모리 46%→78%' 수치를 마이크론 공식 SEC 8-K 보도자료(FY2026 2·4분기 Exhibit 99.1, 직접 열람)와 브리핑의 인용 출처인 머니투데이(10/14) 기사 원문과 대조했다. 마이크론 공식 자료로 코어데이터센터 영업이익률이 FY2025 4분기 25%→FY2026 4분기 85%(매출총이익률 41%→90%), 클라우드메모리는 48%→76%(매출총이익률 59%→83%)로 오른 사실은 확인했으나, 브리핑의 '38%→87%'·'46%→78%' 조합은 어느 분기·지표 조합과도 정확히 일치하지 않아(87%는 코어데이터센터 3분기 매출총이익률, 38%는 코어데이터센터 1분기 영업이익률 37%와 근접) 매출총이익률·영업이익률·분기가 섞였을 가능성으로 기록했다. 머니투데이 원문에는 해당 수치 자체가 없음도 확인했다. 반대근거·전망 탐색에서 블룸버그 인텔리전스 Shuli Ren의 2028년 메모리 공급과잉 전환 전망(2026.7.6, 24/7 Wall St. 보도)을 확인해 한계에 반영했다. 삼성전자·SK하이닉스는 마이크론과 같은 사업부 단위 수익성을 공시하지 않아 머스크의 '다른 공급사들' 비판을 숫자로 검증하지 못했다. 검색 8회·원문열기 5회, 합계 13회를 사용했다."
-    },
     {
       "date": "2026-10-18",
       "checkedAt": "2026-10-18T00:15:00Z",
@@ -22721,6 +22943,15 @@ const RESEARCH_DATA = {
         "nvidia-vera-rubin-lease-not-sell-diversion-2026-12-15"
       ],
       "reason": "12개 관심분야 중 '반도체 / 컴퓨팅 인프라'(ai-infrastructure)가 2026-12-03 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-15) 가장 오래 비어있었다. 게다가 2026-12-15 일간 브리핑 자체가 '오늘은 반도체/컴퓨팅 인프라 분야에서 72시간 창 안에 검증 가능한 새 1차 보도를 찾지 못했다'고 수집 공백을 명시해, 이 분야를 오늘 조사로 보완할 필요가 있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-14 08:17 UTC 기준)의 ai-infrastructure 큐에는 이 질문과 정확히 일치하는 개별 후보 작업(job)은 없었지만, 같은 큐의 'history' 트리거 URL 목록에 CNBC·마켓워치·톰스하드웨어 등이 보도한 '엔비디아 칩 공급방식 변경'·'젠슨 황 하원 청문회' 관련 기사가 다수 포함돼 있어, 이를 질문으로 좁혀 직접 검증했다."
+    },
+    {
+      "date": "2026-12-16",
+      "checkedAt": "2026-12-16T01:00:00Z",
+      "status": "published",
+      "reportIds": [
+        "sk-hynix-capacitorless-dram-2010-echo-2026-12-16"
+      ],
+      "reason": "12개 분야 중 '한국 산업 / 정책 / SK'(korea-industry-sk)가 2026-12-04 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-16) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-15 05:41 UTC 기준) 16건은 전부 ai-work·ai-infrastructure·energy-geopolitics에만 걸려 있어 이 분야와 일치하는 요청이 없어, 2026-12-15 일간 브리핑의 'SK하이닉스·삼성전자, IEDM 2026서 차세대 D램 기술 공개' 항목(SK '무커패시터 4F² D램')을 질문으로 좁혔다. IEDM 2026 공식 기술프로그램 PDF(Session 11, 2026-11-24자 v3) 원문을 직접 확인해 SK하이닉스 논문(11-1, 85도170초·25도8000초 리텐션)과 삼성전자 논문(11-2, 16단 적층)의 정확한 수치를 대조했고, 전자신문(12/14) 보도의 85도170초·6F²대비 3분의1 수치가 초록과 일치함을 확인했다. 핵심 발견은 옛 하이닉스가 2010년에 이미 같은 '무커패시터 플로팅바디' 방향(Z-RAM 라이선스)을 시연하고 '2년내 상용화'를 예상했으나 16년이 지난 지금도 주력 D램이 1T1C 구조라는 점(IEDM 초록도 '기존 1T1C 공정과 호환'이라 표현)으로, 이번 결과를 '같은 과제의 반복 시도'로 읽을 근거를 제공했다. 반대근거 탐색에서는 이번 두 논문 자체에 대한 기술적 반박은 찾지 못했으나, 4F² 계열 전반에 대한 BofA 애널리스트의 '10년간 미양산' 평가(마이크론·삼성·SK하이닉스 공통)를 확인해 한계에 반영했다. 검색·원문열기 합계 약 21회(opened 10·failed 1, 그 외 웹검색 다수) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
