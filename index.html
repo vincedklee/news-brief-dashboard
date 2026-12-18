@@ -4275,7 +4275,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "0a48ed4ad4dfbf014acd96a1ac9851e3de205e7aa211d9b5770d81ffd863d4ad",
+  "registryHash": "259c823209a5a22f8821344f173542710f7d1b7ebe3721cfa7fa12036277ea2a",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -22951,18 +22951,232 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-17T00:20:00Z"
         }
       ]
+    },
+    {
+      "id": "smic-tsmc-gap-5to6-years-vs-2032-parity-2026-12-18",
+      "ruleId": "china-semiconductor",
+      "topic": "중국 반도체 산업",
+      "question": "SMIC 공동창업자 谢志峰(세즈펑)의 'TSMC와 격차 5~6년, 더 벌어지는 중'이라는 평가는 구체적으로 어떤 공정 비교에 근거하며, 같은 인물이 말한 '2032년 미중 반도체 대등' 전망과는 어떻게 양립하는가?",
+      "basis": "12개 관심분야 중 '중국 반도체 산업'(china-semiconductor)이 2026-12-06 이후 자동 심층조사에서 선정되지 않아 12일간(기준일 2026-12-18) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-17 21:30 UTC 기준)에는 ai-work·ai-infrastructure·energy-geopolitics 세 분야만 걸려 있어 이 분야 요청이 없었고, 2026-12-17·12-18 일간 브리핑도 이 분야를 '원취재 접속 실패로 0건'이라 밝혔다. 대신 2026-12-16 브리핑이 谢志峰의 'TSMC와 5~6년 격차, 더 벌어지는 중'이라는 발언과 '6년 안에 미중 대등 가능'이라는 전망을 '다만 그는 별도로'라는 모호한 연결로 나란히 적어 둔 대목에 공백이 있다고 판단해, 두 발언의 관계와 격차 수치의 근거를 질문으로 좁혔다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-18",
+      "scope": "current",
+      "summary": "2026-12-16 브리핑은 SMIC 공동창업자 谢志峰이 'TSMC와 기술격차가 5~6년으로 벌어졌다'고 말한 것과 '6년 안에 미중 반도체가 대등해질 수 있다'고 전망한 것을 같은 맥락처럼 나란히 전했다. 이 보고서는 두 발언이 실제로 같은 인터뷰인지, '5~6년 격차'가 구체적으로 어떤 공정 비교에서 나온 수치인지를 원문과 독립 분석기관의 측정치로 대조했다.",
+      "learning": [
+        {
+          "title": "로직 반도체의 '세대차'를 재는 법 — 밀도와 양산 시점",
+          "text": "SemiAnalysis는 NAND2 게이트 면적(가중치 60%)과 스캔 플립플롭 면적(가중치 40%)을 합친 'Bohr 지표'로 공정 간 로직 밀도를 비교하고, TEM(투과전자현미경) 단면사진으로 실제 치수를 측정한다. 이 방식으로 SMIC의 최선단 양산공정 N+3(화웨이 Kirin 9030에 탑재)는 113.4MTr/mm², TSMC의 N6은 107.7MTr/mm²로 측정됐다 — 밀도만 보면 비슷하다. 다만 TSMC는 N6을 2020년 말에, SMIC는 N+3을 2025년 말에 양산해 두 공정의 '양산 시점' 자체가 5년 차이다. '격차 5~6년'이라는 말은 이 양산 시점 차이와 모리스 창·谢志峰 등의 정성적 평가가 합쳐진 것이지, 단일 공식 지표는 아니다.",
+          "sourceIds": [
+            "semianalysis-preview",
+            "hwbusters-density"
+          ]
+        },
+        {
+          "title": "EUV 없이 밀도를 따라잡는 대가 — DUV 다중패터닝",
+          "text": "SMIC은 ASML의 EUV 장비를 쓸 수 없어, 기존 DUV(심자외선) 장비로 같은 층을 여러 번 겹쳐 노광하는 다중패터닝으로 미세 패턴을 만든다. N+3의 M1·M2층은 2회 겹치는 SADP(자기정렬 이중패터닝), 가장 미세한 M0층은 4회 겹치는 SAQP(자기정렬 4중패터닝)를 쓴다. 이 방식은 마스크 수·공정 복잡도·불량 위험을 함께 높여, 밀도가 TSMC N6과 비슷해도 공정 성숙도와 비용에서는 뒤처진다는 것이 SemiAnalysis·TechInsights 공통 설명이다. '밀도는 따라잡았다'와 '전반적 격차가 좁혀졌다'는 서로 다른 말이다.",
+          "sourceIds": [
+            "semianalysis-preview",
+            "techinsights-0317"
+          ]
+        },
+        {
+          "title": "'격차'라는 말이 가리킬 수 있는 두 가지 다른 질문",
+          "text": "같은 인물의 두 발언은 질문 자체가 다르다. '5~6년 격차, 더 벌어지는 중'은 이미 양산된 두 공정(N6·N+3)을 달력 기준으로 비교한 추세 판단이다. 반면 '2032년 대등 가능'은 중국의 '15.5(15차 5개년)' 계획 기간 중 광식기 등 500여 종 핵심장비를 포함한 전체 공급망에서 자립을 이룬다는 조건이 실제로 충족될 때의 시나리오다. 전자는 지금까지의 실적을 보는 질문이고 후자는 정책 목표가 달성됐을 때를 가정하는 질문이라, 겉보기와 달리 같은 사실에 대한 모순된 평가가 아니다.",
+          "sourceIds": [
+            "ifeng-kuaikeji-1211",
+            "eastmoney-2032"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "谢志峰은 2026-12-11 快科技(凤凰网 大风号) 보도에서 \"중국 반도체 최전성기엔 TSMC와 격차가 약 1년이었으나 지금은 5~6년으로 벌어졌다\"고 직접 인용됐다. 원인으로 \"경쟁사들이 더 빨리 발전했다\"와 \"설비 수출입 제한\"을 꼽았다. 이 발언은 2026-12-13 대만 自由時報가 '최근 텐센트뉴스 인터뷰'로 재인용하며 한국 매체(전자신문 등)에도 더 널리 퍼졌다.",
+          "sourceIds": [
+            "ifeng-kuaikeji-1211",
+            "ltn-taiwan-1213"
+          ]
+        },
+        {
+          "text": "같은 인물이 이보다 닷새 앞선 2026-12-06 中国基金报 인터뷰(东方财富 전재)에서는 전혀 다른 주제로 \"'15.5' 계획 기간 중 핵심기술 결정적 돌파와 500여종 핵심장비를 포함한 전체 공급망 자립이 이뤄지면 2032년경 미중 반도체 산업이 대등해질 수 있다고 추정한다\"고 조건부로 말했다. 이 인터뷰에는 '5~6년 격차'라는 표현이 등장하지 않는다 — 두 발언은 같은 자리가 아니라 닷새 간격의 다른 인터뷰에서 나온 것이다.",
+          "sourceIds": [
+            "eastmoney-2032",
+            "wccftech-1208"
+          ]
+        },
+        {
+          "text": "독립 분석기관 SemiAnalysis가 TEM 단면분석(무료 공개 구간)으로 측정한 결과, SMIC N+3의 로직 밀도(113.4MTr/mm²)는 TSMC N6(107.7MTr/mm²)과 비슷한 수준이다. 다만 TSMC는 N6을 2020년 말, SMIC는 N+3을 2025년 말에 양산해 양산 시점만 5년 차이이며, SMIC는 EUV 없이 DUV 다중패터닝(M0층 SAQP)으로 이 밀도를 달성했다.",
+          "sourceIds": [
+            "semianalysis-preview",
+            "hwbusters-density"
+          ]
+        },
+        {
+          "text": "업계의 격차 추정치는 발언자마다 크게 다르다 — TSMC 창업자 모리스 창은 이미 2023년에 '5~6년'이라고 평가했고(谢志峰과 같은 수치), ASML CEO 크리스토프 푸케는 2024년 말 '10~15년'으로 2배 가까이 크게 평가했다.",
+          "sourceIds": [
+            "ltn-taiwan-1213"
+          ]
+        },
+        {
+          "text": "또 다른 독립 분석기관 TechInsights는 2026년 3월 분석(배경자료)에서, N+3가 화웨이 스마트폰 칩(Kirin 9030) 양산은 입증했지만 다이 면적이 훨씬 큰 데이터센터용 AI칩에는 DUV 공정의 한계와 공정 미성숙으로 수율이 낮아 적합하지 않을 것으로 결론 내렸다 — 같은 공정이라도 적용 분야에 따라 '추월' 여부가 달라질 수 있다는 근거다.",
+          "sourceIds": [
+            "techinsights-0317"
+          ]
+        }
+      ],
+      "limitations": [
+        "谢志峰의 'TSMC와 5~6년 격차, 더 벌어지는 중' 발언의 최초 출처로 여러 매체가 지목한 텐센트뉴스/'翎听' 팟캐스트 원문은 검색으로 찾지 못해 직접 열람하지 못했다. 快科技·凤凰网(12/11, 직접 인용 확인)과 대만 自由時報(12/13, '최근 텐센트뉴스 인터뷰'로 재인용)만 확인했으며, 영어권 집계매체(FourWeekMBA)는 같은 발언을 '11월 말 텐센트뉴스 인터뷰'로 다르게 적어, 2차 보도 간에도 정확한 발언 시점이 엇갈린다.",
+        "SemiAnalysis의 원 분석('STEEL: SMIC N+3 Teardown')은 유료 구독 전용이라 무료로 공개된 앞부분(밀도 수치·측정방법 설명)만 확인했고, 공정 흐름·소재 분석 등 뒷부분은 열람하지 못했다.",
+        "谢志峰은 현재 컴퓨트인메모리(CIM) 칩을 만드는 스타트업(상하이 安纳芯)의 창업자 겸 이사장이며, 12/6 인터뷰에서 메모리 '슈퍼사이클'·전 산업 자립을 강조하는 발언은 본인 사업의 이해관계와 겹친다.",
+        "'격차가 벌어지는 중'이라는 판단을 독립적으로 뒷받침하는 제3자 자료는 찾지 못했다 — 확인된 것은 SMIC 전직 인사 1인(谢志峰)의 평가와 2023년 모리스 창의 같은 수치뿐이며, SemiAnalysis·TechInsights의 측정은 특정 시점의 밀도 스냅샷일 뿐 격차의 '확대·축소 방향' 자체를 직접 판정하지 않는다. 반론을 못 찾은 것인지 반론이 없는 것인지는 구분하지 못했다."
+      ],
+      "insight": [
+        {
+          "label": "그래서 뭐?",
+          "text": "'TSMC와 격차 5~6년, 더 벌어지는 중'이라는 평가와 '2032년 미중 대등 가능'이라는 전망은 모순이라기보다 서로 다른 질문에 대한 답으로 읽힌다 — 전자는 이미 양산된 두 공정(N6·N+3)의 달력상 격차를 보는 추세 판단이고, 후자는 '15.5계획' 기간 중 500여종 장비를 포함한 전체 공급망 자립이라는 조건이 충족될 경우의 조건부 시나리오다. 두 발언이 닷새 간격의 다른 인터뷰에서 나왔다는 점도 '같은 맥락의 모순'이 아니라 '다른 질문'이라는 해석을 뒷받침한다.",
+          "sourceIds": [
+            "ifeng-kuaikeji-1211",
+            "eastmoney-2032"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "谢志峰이나 다른 소식통이 두 발언을 같은 자리에서 직접 연결해 '격차가 벌어지는 와중에도 2032년 대등이 가능한 이유'를 설명하는 원문이 확인되면 '두 발언은 별개 질문'이라는 이번 판단은 재검토해야 한다. 또 SMIC의 차기 공정(N+4급)이 공개돼 그 시점 TSMC 최신 양산공정과의 밀도차가 이번 N+3·N6 비교(약 5년)보다 뚜렷이 좁혀진 것으로 독립 측정되면, '격차가 계속 벌어지는 중'이라는 추세 판단도 함께 재검토 대상이다.",
+          "sourceIds": [
+            "semianalysis-preview"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "두 인터뷰의 전체 원문(특히 텐센트뉴스/翎听 쪽)과 SemiAnalysis 분석의 유료 본문은 확인하지 못했다. SMIC N+3의 실제 수율이나 웨이퍼당 비용 수치는 어느 보도에서도 공개되지 않았다 — '밀도는 따라잡았지만 비용·수율은 뒤처진다'는 설명이 반복되지만 구체적인 비용 배수는 어디에도 나오지 않는다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "SMIC의 차기 세대 공정(N+4급 또는 EUV 도입 여부)이 공개될 때, 그 시점 TSMC 최신 양산공정과 비교한 밀도·양산시점 격차가 이번 N+3·N6 비교(약 5년)보다 좁혀지는지 벌어지는지",
+      "nextCheck": "2027-03-18",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "hwbusters-density",
+          "target": "https://hwbusters.com/news/smic-co-founder-puts-china-five-to-six-years-behind-tsmc-and-says-the-gap-is-still-growing/",
+          "note": "직접 열람 — SemiAnalysis 밀도수치(N+3 113.4 vs N6 107.7 MTr/mm²), 모리스 창(2023, 5~6년)·ASML CEO 푸케(2024말, 10~15년) 추정치 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "ltn-taiwan-1213",
+          "target": "https://ec.ltn.com.tw/article/breakingnews/5671803",
+          "note": "직접 열람 — 谢志峰 발언을 텐센트뉴스 인터뷰로 재인용했음을 확인, 2026-12-13 게재일·업계 추정치 범위(5~15년) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "wccftech-1208",
+          "target": "https://wccftech.com/smic-co-founder-says-china-chip-industry-will-match-us-by-2032/",
+          "note": "직접 열람 — 2032년 전망이 中国基金报 인터뷰(12/8 영어 보도) 출처임을 확인, '5~6년 격차' 표현은 이 기사에 없음을 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://www.tomshardware.com/tech-industry/semiconductors/smics-third-gen-7nm-node-shows-smaller-metal-pitch-than-intel-18a-higher-transistor-density-than-tsmc-n6-without-euv-analysis-of-n-3-shows-significant-advancement-for-chinese-semi-manufacturing",
+          "note": "본문이 광고·메뉴만 남고 잘려 핵심 수치를 확인하지 못함 — findings에서 제외, 같은 수치는 hwbusters·semianalysis preview로 대체 확인"
+        },
+        {
+          "outcome": "failed",
+          "target": "https://techinsights.com/blog/chip-insiderr-cant-forecast-heres-why-smics-shocker",
+          "note": "404 — 접근 실패, 대신 node/61228 분석으로 대체 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "eastmoney-2032",
+          "target": "https://finance.eastmoney.com/a/202612063948538995.html",
+          "note": "직접 열람 — 中国基金报 인터뷰 원문(전재) 확인, 2032년 전망의 조건('15.5계획', 500여종 핵심장비 자립)과 게재일(2026-12-06) 확인, '5~6년 격차' 표현 부재 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "techinsights-0317",
+          "target": "https://techinsights.com/node/61228",
+          "note": "직접 열람 — 2026-03-17 게재, N+3가 데이터센터 AI칩엔 부적합하다는 TechInsights 독자 결론 확인(배경자료)"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "ifeng-kuaikeji-1211",
+          "target": "https://tech.ifeng.com/c/8yltI1TYdNF",
+          "note": "직접 열람 — 2026-12-11 게재, 谢志峰의 '여태 5~6년으로 확대(如今已扩大至5、6年)' 원문 인용과 원인(설비 수출입 제한, 경쟁사 발전속도) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "semianalysis-preview",
+          "target": "https://newsletter.semianalysis.com/p/steel-smic-n3-teardown",
+          "note": "무료 미리보기 구간만 열람(유료 구독 안내로 본문 중단) — Bohr 밀도지표 수치, TEM 측정법, DUV SADP/SAQP 다중패터닝 설명 확인. 공정흐름·소재분석 등 뒷부분은 접근 실패"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ifeng-kuaikeji-1211",
+          "name": "凤凰网(快科技 보도), \"中芯国际联合创始人：台积电最难复制的不是技术 而是三大能力\"",
+          "url": "https://tech.ifeng.com/c/8yltI1TYdNF",
+          "publishedAt": "2026-12-11",
+          "kind": "중국 테크매체 보도(직접 열람, 谢志峰 발언 직접 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-18T00:16:48Z"
+        },
+        {
+          "id": "ltn-taiwan-1213",
+          "name": "自由時報(대만), \"中芯創辦人承認中國晶片製造落後台積電5至6年、差距續擴大 張忠謀早在3年前就說過\"",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5671803",
+          "publishedAt": "2026-12-13",
+          "kind": "대만매체 보도(직접 열람, 텐센트뉴스 인터뷰 재인용 + 업계 추정치 비교)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-18T00:16:48Z"
+        },
+        {
+          "id": "eastmoney-2032",
+          "name": "东方财富(中国基金报 인터뷰 전재), \"中芯国际联合创始人谢志峰：2032年中美芯片产业将并驾齐驱\"",
+          "url": "https://finance.eastmoney.com/a/202612063948538995.html",
+          "publishedAt": "2026-12-06",
+          "kind": "중국 경제매체 인터뷰 전재(직접 열람, 1차 인터뷰 텍스트에 가까움)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-18T00:16:48Z"
+        },
+        {
+          "id": "wccftech-1208",
+          "name": "Wccftech(Omar Sohail), \"SMIC Co-Founder Says China Chip Industry Will Match US By 2032\"",
+          "url": "https://wccftech.com/smic-co-founder-says-china-chip-industry-will-match-us-by-2032/",
+          "publishedAt": "2026-12-08",
+          "kind": "테크매체 보도(직접 열람, 中国基金报 인터뷰 영어 중계)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-18T00:16:48Z"
+        },
+        {
+          "id": "hwbusters-density",
+          "name": "Hardware Busters, \"SMIC co-founder puts China five to six years behind TSMC and says the gap is still growing\"",
+          "url": "https://hwbusters.com/news/smic-co-founder-puts-china-five-to-six-years-behind-tsmc-and-says-the-gap-is-still-growing/",
+          "publishedAt": "2026-12",
+          "kind": "테크매체 분석기사(직접 열람, SemiAnalysis 밀도수치·모리스 창·ASML CEO 발언 종합)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-18T00:16:48Z"
+        },
+        {
+          "id": "semianalysis-preview",
+          "name": "SemiAnalysis, \"STEEL: SMIC N+3 Teardown\"(무료 미리보기 구간)",
+          "url": "https://newsletter.semianalysis.com/p/steel-smic-n3-teardown",
+          "publishedAt": "2026-12",
+          "kind": "반도체 분석기관 원보고서(직접 열람·일부, 본문 대부분 유료 구독 전용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-18T00:16:48Z"
+        },
+        {
+          "id": "techinsights-0317",
+          "name": "TechInsights, \"Analysis: Can China even build data center AI chips?\"",
+          "url": "https://techinsights.com/node/61228",
+          "publishedAt": "2026-03-17",
+          "kind": "반도체 분석기관 보고서(직접 열람, 배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-18T00:16:48Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-19",
-      "checkedAt": "2026-10-19T00:19:00Z",
-      "status": "published",
-      "reportIds": [
-        "jio-ipo-price-band-vs-drhp-valuation-2026-10-19"
-      ],
-      "reason": "이날 첫(유일) 실행. 선정 과정은 report.basis에 기록. 검색 15회·원문열기 6회(성공 4·실패 1·차단 1), 합계 21회를 사용했다."
-    },
     {
       "date": "2026-10-20",
       "checkedAt": "2026-10-20T00:16:29.293Z",
@@ -23493,6 +23707,15 @@ const RESEARCH_DATA = {
         "perplexity-nvidia-circular-investment-2026-12-17"
       ],
       "reason": "12개 분야 중 '글로벌 기업 / 스타트업 / 자본'(global-corporate-startups)이 2026-12-05 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-17) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치) 15건은 전부 ai-infrastructure·energy-geopolitics·ai-work 세 분야에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 대신 2026-12-15 일간 브리핑의 '퍼플렉시티 기업가치 350억달러·엔비디아 투자 참여' 항목을 질문으로 좁혀, TheNextWeb·Dealroom으로 1차 수치를 교차확인하고 엔비디아의 순환투자 비판(Fortune, 닷컴버블 Cisco·Nortel·Global Crossing 비교)과 퍼플렉시티 건에 특정된 비판(Memeburn, 8월 시점)을 대조했으며, 엔비디아 측의 공식 대응(TechCrunch, 크레스 CFO 겸 임시CEO 발언)과 11/12 젠슨 황 사임 공식 발표(NVIDIA 뉴스룸)까지 확인했다. 핵심 발견은 이번 거래의 조달금액·엔비디아 지분율이 전부 비공개이고, '순환투자' 비판은 지금까지 OpenAI·CoreWeave 등 다른 거래를 겨냥한 것일 뿐 퍼플렉시티 건을 구체적으로 지목한 애널리스트 코멘트는 찾지 못했다는 점이다. 검색·원문열기 합계 약 24회(opened 7·failed 1, 그 외 웹검색 다수) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-18",
+      "checkedAt": "2026-12-18T00:18:12.565Z",
+      "status": "published",
+      "reportIds": [
+        "smic-tsmc-gap-5to6-years-vs-2032-parity-2026-12-18"
+      ],
+      "reason": "12개 분야 중 '중국 반도체 산업'(china-semiconductor)이 2026-12-06 이후 자동 심층조사에서 선정되지 않아 12일간(기준일 2026-12-18) 가장 오래 비어있었다. 비공개 조사대기 큐(2026-12-17 21:30 UTC 기준)엔 ai-work·ai-infrastructure·energy-geopolitics만 있어 일치하는 요청이 없었고, 2026-12-17·12-18 일간 브리핑도 이 분야를 0건으로 마감했다. 2026-12-16 브리핑이 谢志峰의 'TSMC와 5~6년 격차, 더 벌어지는 중' 발언과 '6년 안에 미중 대등 가능' 전망을 '다만 그는 별도로'라는 모호한 연결로 나란히 적은 대목을 질문으로 좁혀, 两 발언이 2026-12-06(中国基金报)·12-11(快科技/텐센트뉴스 계열) 서로 다른 인터뷰에서 나왔음을 원문 대조로 확인했다. 核心 발견은 '5~6년 격차'가 TSMC N6(2020년 양산)과 SMIC N+3(2025년 양산)의 달력상 비교와 SemiAnalysis의 밀도 측정(N+3 113.4 vs N6 107.7 MTr/mm²)에 근거한다는 점, 그리고 EUV 없이 DUV 다중패터닝으로 낸 밀도 수치가 비용·수율까지 따라잡았음을 뜻하지는 않는다는 점(TechInsights 배경분석)이다. 반대근거 탐색에서는 '격차 확대'를 뒷받침하는 제3자 자료를 찾지 못했고, 两 발언을 직접 연결하는 원문도 확인하지 못해 한계로 남겼다. 검색·원문열기 합계 16회(WebSearch 7·WebFetch 9, opened 7·failed 2) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
