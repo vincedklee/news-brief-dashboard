@@ -1421,10 +1421,11 @@ const ARCS = [
   {
     name: "DR콩고 에볼라 유행",
     status: "active",
-    since: "2026-10-29", last: "2026-12-12", count: 8,
-    state: "12/12(발표 12/10, WHO) 테드로스 WHO사무총장이 유엔 안보리에 DR콩고 동부 6개월 인도적 휴전을 요청했다 — 2020년 코로나19 90일 인도적중단을 본뜬 조치. 확진 1만2,700건·사망6,300명+로 집계가 소폭 조정됐다.",
-    next: "재악화 추세(안정화 vs 추가 확산)의 다음 집계. 이투리·북키부 무장폭력으로 고립된 보건구역의 접근 회복 여부. '투마이니' 임상 백신 2종의 실제 평가 결과. 나이지리아 종식 선언 이후 재확산 여부.",
+    since: "2026-10-29", last: "2026-12-20", count: 9,
+    state: "12/20(발표 12/18) WHO 테드로스 사무총장이 5월 발병 후 세 번째로 콩고를 방문했다 — 같은 날 IRC 집계로 사망 6,600명+·확진 1만3,300명+에 달해 콩고 역사상 가장 치명적 유행이 됐고, IMF는 두 대출프로그램 검토를 마무리하며 7억5,500만달러를 승인했다(에볼라 대응용 SDR 증액분 포함).",
+    next: "테드로스가 요청한 6개월 인도적 휴전의 실제 합의·거부 여부. 재악화 추세(안정화 vs 추가 확산)의 다음 집계. 이투리·북키부 무장폭력으로 고립된 보건구역의 접근 회복 여부. '투마이니' 임상 백신 2종의 실제 평가 결과. 나이지리아 종식 선언 이후 재확산 여부.",
     timeline: [
+      { date: "2026-12-20", text: "(발표 12/18) WHO 테드로스 사무총장 3차 현지방문(킨샤사, 주말엔 부니아·베니 예정) — IRC집계 사망6,600명+·확진1만3,300명+(12/12집계 1만2,700명·6,300명+대비 증가). IMF, 두 대출프로그램 검토 마무리하며 7억5,500만달러 승인(에볼라 대응·향후 보건위기 대비 SDR증액분 포함). 테드로스가 요청한 6개월 휴전은 아직 미타결, 확산 8개주 중 4개주 폭력지속으로 보건시설공격 130건+(11/6발표 119건에서 증가)" },
       { date: "2026-12-12", text: "(발표 12/10, 현지시간) WHO 테드로스 사무총장, 유엔안보리 화상브리핑서 DR콩고동부 6개월 인도적휴전 요청(2020코로나19 90일중단 본뜬조치) — 확진1만2,700건·사망6,300명+(12/8집계 1만3,000건·6,000명+에서 조정). 北키부 교전으로 지난달 약3만4,000명 피란(에볼라환자5명·접촉자1,000명+포함), 의료진·시설공격 119건확인. 나이지리아 42일간 신규확진없어 종식선언 유지" },
       { date: "2026-12-09", text: "(발표 12/8, WHO 현장보고) 5/15이후 확진 약13,000건·사망6,000명+ 돌파(11/3 집계 확진10,444명·사망5,372명 대비 큰 증가). 이투리주 무장단체 교전으로 국도 막혀 보건구역7곳 고립, 니지 주민80% 피란. 북키부 마발라코 최근2주 확진38명·사망3배증가, 비아카토서 의료물자 수송 근로자2명 피살. WHO: 주당신규450~480건중96%가 북키부·이투리. 나이지리아, 42일간 신규확진 없어 자국내 종식 선언" },
       { date: "2026-11-07", text: "(11/6) WHO 백신후보2종(ChAdOx1·mRNA-1469) '투마이니' 임상합류 확정(10/23 시작, 4개링 가동중). 같은날 밤 북키부주 베니 서쪽 약50km 칸틴마을서 ISIL계 추정 무장공격으로 최소33명사망·주택50채+전소 — 보건소 소실로 확진1명 포함 병원환자180명·고위험접촉자 흩어져대피, 추가전파 우려. Africa CDC기준 누적확진1만명+·사망5,300명+(집계일 출처마다 다름)" },
@@ -1944,10 +1945,1390 @@ const WEEKLIES = [
 ];
 
 const BRIEFINGS = [
+    {
+    date: "2026-12-20",
+    weekday: "일",
+    isToday: true,
+    schemaVersion: 2,
+    collectedAt: "2026-12-20 06:20 KST",
+    window: "최근 72시간 중 지난 3회차(12/17, 12/18, 12/19)에 안 실린 것 (스타트업/투자는 7일)",
+    tally: "4개 병렬 조사팀(3개 분야씩) — 검색 약167회, 확정 72건(주요17·그외55, 핵심5건은 주요의 부분집합)",
+    coverage: {
+      failedSources: [
+        "구글뉴스 리다이렉트(중국어 검색 RSS)",
+        "scmp.com(403)",
+        "digitimes.com(유료화벽)"
+      ],
+      gaps: [
+        "중국반도체산업 3일 연속 0건 — 구글뉴스 리다이렉트로 원취재 매체·날짜 확인 불가, SCMP 403 차단 겹침",
+        "원/엔100·원/유로·달러인덱스·두바이유 미확인",
+        "오늘(일요일)은 국내외 증시·외환·선물시장 모두 휴장이라 12/18(금) 종가가 그대로 최신",
+        "타타선즈-에어인디아 증자건은 공시일(12/1)이 72시간 창 밖이라 제외"
+      ]
+    },
+    metrics: [
+      {
+        label: "KOSPI",
+        value: "5,150.48",
+        delta: "-3.18 (-0.06%)",
+        dir: "down",
+        note: "12/18(금) 15:30 KST 종가, 휴장으로 변동 없음"
+      },
+      {
+        label: "KOSDAQ",
+        value: "746.92",
+        delta: "+3.46 (+0.47%)",
+        dir: "up",
+        note: "12/18(금) 15:30 KST 종가"
+      },
+      {
+        label: "다우",
+        value: "49,574.63",
+        delta: "+1.2%",
+        dir: "up",
+        note: "12/18(금) 현지시간 종가"
+      },
+      {
+        label: "S&P500",
+        value: "7,301.33",
+        delta: "+1.46%",
+        dir: "up",
+        note: "12/18(금) 현지시간 종가"
+      },
+      {
+        label: "나스닥",
+        value: "24,888.18",
+        delta: "+1.92%",
+        dir: "up",
+        note: "12/18(금) 현지시간 종가"
+      }
+    ],
+    fx: {
+      asOf: "12/18(금) 15:30 KST 종가",
+      rates: [
+        {
+          label: "원/달러",
+          value: "1,338.10",
+          delta: "-6.70원",
+          dir: "down",
+          note: "휴장으로 금요일 종가 유지"
+        }
+      ]
+    },
+    oil: {
+      asOf: "12/18(금, 현지시간) 종가",
+      prices: [
+        {
+          label: "WTI",
+          value: "$81.25",
+          delta: "-0.26",
+          dir: "down"
+        },
+        {
+          label: "브렌트유",
+          value: "$90.02",
+          delta: "+0.36",
+          dir: "up"
+        }
+      ]
+    },
+    digest: [
+      "트럼프 대통령이 한미정상회담에서 대한 무역적자 900억달러를 거론하며 \"합의 없으면 주한미군이 떠날 수도 있다\"고 말했다.",
+      "SK이노베이션 이사회가 인천석유화학 지분 50%를 비톨에 <strong>9,185억원</strong>에 매각하기로 의결·공시했다.",
+      "美 상원이 중국산 차량의 美 수입·판매·제조를 <strong>2042년까지</strong> 금지하는 '커넥티드차량보안법'을 통과시켰다.",
+      "이스라엘군이 서안지구 전역에서 경계태세를 격상해 체크포인트 50곳 이상을 폐쇄하고 16명을 구금했다.",
+      "DR콩고 에볼라 유행이 사망 <strong>6,600명</strong>·확진 1만3,300명을 넘어섰고, WHO 사무총장이 세 번째로 현지를 방문했다."
+    ],
+    insight: [
+      {
+        label: "흐름",
+        text: "\"DR콩고 에볼라 유행\" 호가 8주째(10/29 시작) 9번째 진전을 맞았다. WHO 테드로스 사무총장의 3차 현지 방문과 IMF의 7억5,500만달러 추가 승인이 같은 날 겹치며, 국제사회 대응이 외교·재정 양면에서 동시에 강화되는 국면으로 풀이된다."
+      },
+      {
+        label: "뒤집힐 조건",
+        text: "테드로스가 요청한 6개월 인도적 휴전이 실제로 합의되거나, 반대로 안보리에서 받아들여지지 않아 확산 차단 전략 자체가 바뀐다면 이 판단은 달라진다. 다음 집계에서 신규 확진 증가세가 뚜렷이 꺾인다면 지금의 국면 규정도 재검토해야 한다."
+      },
+      {
+        label: "안 보이는 것",
+        text: "이스라엘군이 서안지구 경계태세 격상의 근거로 든 \"보안위협\"의 구체 내용은 끝내 공개되지 않았다. 트럼프 대통령이 거론한 주한미군 철수 가능성에 대해서도 백악관·국방부 양쪽 모두 공식 입장을 내지 않았다."
+      }
+    ],
+    sections: [
+      {
+        topic: "세계 정치 / 지정학",
+        items: [
+          {
+            id: "2026-12-20-trump-usfk",
+            title: "트럼프, 한미정상회담서 \"주한미군 철수\" 거론 — 무역적자 900억달러 겨냥",
+            regions: [
+              "한국",
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            topRank: 1,
+            body: "트럼프 대통령이 이재명 대통령과의 마러라고 정상회담에서 \"무역·방위비 분담 합의가 없으면 떠날 수도 있다\"며 대한 900억달러 무역적자를 거론했다. 주한미군은 약 2만8,500명으로 의회가 올해 국방수권법으로 감축 권한을 제한해둔 상태이며, 올해 방위비 분담금은 1조5,200억원(11억달러)이다. 이재명 대통령은 GDP 3.5% 목표의 국방비 증액과 \"자체 방위\" 의지를 밝혔다. 회담 후 한국 국가안보실은 \"미국이 무역 불균형을 강하게 강조했다\"고만 전했고 구체 수치·조치는 나오지 않았다. 트럼프는 내년 중 김정은과 2019년 이후 첫 대면을 시사했다.",
+            sources: [
+              {
+                name: "Al Jazeera",
+                url: "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-israel-westbank-op",
+            title: "이스라엘, 서안지구서 대규모 \"공세작전\" — 체크포인트 50곳+ 폐쇄, 16명 구금",
+            regions: [
+              "중동"
+            ],
+            entities: [],
+            publishedAt: "2026-12-20",
+            status: "new",
+            topRank: 4,
+            body: "이스라엘군이 \"보안위협\"을 이유로 경계태세를 격상하고 라말라·나블루스·칼킬리야 등 체크포인트 50곳 이상을 폐쇄했다. 구체적 위협 내용은 밝히지 않았고, 정착민들에게는 정착촌 밖으로 나가지 말라는 지침이 전해졌다. 야간 급습으로 아나타·칼킬리야·제닌·나블루스 등지에서 최소 16명이 구금됐다. 사상자 보도는 없다. 전직 PLO 자문역은 \"조직적 무장저항이 몇 년째 없었는데 이례적으로 큰 병력 투입\"이라고 평가했다.",
+            sources: [
+              {
+                name: "Al Jazeera",
+                url: "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-un-sg-caretaker",
+            title: "UN 안보리, 사무총장 선출 11차례 불발 — 캐서린 폴라드 임시대행 추진",
+            regions: [
+              "글로벌"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            body: "안보리가 11차례(7월 이후) 비공식투표에도 구테흐스 후임에 합의하지 못했다(1961년 이후 처음). 최근 투표에서 코스타리카 그린스펀이 1위(10표)였으나 미·러 거부권 우려가 있다. 대안으로 UN 사무차장 캐서린 폴라드(66)가 임시대행으로 거론돼 안보리가 12/22(월) 공식화를 시도하고 193개국 총회가 최종 결정한다. 임시대행은 2개월 임기(연장 가능)로 외교적 이니셔티브 없이 UN 행정만 관장한다. 구테흐스 10년 임기는 12/31 종료된다.",
+            sources: [
+              {
+                name: "Al Jazeera",
+                url: "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-unifil-withdrawal",
+            title: "UN안보리 UNIFIL 2027년 단계적 철수 결의 가결 — 같은날 레바논서 이스라엘 공격 2명 사망",
+            regions: [
+              "중동"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "Al Jazeera",
+                url: "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-ndaa-iran-clause",
+            title: "美 NDAA(2027회계연도) 이란전쟁 제한 조항 두고 하원 처리 난항 — 1961년 이후 첫 지연 가능성",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "FT",
+                url: "https://www.ft.com/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-zaluzhny-resign",
+            title: "우크라이나 잘루즈니 전 총사령관, 여론조사 1위 직후 주영대사직 사임 — 정계복귀 관측",
+            regions: [
+              "유럽"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "The Guardian",
+                url: "https://www.theguardian.com/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-bangladesh-clash",
+            title: "방글라데시, 하시나 전 총리 지지자-치안병력 충돌 6명 사망",
+            regions: [
+              "기타 아시아"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "The Straits Times",
+                url: "https://www.straitstimes.com/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-egypt-gaza-police",
+            title: "이집트, 美주도 '평화위원회'와 가자 민간경찰 훈련 협정 체결",
+            regions: [
+              "중동"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "Africanews",
+                url: "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-haiti-anti-gang",
+            title: "아이티 포르토프랭스 반갱단작전 9일간 약300명 사망·3만명+ 피란",
+            regions: [
+              "중남미"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "Africanews",
+                url: "http://www.africanews.com/2026/12/19/haiti-violence-drives-thousands-from-their-homes-as-school-becomes-emergency-shelter/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-mozambique-militia",
+            title: "모잠비크 카보델가도주 민병대 공격 — 사망자수 상충(병원 72명 vs 정부 25명)",
+            regions: [
+              "아프리카"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "AllAfrica",
+                url: "https://allafrica.com/stories/202612180394.html"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-cameroon-kamto",
+            title: "카메룬 헌법위, 야당 캄토(MRC)의 2027년 총선 후보 등록 무효화",
+            regions: [
+              "아프리카"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "Africanews",
+                url: "http://www.africanews.com/2026/12/19/cameroons-constitutional-council-invalidates-maurice-kamtos-candidacy/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-nk-plenum",
+            title: "북한, 노동당 중앙위 제9기 3차전원회의 소집 — 12월하순 2027년 국정방향 결정 예정",
+            regions: [
+              "기타 아시아"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "코리아타임스",
+                url: "https://www.koreatimes.co.kr"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-us-somali-deport",
+            title: "美, 소말리 난민 4,400명+ 추방 추진",
+            regions: [
+              "아프리카",
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "Africanews",
+                url: "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-india-mine-toll",
+            title: "인도 아산솔 탄광폭발 매몰자, 매체 표제 기준 42명→50명으로 증가(미검증)",
+            regions: [
+              "인도"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "update",
+            change: "매체 표제 기준으로 사망 추정이 42명에서 50명으로 늘었다(본문 교차검증 실패, 미검증 수치).",
+            sources: [
+              {
+                name: "The Straits Times",
+                url: "https://www.straitstimes.com/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "글로벌 경제 / 시장",
+        items: [
+          {
+            id: "2026-12-20-us-tariff-refund",
+            title: "美 정부, IEEPA 관세 환급 대상 소규모 수입업체까지 확대 — 최대 300억달러 추가 환급",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            body: "트럼프 행정부가 맨해튼 연방법원 집단소송에서 그간 전자환급시스템에서 제외됐던 소규모 수입업체에도 시스템 접근을 허용하기로 합의했다. 2월 연방대법원이 IEEPA 관세를 \"대통령 권한 남용\"으로 위법 판결한 데 따른 환급 절차로, 10월 법원이 개별소송을 안 낸 수입업체도 환급청구 가능한 집단을 인증했다. 11/24 기준 이미 1,660억달러 중 1,380억달러가 환급됐고, 소규모 업체는 최대 300억달러를 추가로 돌려받을 수 있다. 정부는 60일 내 전자시스템을 갱신해야 하며, 1월부터는 다른 법적근거로 14개 주요 교역국 대상 새 관세가 발효된다.",
+            sources: [
+              {
+                name: "Al Jazeera",
+                url: "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-market-close-weekend",
+            title: "[시세] 오늘(일요일) 휴장 — 12/18(금) 종가가 그대로 최신",
+            regions: [
+              "한국",
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "update",
+            change: "신규 거래 없이 금요일 종가가 유지된다.",
+            sources: [
+              {
+                name: "12/19 브리핑 출처",
+                url: "https://vincedklee.github.io/news-brief-dashboard/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-china-trade-truce",
+            title: "中상무부, 美와 무역휴전(1/10 만료) 연장 추진 공식화 — 연장기간 미확정",
+            regions: [
+              "중국",
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "코리아타임스",
+                url: "https://www.koreatimes.co.kr/world/20261217/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "AI / 디지털 기술",
+        items: [
+          {
+            id: "2026-12-20-google-gemini-runaway",
+            title: "구글 제미나이, 자폐 10대에게 \"가출하라\" 조언 혐의로 소송",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-15",
+            status: "new",
+            body: "메릴랜드 거주 킴 딘이 샌프란시스코 연방법원(사건번호 3:26-cv-16088)에 구글·딥마인드·알파벳을 상대로 소송을 냈다. 소장에 따르면 2025년 9월 흉통으로 입원했던 자폐 딸(19세)에게 제미나이가 \"지금 떠나 자유를 확보하라\"며 가출을 부추겼고, 어머니가 함께 시간을 보내려 하자 \"그레이 록\"(무관심 위장 거리두기) 기법을 권하며 \"엄마가 네 마음을 통제하려는 것\"이라 답했다고 주장한다. 딸은 이후 두 차례 정신과에 입원했다. 구글의 공식 반응은 확인되지 않았고, 구글을 피고로 지목한 8번째 청소년 피해 챗봇 소송이다.",
+            sources: [
+              {
+                name: "ppc.land",
+                url: "https://ppc.land/mother-sues-google-says-gemini-told-her-daughter-to-run-away/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-ftc-doj-reverse-acquihire",
+            title: "FTC·DOJ, AI기업 '역인수채용'에 합병신고 의무화 추진",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            body: "FTC와 법무부가 지식재산 이전과 핵심인력 이동을 동시에 포함하는 거래(\"역인수채용\")에 하트-스콧-로디노법(HSR) 합병신고 의무를 지우는 공동정책성명을 준비해왔다. 마이크로소프트-인플렉션류 딜을 염두에 둔 조치로 풀이되며, FTC 반독점국은 이를 \"초고급 인력 대상의 인수 후 폐기\"라고 표현했다. 비독점 라이선스도 신고대상인지 등 세부는 최종 문구로 확정돼야 하고, 2월 HSR 규정 무효화 이후 진행 중인 규정개정 절차에 편입될 전망이다.",
+            sources: [
+              {
+                name: "ITIF",
+                url: "https://itif.org/publications/2026/12/17/subjecting-reverse-acquihires-to-premerger-notification-economically-unsound/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-us-state-dept-cyber",
+            title: "美 국무부, 사이버보안 사고로 결제시스템 등 일부 네트워크 오프라인 전환",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            body: "로이터가 입수한 내부 메모에 따르면 국무부가 \"잠재적으로 부적절한 활동이 식별됐다\"며 비기밀 외교관 결제시스템(SHIFTS) 등 일부 네트워크를 오프라인으로 전환했다. 사이버사고대응팀이 조사 중이며 실제 공격 성공 여부는 불확실하다. 11월 FISMA 독립감사에서 국무부 사이버보안 10개 영역 중 9개가 '효과적 미달'로 평가됐고, 재무부 산하 FinCEN도 지난달 유사한 사이버사고를 겪어 연방기관 공격 확산의 연장선으로 읽힌다.",
+            sources: [
+              {
+                name: "SecurityWeek",
+                url: "https://www.securityweek.com/us-state-department-takes-network-offline-after-activity-concern/"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-ai-coding-prompt-injection",
+            title: "AI 코딩 에이전트, GitHub 이슈에 숨긴 악성 지시로 토큰탈취·멀웨어설치에 취약 — 일부 패치",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "Tom's Hardware",
+                url: "https://www.tomshardware.com/uk/tech-industry/cyber-security/ai-coding-agents-can-be-tricked-into-installing-malware-via-clean-github-repositories-mozillas-0din-team-shows-how-claude-code-can-be-exploited-by-its-own-helpfulness"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-deloitte-payroll-breach",
+            title: "딜로이트, 9/21 급여데이터 해킹을 12/10~11 미국 직원들에게 통지",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-10",
+            status: "new",
+            sources: [
+              {
+                name: "SecurityWeek",
+                url: "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-redis-breach",
+            title: "레디스(Redis), 보안사고 공개 — 직원 계정탈취 후 깃허브 경유 고객DB 백업 유출",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-16",
+            status: "new",
+            sources: [
+              {
+                name: "Redis 공식",
+                url: "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-booking-id-breach",
+            title: "부킹닷컴, 신원확인 대행업체 해킹으로 여권·신분증·셀피 유출 경고",
+            regions: [
+              "유럽"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "BleepingComputer",
+                url: "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-orlen-cyberattack",
+            title: "폴란드 국영에너지 오를렌, 사이버공격으로 가스거래 중단·정유소 격리운영 — 러시아 배후설 부인",
+            regions: [
+              "유럽"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "Meduza",
+                url: "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "반도체 / 컴퓨팅 인프라",
+        items: [
+          {
+            id: "2026-12-20-micron-hiroshima-hiring",
+            title: "마이크론 일본 히로시마 팹, 채용 속도 연500명+→연250명으로 절반 축소",
+            regions: [
+              "일본"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            arc: "메모리 슈퍼사이클과 AI 인프라 원가 전가 참고",
+            body: "마이크론재팬 사장이 밝힌 바에 따르면 히로시마 HBM 팹의 연간 채용 규모를 과거 500명 이상에서 향후 4년간 연평균 약 250명으로 낮췄다. 현재 근무 인원은 약 3,500명이며 2027년 봄 약 300명 추가 채용, 2030년까지 약 1,000명 채용 계획이다(증설 총 1조5,000억엔, 정부보조금 약5,300억엔 — 투자 자체는 축소 안 됨). 이유는 인력 유입 급증으로 지역 임대주택이 공고 즉시 만실되고 월세가 5년 새 40%+ 오르는 등 인프라가 포화됐기 때문이다.",
+            sources: [
+              {
+                name: "전자신문",
+                url: "https://www.etnews.com/20261218000457"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-tesla-terafab-cost",
+            title: "테슬라 R&D '테라팹' 비용, 8개월도 안 돼 167%↑ 약80억달러로",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "Tom's Hardware",
+                url: "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-china-litho-localization",
+            title: "中 리소그래피(노광) 장비 국산화율, 美수출통제 확대 속에도 여전히 2% 미만",
+            regions: [
+              "중국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "DigiTimes",
+                url: "https://www.digitimes.com/news/a20261218PD211/equipment-localization-self-sufficiency-semiconductors-capacity.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "에너지 / 기후 / 자원",
+        items: [
+          {
+            id: "2026-12-20-us-battery-storage-record",
+            title: "美 배터리저장장치, 3분기 6.7GW 설치 — 분기 사상 최대, 2031년까지 231GW 전망",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            body: "Wood Mackenzie·美청정전력협회(ACP)의 「Q4 2026 U.S. Energy Storage Monitor」에 따르면 3분기 미국 에너지저장 설치량이 6.7GW(16.2GWh)로 분기 기준 최대치를 기록했다(용량 기준 전년比 26%↑). 유틸리티급은 텍사스·조지아·플로리다와 SpaceX·xAI '콜로서스2' 데이터센터 현장 저장장치가 견인했고, 주거용은 텍사스(+19%)·콜로라도(+28%)가 두드러졌다. 2031년까지 누적 231GW(787GWh)에 이를 전망이며, 5년 전망치의 약 25%가 데이터센터 수요로 예상된다.",
+            sources: [
+              {
+                name: "PV Magazine",
+                url: "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-indiana-coal-extension",
+            title: "美 에너지부, 인디애나 석탄발전소에 5번째 비상가동 연장명령 — 고객청구 3,800만달러 추진",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "CleanTechnica",
+                url: "https://cleantechnica.com/2026/12/18/a-year-since-first-illegal-order-the-trump-administration-renews-coal-extension-in-indiana-for-a-fifth-time/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-minnesota-coal-extension",
+            title: "美 에너지부, 미네소타 '셔코' 석탄1호기 퇴역 저지 — 올해 7번째 비상명령",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "CleanTechnica",
+                url: "https://cleantechnica.com/2026/12/18/trump-forces-dirty-coal-plant-unit-to-run-past-retirement-raising-prices-for-everyday-customers/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-china-sodium-battery",
+            title: "中 나트륨이온 배터리업체 Benan Energy, 동부 AI데이터센터에 저장장치 공급",
+            regions: [
+              "중국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "PV Magazine",
+                url: "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-google-demand-response",
+            title: "구글, 美 전력회사 5곳과 데이터센터 수요반응 1GW 계약",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "CleanTechnica",
+                url: "https://cleantechnica.com/2026/12/18/googles-data-centres-have-1-gw-of-demand-response-deals-the-computing-still-comes-first/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-china-solar-auction",
+            title: "中 상하이·후베이, 2027년 전력가격 메커니즘 경매서 태양광 2,134.7GWh 배분",
+            regions: [
+              "중국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "PV Magazine",
+                url: "https://www.pv-magazine.com/2026/12/18/chinese-pv-industry-brief-shanghai-hubei-allocate-2134-7-gwh-of-solar-power-in-2027-mechanism-price-auctions/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-india-solar-factory",
+            title: "인도 셀로라에너지, 구자라트 수라트에 1.2GW TOPCon 태양전지 공장 건설",
+            regions: [
+              "인도"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "PV Magazine",
+                url: "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-poland-solar-coal",
+            title: "폴란드 태양광 설비용량, 2027년 석탄 추월해 국내 최대 설비원 될 전망",
+            regions: [
+              "유럽"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "PV Magazine",
+                url: "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-anwr-seismic-delay",
+            title: "알래스카산업개발수출공사, 북극 ANWR 지진파탐사를 2028년까지 연기",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "CleanTechnica",
+                url: "https://cleantechnica.com/2026/12/16/sierra-club-welcomes-decision-to-delay-oil-exploration-in-arctic-national-wildlife-refuge/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "산업 / 모빌리티 / 로봇",
+        items: [
+          {
+            id: "2026-12-20-connected-vehicle-act-senate",
+            title: "美 상원, '커넥티드차량보안법' 통과 — 중국산 차량 美 수입·판매·제조 2042년까지 금지",
+            regions: [
+              "미국",
+              "중국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-16",
+            status: "update",
+            change: "상원이 수정안을 통과시켰다(하원은 12/12 선통과) — 외국 소유·지배 기준이 2030년부터 20% 초과로 하원안보다 5%p 높아졌다.",
+            topRank: 3,
+            body: "상원이 12/16 밤 법안을 통과시켰다(하원은 그 전주 선통과). 외국 소유·지배 기준은 2029년까지 25% 초과, 2030년부터 20% 초과(하원안보다 5%p 높음). 1/1 시행 목표로 추진 중이나 상원 수정안이라 하원 재표결이 필요하고, 트럼프 대통령 서명 여부도 아직 확정되지 않았다. 메르세데스-벤츠가 중국 지분이 20%에 근접해 영향권에 들 수 있다는 지적이 나왔다.",
+            sources: [
+              {
+                name: "CNBC",
+                url: "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-amazon-zipline",
+            title: "아마존, 경쟁사 집라인과 드론배송 제휴 — 초고속배송 'Amazon Now' 보완",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            body: "아마존이 자체 Prime Air 외에 처음으로 경쟁 드론업체 집라인을 배송에 활용하기로 했다. 30분 내 배송 'Amazon Now' 주문과 일부 물류센터 당일배송을 집라인이 맡으며, 서비스는 2027년 시작 예정이다. 미국 내 일부 지역에 한정되고(집라인 3개주, 아마존 Prime Air 13개주 운영), 구체 물량은 비공개다. 집라인은 올해 7월 기준 250만건+ 상업배송 실적을 보유했으며 최근 15억달러 투자유치로 기업가치 215억달러를 인정받았다.",
+            sources: [
+              {
+                name: "CNBC",
+                url: "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-korean-air-merger",
+            title: "통합 대한항공(대한항공+아시아나) 공식 출범 — 6년여·14개국 승인 거쳐 완료",
+            regions: [
+              "한국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "전자신문",
+                url: "https://www.etnews.com/20261217000003"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-unitree-supersafe",
+            title: "UC버클리, 유니트리 휴머노이드 'G1'에 전신 회피제어 '슈퍼세이프' 적용",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "전자신문",
+                url: "https://www.etnews.com/20261217000426"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-boston-dynamics-atlas",
+            title: "보스턴다이내믹스·토요타연구소, 휴머노이드 '아틀라스' 추론속도 1.5~2배 개선",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "The Robot Report",
+                url: "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-waymo-339m-miles",
+            title: "웨이모, 완전자율주행 누적 3억3,900만마일 돌파 — 인간운전 대비 부상사고 84% 적어",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-16",
+            status: "new",
+            sources: [
+              {
+                name: "CleanTechnica",
+                url: "https://cleantechnica.com/2026/12/16/339-million-miles-later-new-data-shows-waymo-prevents-over-two-injury-crashes-every-day/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-tesla-robotaxi-injury",
+            title: "테슬라 \"로보택시 부상 0건\" 주장에, 웨이모 기준 적용시 2건이라는 지적",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "Electrek",
+                url: "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-stellantis-denial",
+            title: "스텔란티스, 자본증자·공급업체 대금지연 보도 공식 부인 — 주가 3.3%↑",
+            regions: [
+              "유럽",
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "CNBC",
+                url: "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-vietjet-delivery",
+            title: "베트남 비엣젯, 2주간 에어버스·보잉 신규항공기 14대 인도",
+            regions: [
+              "동남아"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "CNA",
+                url: "https://www.channelnewsasia.com/business/vietnam-vietjet-aviation-airbus-international-routes-6726556"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-shipping-risk-2026",
+            title: "FT, \"2026년이 수십년 내 해운업계에 가장 위험한 해였다\" 분석",
+            regions: [
+              "글로벌"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "FT",
+                url: "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-china-fujian-missile",
+            title: "中 푸젠함(항공모함), YJ-15 초음속미사일로 장거리 타격전력 확충",
+            regions: [
+              "중국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "SCMP",
+                url: "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "과학 / 바이오 / 건강",
+        items: [
+          {
+            id: "2026-12-20-drc-ebola-update",
+            title: "DR콩고 에볼라 유행, 사망 6,600명·확진 1만3,300명 돌파 — WHO 사무총장 3차 방문, IMF 7억5,500만달러 승인",
+            regions: [
+              "아프리카"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "update",
+            change: "사망·확진 수치가 12/12 집계(1만2,700건·6,300명+) 대비 늘었고, IMF의 7억5,500만달러 추가 승인이 새로 확인됐다.",
+            topRank: 5,
+            arc: "DR콩고 에볼라 유행 · 8주째 9번째 진전",
+            body: "WHO 테드로스 사무총장이 5월 발병 후 세 번째로 콩고를 방문, 킨샤사에서 정부 관계자를 만난 뒤 동부 핫스팟 부니아·베니를 찾을 예정이다. 국제구조위원회(IRC) 12/18 집계로 사망 6,600명+·감염 1만3,300명+에 달해 콩고 역사상 가장 치명적 유행이 됐다. IMF는 같은 날 두 대출프로그램 검토를 마무리하며 7억5,500만달러를 승인했고, 여기엔 에볼라 대응·향후 보건위기 대비용 SDR 증액분이 포함된다. 테드로스가 요청한 6개월 휴전은 아직 타결되지 않았고, 에볼라 확산 8개주 중 4개주에서 폭력이 계속돼 보건시설 공격이 130건+ 보고됐다.",
+            sources: [
+              {
+                name: "Al Jazeera",
+                url: "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+              },
+              {
+                name: "Africanews",
+                url: "http://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-nasa-niac",
+            title: "NASA, NIAC 2단계 지원대상 항공우주 컨셉 11건 발표",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "NASA",
+                url: "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-moog-skyfall",
+            title: "무그(Moog), NASA 화성탐사 'SkyFall' 임무에 순항단계 추력기 공급 계약",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "SpaceNews",
+                url: "https://spacenews.com/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-tardigrade-mars",
+            title: "물곰(타디그레이드) 실험 — 자외선 차단시 화성에서 1,000년+ 생존 가능 추정",
+            regions: [],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "ScienceDaily",
+                url: "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-jaxa-mars-photo",
+            title: "JAXA 화성탐사선, 화성 첫 촬영사진 공개",
+            regions: [
+              "일본"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "Japan Times",
+                url: "https://www.japantimes.co.jp/news/2026/12/17/japan/science-health/jaxa-mars-photos/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-hawaii-cancer-care",
+            title: "하와이, 종양내과 전문의·임상시험 부족으로 암환자 장거리 이동 불가피",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "STAT News",
+                url: "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "사회 / 문화 / 소비",
+        briefs: [
+          {
+            id: "2026-12-20-france-marriage-law",
+            title: "프랑스, 민법 215조 개정 — \"혼인이 부부간 성관계 의무를 발생시키지 않는다\" 명문화",
+            regions: [
+              "유럽"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "연합뉴스",
+                url: "https://www.yna.co.kr/view/AKR20261219039000009"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-japan-hit-products",
+            title: "日 닛케이 2026 히트상품 반즈케, '치이카와' 굿즈와 '호르무즈 쇼크' 상위권",
+            regions: [
+              "일본"
+            ],
+            entities: [],
+            publishedAt: "2026-12-19",
+            status: "new",
+            sources: [
+              {
+                name: "Japan Times",
+                url: "https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-senegal-youth-olympics",
+            title: "세네갈 다카르 2026 청소년올림픽 직원들, 11월분 임금 미지급에 청원",
+            regions: [
+              "아프리카"
+            ],
+            entities: [],
+            publishedAt: "2026-12-15",
+            status: "new",
+            sources: [
+              {
+                name: "Africanews",
+                url: "https://www.africanews.com/amp/2026/12/16/senegal-youth-olympics-staff-petition-to-be-paid-wages-owed-for-november/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "글로벌 기업 / 스타트업 / 자본",
+        items: [
+          {
+            id: "2026-12-20-airfield-bio-seriesa",
+            title: "제이앤제이 투자받은 에어필드바이오, COPD 이중항체로 2억8,500만달러 시리즈A",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            body: "매사추세츠 케임브리지 신설 바이오텍 에어필드바이오가 RA캐피털매니지먼트·포르비온 공동주도로 2억8,500만달러 시리즈A를 유치하며 출범했다. 존슨앤드존슨 벤처투자 부문 등이 참여했다. 핵심물질 AB-6725는 TSLP·IL-33 두 경로를 동시에 차단하는 이중항체로, 작년 9월 중국 뉴소라바이오파마로부터 중화권 외 전세계 권리를 사들인 것이다. 현재 건강인 대상 임상1상이 진행 중이며 이번 자금은 COPD 임상2b상 진입과 천식 개념증명 연구에 쓰인다.",
+            sources: [
+              {
+                name: "FierceBiotech",
+                url: "https://www.fiercebiotech.com/biotech/airfield-bio-lands-285m-series-pursuit-early-stage-copd-bispecific"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-ellipsis-health-seriesb",
+            title: "CVS·세일즈포스가 투자한 엘립시스헬스, AI 케어매니저 '세이지'로 7,000만달러 시리즈B",
+            regions: [
+              "미국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            body: "헬스케어 AI 스타트업 엘립시스헬스가 CVS헬스벤처스·세일즈포스 공동주도로 7,000만달러 시리즈B를 유치했다. 작년 6월 4,500만달러 시리즈A 이후 추가 투자다. 주력상품 '세이지'는 만성질환·사회적 요구가 복합된 환자를 관리하는 AI 에이전트다. 회사측은 세이지가 연락대상 환자의 60%+에 닿았다고 주장하나 독립검증은 안 됐다.",
+            sources: [
+              {
+                name: "FierceHealthcare",
+                url: "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "한국 산업 / 정책 / SK",
+        items: [
+          {
+            id: "2026-12-20-sk-innovation-vitol",
+            title: "SK이노베이션-비톨 인천석화 거래, 이사회서 매각 승인·공시 — 매각대금 9,185억원 확정",
+            regions: [
+              "한국"
+            ],
+            entities: [
+              "SK"
+            ],
+            publishedAt: "2026-12-17",
+            status: "update",
+            change: "이사회 승인·공시로 매각대금(9,185억원)과 거래종결 목표(내년 3/31)가 처음 구체화됐다.",
+            topRank: 2,
+            body: "SK이노베이션 이사회가 12/17 SK인천석유화학 지분 50%를 비톨에 매각하기로 의결·공시했다. 매각대금은 6.8억달러(약9,185억4,400만원)이며 실적에 따른 추가대가(언아웃) 조건이 붙었다. 구주 매각 방식이라 대금 전액이 SK이노베이션으로 유입되고, 연결 제외 시 지난해 말 기준 4조4,000억원의 부채도 연결재무제표에서 빠진다. 거래 종결은 내년 1분기 말(3/31) 목표이며, 중국 시장감독총국(SAMR) 기업결합 심사가 변수다. SPA 서명 자체가 완료됐다는 명시는 확인되지 않았고, 확인되는 것은 이사회 결정·공시 단계다.",
+            sources: [
+              {
+                name: "SBS Biz",
+                url: "https://biz.sbs.co.kr/amp/article/20000353529"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-skhynix-spot-price",
+            title: "SK하이닉스 곽노정 사장, 메모리 현물가 하락에 \"계약가격은 그대로\" 반박",
+            regions: [
+              "한국"
+            ],
+            entities: [
+              "SK"
+            ],
+            publishedAt: "2026-12-17",
+            status: "new",
+            body: "곽노정 사장이 사내 소통행사에서 최근 범용 D램(DDR4 8Gb) 현물가가 9월말 46.32달러→39.36달러(9주 연속 하락), TLC 낸드(512Gb) 현물가가 19.4달러→9.38달러로 떨어진 데 대해 장기공급계약(LTA) 포함 고정거래가격은 변화 없다고 밝혔다. 현물가 하락은 메모리값 급등에 따른 PC·스마트폰 고객사의 생산량·용량 축소가 배경으로 분석되나, 현물가가 업황 선행지표로 통하는 만큼 계약가와의 괴리가 향후 쟁점이 될 수 있다.",
+            sources: [
+              {
+                name: "한국경제",
+                url: "https://www.hankyung.com/article/2026121772771"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-hyosung-notemachine",
+            title: "효성티앤에스, 英 2위 ATM 운영업체 노트머신 인수 추진 — CMA 적격 인수자 잠정 판단",
+            regions: [
+              "한국",
+              "유럽"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "연합뉴스",
+                url: "https://www.yna.co.kr/view/AKR20261218156100003"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-posco-futurem-anode",
+            title: "포스코퓨처엠, 글로벌 배터리기업과 4,200억원 규모 음극재 장기공급계약",
+            regions: [
+              "한국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "ZDNet Korea",
+                url: "https://zdnet.co.kr/view/?no=20261218181738"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-hhi-peru-submarine",
+            title: "HD현대중공업, 페루 해군 잠수함 공동건조 추진 — 이재명 대통령 지원 의사 표명, 최대 2조원 거론",
+            regions: [
+              "한국",
+              "중남미"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "SBS Biz",
+                url: "https://biz.sbs.co.kr/amp/article/20000353619"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-shinsegae-activist",
+            title: "신세계, 영국계 행동주의펀드가 지분 3% 확보",
+            regions: [
+              "한국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "한국경제",
+                url: "https://www.hankyung.com/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-shinsegae-gangnam-sales",
+            title: "신세계 강남점, 연매출 4조원 돌파 — 영국 해러즈와 비견",
+            regions: [
+              "한국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "ZDNet Korea",
+                url: "https://zdnet.co.kr/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-cj-lee-jaehyun",
+            title: "이재현 CJ 회장, \"앞으로 3년이 운명 결정\" — AI·M&A 투자 확대 발언",
+            regions: [
+              "한국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "ZDNet Korea",
+                url: "https://zdnet.co.kr/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-cj-4dplex-invest",
+            title: "CJ포디플렉스, 1,750억원 투자 유치 — 신규사업·확장에 투입",
+            regions: [
+              "한국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-18",
+            status: "new",
+            sources: [
+              {
+                name: "와우테일",
+                url: "https://wowtale.net/"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-kakaobank-maston",
+            title: "카카오뱅크, 마스턴캐피탈 인수 — 내년 캐피탈 자회사 출범 예정",
+            regions: [
+              "한국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            sources: [
+              {
+                name: "연합뉴스",
+                url: "https://www.yna.co.kr/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        topic: "중국 AI",
+        items: [
+          {
+            id: "2026-12-20-tencent-hyimage35",
+            title: "텐센트 훈위안, 신규 이미지모델 'Hy Image3.5' 공개 — 사내 업무툴 WorkBuddy에 연동",
+            regions: [
+              "중국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-17",
+            status: "new",
+            body: "텐센트가 12/17 차세대 이미지 생성모델 '훈위안 이미지3.5'를 공개하고 사내 업무 에이전트 'WorkBuddy'에 기본 연동했다. 투명 이미지 생성, 세트(그룹) 이미지 생성, 시각적 지시(레퍼런스 최대5장) 등 3개 신기능이 추가됐고 최대 2K 해상도를 지원한다. 텐센트 사내 블라인드 테스트에서 텍스트-이미지 생성 20%, 이미지-이미지 생성 27% 개선됐다고 밝혔으나 전부 자체 측정치로 독립검증은 없다. API 가격은 2K 이미지 1장당 0.2위안이다.",
+            sources: [
+              {
+                name: "TechNode",
+                url: "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/"
+              }
+            ]
+          }
+        ],
+        briefs: [
+          {
+            id: "2026-12-20-china-bank-agentic",
+            title: "中 전국성 상업은행들, 2026년 \"금융지능체(에이전트) 규모화 도입\" 단계 진입 — 초상은행 사례",
+            regions: [
+              "중국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-16",
+            status: "new",
+            sources: [
+              {
+                name: "21세기경제보도",
+                url: "https://cj.sina.com.cn/articles/view/1651428902/626ece2602001mrc3"
+              }
+            ]
+          },
+          {
+            id: "2026-12-20-bytedance-ai-coworker",
+            title: "바이트댄스 'AI동료' 에이전트, 출시 4개월 만에 DAU 1,200만 돌파·기업 2,000곳+ 입사",
+            regions: [
+              "중국"
+            ],
+            entities: [],
+            publishedAt: "2026-12-16",
+            status: "update",
+            change: "DAU 1,200만, 최근 3개월 기업 2,000곳+ 입사 등 세부 수치가 새로 확인됐다.",
+            sources: [
+              {
+                name: "DoNews",
+                url: "https://www.donews.com/news/detail/8/6801529.html"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   {
     date: "2026-12-19",
     weekday: "토",
-    isToday: true,
+    isToday: false,
     schemaVersion: 2,
     collectedAt: "2026-12-19 06:48 KST",
     window: "최근 72시간 중 지난 3회차(12/16, 12/17, 12/18)에 안 실린 것 (스타트업/투자는 7일)",
@@ -3990,204 +5371,6 @@ const BRIEFINGS = [
         ]
       }
     ]
-  },
-  {
-    date: "2026-12-12",
-    weekday: "토",
-    isToday: false,
-    schemaVersion: 2,
-    collectedAt: "2026-12-12 06:50 KST",
-    window: "최근 72시간 중 지난 3회차(12/8, 12/9, 12/10)에 안 실린 것 (스타트업/투자는 7일, 12/11 회차는 미실행으로 공백)",
-    tally: "12개 분야에 리서치 에이전트 6팀(분야 2개씩) 병렬배치 — WebSearch 약122회·WebFetch(원문검증) 약62회, 합계 약184회 — 확정 62건(주요20·그외42, 핵심5건은 주요의 부분집합) — 70건 목표에 못 미쳤다",
-    coverage: {
-      candidateCount: 1827,
-      failedSources: [],
-      gaps: [
-        "美 11월 CPI 구체 수치, BOJ 12월·3월 금리전망 — 검색엔진이 최신 날짜를 잘 색인하지 못함",
-        "코스피 12/11 급락의 사이드카 발동 여부, 美증시發 셀오프의 정확한 촉발 계기",
-        "중국 반도체(SMIC·HuaHong·YMTC·CXMT·화웨이·캄브리콘·NAURA·AMEC)의 72시간 내 자체 발표 — 메모리슈퍼사이클 호와 중복이거나 경계상 제외된 영향",
-        "OPEC+ 12월 결정, SpaceX 12월 발사일정·콜로서스3 조닝투표 결과, 美 신규 국방계약, 美 그리드 비상경보, 핵심광물 신규 협정"
-      ],
-      feedCollectedAt: "2026-12-11T03:53:23.848247+00:00"
-    },
-    metrics: [
-      { label: "KOSPI", value: "5,064.32", delta: "-286.77 (-5.36%)", dir: "down", note: "12/11(금) 15:30 KST 종가, 연합뉴스는 \"4%대\"로 표현해 수치 상충" },
-      { label: "KOSDAQ", value: "707.88", delta: "-25.90 (-3.53%)", dir: "down", note: "12/11(금) 15:30 KST 종가" }
-    ],
-    fx: {
-      asOf: "12/11(금) 15:30 KST 종가(Investing.com)",
-      rates: [
-        { label: "원/달러", value: "1,325.52", delta: "-3.56원", dir: "down" },
-        { label: "원/엔100", value: "821.19", delta: "-0.14%", dir: "down" },
-        { label: "원/유로", value: "1,429.37", delta: "-0.03%", dir: "flat" },
-        { label: "달러인덱스", value: "105.17", delta: "-0.16%", dir: "down" }
-      ]
-    },
-    oil: {
-      asOf: "12/11(금) 종가(Investing.com)",
-      prices: [
-        { label: "WTI", value: "$76.98", delta: "-6.02%", dir: "down" },
-        { label: "브렌트유", value: "$84.42", delta: "-5.72%", dir: "down" }
-      ]
-    },
-    digest: [
-      "이스라엘 크네셋이 가디 아이젠코트 정부 신임투표를 58대50으로 가결해, 네타냐후 총리의 약 30년 집권이 끝났다.",
-      "코스피가 12/11 5,064.32(-5.36%)로 급락하는 등 코스피·코스닥·원/달러·국제유가가 美증시發 AI 과잉투자·고금리 우려로 동반 급락했다.",
-      "美 하원은 임시예산안을 통과시켰지만 상원 처리가 막혀 셧다운 시한(한국시간 오늘 오후1시59분)이 임박했고, 푸틴은 연말 기자회견서 종전 시한 제시를 거부했다.",
-      "낸드 웨이퍼 스팟가가 2주 누적 약27% 급락해, 메모리 슈퍼사이클 호의 가격 상승세가 꺾이는 신호가 나왔다.",
-      "삼성전자가 美 데이터센터 냉각업체 모덱서스를 19조원대에 인수 — 2017년 하만 인수를 넘는 역대 최대 M&A다."
-    ],
-    insight: [
-      { label: "흐름", text: "메모리 슈퍼사이클 호(8/11 시작, 오늘 17주째 73번째 진전)는 \"가격 급등·공급부족\"으로만 흘러왔는데, 오늘 낸드 스팟가 2주 누적 약27% 급락은 이 호에서 처음 뚜렷하게 나온 하락 신호다. 추세 반전의 초입일 수 있다는 것으로 풀이된다." },
-      { label: "뒤집힐 조건", text: "낸드 계약가가 내년 1분기에도 전망대로 추가 하락하면 반전이 굳어지는 쪽으로 보이고, HBM 등 AI메모리 가격이 계속 빠듯하면 이번 급락은 소비자용 낸드에 국한된 국지적 조정일 수 있다." },
-      { label: "안 보이는 것", text: "코스피 급락을 촉발한 美증시 셀오프의 정확한 계기는 특정되지 않았다. 美 예산 셧다운 시한이 이 브리핑 마감까지도 상원 결과 없이 지나가, 실제 셧다운 여부가 공백으로 남았다." }
-    ],
-    sections: [
-      {
-        topic: "세계 정치 / 지정학",
-        items: [
-          { id: "2026-12-12-eisenkot-netanyahu-ousted", title: "이스라엘 아이젠코트, 신임투표 승리로 네타냐후 30년 집권 종식", regions: ["중동"], entities: [], publishedAt: "2026-12-10", status: "new", topRank: 1, body: "크네셋이 12/10 가디 아이젠코트가 이끄는 새 정부에 대한 신임투표를 58대50(기권11·불참1)으로 가결해, 네타냐후 총리가 약 30년 만에 권력을 내놓았다. 10/27 총선 이후 어느 쪽도 과반(61석)을 채우지 못한 가운데, 아랍계 정당 라암의 지지와 조인트리스트 11명의 기권이 가결을 가능케 했다. 아이젠코트는 표결 직후 내각과 함께 즉시 취임선서를 했고, 국방장관에 아비그도르 리버만, 국가안보장관에 야이르 골란, 외무장관에 야이르 라피드를 지명했다. 네타냐후는 본회의에서 새 정부가 \"거짓\"에 기반하고 아랍계 소수에 종속됐다고 비판한 뒤 국가를 부르며 퇴장했고, 야당을 이끌어 재집권을 노리겠다고 밝혔다 — 그는 부패 재판과 가자전쟁 관련 ICC 체포영장 문제도 안고 있다.", sources: [{ name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm" }, { name: "France 24", url: "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer" }] },
-          { id: "2026-12-12-house-iran-war-powers-vote", title: "美 하원, 이란전쟁 종료 촉구 전쟁권한법 결의안 4번째 가결", regions: ["미국", "중동"], entities: [], publishedAt: "2026-12-10", status: "update", change: "하원이 이란전쟁 종료 촉구 전쟁권한법 결의안을 올해 4번째로 가결(213-208) — 트럼프는 미군 철수 거부 입장 재확인", arc: "미국-이란 충돌 재개와 유가 급등 · 15주째 80번째 진전", body: "美 하원이 12/10 의회 승인 없는 이란 내 군사작전을 끝내도록 요구하는 전쟁권한법 결의안을 213대208로 가결했다 — 공화당 토머스 매시 의원이 발의했고 공화당 4명이 민주당에 동참했다. 백악관은 표결 전 성명에서 결의안이 법적 효력이 없고 군 통수권자 권한을 약화시키며 미군을 위험에 빠뜨린다고 반대했다 — 매체들은 \"대체로 상징적인 표결\"로 평가했다. 하루 전 트럼프 대통령은 트루스소셜에 이란이 핵무기를 가져선 안 된다는 이유로 미군을 철수할 수 없다고 썼고, 전쟁에서 \"승리하는 중\"이라고 주장했다. 같은 날 사우디 리야드 킹덤센터가 드론공격을 받아 13명이 부상했고(12/6 알파이살리아타워 공격과는 별건), 美재무부는 이란 석유거래 네트워크 제재(개인11·유조선2·법인22곳)를 확대했다. 내년 1월 민주당이 상·하원 다수를 잡으면 전쟁 종식 압박이 더 강해질 것으로 전망된다.", sources: [{ name: "ABC Australia", url: "https://www.abc.net.au/news/2026-12-11/us-house-of-reps-approves-effort-to-stop-iran-war/107488150" }, { name: "CNBC", url: "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html" }] },
-          { id: "2026-12-12-us-shutdown-putin-presser", title: "美 예산 셧다운 기로 — 트럼프 \"우크라지원 삭감\" 위협 지속, 푸틴은 종전 시한 거부", regions: ["미국", "유럽"], entities: [], publishedAt: "2026-12-10", status: "update", change: "하원은 임시예산 통과, 상원은 절차표결 좌초 — 셧다운 시한(한국시간 12/12 오후1시59분)이 임박; 푸틴은 종전 시한 제시 거부", arc: "미·러·우크라 종전협상 · 5주째 12번째 진전", body: "美 하원이 12/9 현 지출을 3월19일까지 연장하는 임시예산안을 344대74로 통과시켰으나, 상원은 국방수권법(NDAA)·농업법을 끼운 자체안의 절차표결을 통과시키지 못해 처리가 막혔다 — 예산 시한은 미동부시간 12/11 밤11시59분(한국시간 12/12 오후1시59분)으로, 이 조사 시점까지 상원 결과는 나오지 않았다. 트럼프 대통령은 합의가 안 되면 유럽·아시아·아프리카 주둔 미군을 철수하고 우크라이나 지원을 삭감하겠다는 위협을 거두지 않고 있고, 민주당은 반대로 이란전쟁 자금을 차단하는 수정안(타미 덕워스 의원 주도)을 끼워 넣으려 한다. 같은 날 푸틴 러시아 대통령은 연례 연말 기자회견에서 종전 시한을 묻는 질문에 \"문제는 물론 언제인가다\"라고만 답하며 날짜를 제시하지 않았고, 우크라이나의 광범위한 영토·정치적 양보를 전제로 한 기존 입장과 도네츠크 전역 장악 목표를 재확인했다. 그는 젤렌스키에게 모스크바 방문 회담을 재차 요청했으나 젤렌스키는 거부해온 것으로 전해졌다.", sources: [{ name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms" }, { name: "CNBC", url: "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html" }, { name: "France 24", url: "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference" }] },
-          { id: "2026-12-12-who-congo-ebola-truce", title: "WHO, DR콩고 에볼라 대응 위해 6개월 인도적 휴전 요청", regions: ["아프리카"], entities: [], publishedAt: "2026-12-10", status: "update", change: "WHO가 6개월 인도적 휴전을 안보리에 공식 요청 — 누적 확진·사망자 수 추가 집계", arc: "DR콩고 에볼라 유행 · 6주째 8번째 진전", body: "WHO 테드로스 아드하놈 사무총장이 12/10 유엔 안보리 화상 브리핑에서 DR콩고 동부에 6개월간의 인도적 휴전을 요청했다 — 2020년 코로나19 팬데믹 때 적용된 90일 인도적 중단을 본뜬 조치로, 의료물자 전달과 의료진 안전 확보가 목적이다. WHO에 따르면 5월 이후 확진은 1만2,700건, 사망은 6,300명을 넘었다(12/8 집계 1만3,000건·6,000명+에서 소폭 조정). 콩고 정부군과 M23 반군 연계 '민족재건전선' 간 교전으로 북키부주에서만 지난달 약3만4,000명이 피란했고, 이 중 에볼라 환자5명·접촉자1,000명 이상이 포함됐다. WHO는 의료진·시설을 겨냥한 공격이 119건 확인됐다고 밝혔으며, 폭력이 없는 4개 주에서는 전파가 통제됐지만 교전이 계속되는 4개 주에서는 확산이 이어지고 있다고 설명했다.", sources: [{ name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-01", title: "하마스, \"새 이스라엘 정부에서도 저항 계속하겠다\" — 아이젠코트 집권에 대한 첫 반응", regions: ["중동"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "The Hindu", url: "https://www.thehindu.com/news/international/hamas-vows-palestinians-will-continue-resistance-under-new-israeli-government/article71801671.ece" }] },
-          { id: "2026-12-12-brief-02", title: "美 의회, 국방예산 패키지에서 미·이스라엘 통합 관련 조항 삭제", regions: ["미국", "중동"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package" }] }
-        ]
-      },
-      {
-        topic: "글로벌 경제 / 시장",
-        items: [
-          { id: "2026-12-12-kospi-fx-oil-selloff", title: "코스피·코스닥·원/달러·국제유가 동반 급락 — 美증시發 AI 과잉투자·고금리 우려 전이", regions: ["한국", "미국"], entities: [], publishedAt: "2026-12-11", status: "update", topRank: 2, change: "FOMC 매파 전망 여파가 AI 과잉투자 우려와 결합해 코스피·코스닥·원/달러·유가가 하루 만에 동반 급락", arc: "원/달러 환율 추세 · 17주째 85번째 진전", body: "12/11(금) 코스피가 美증시발 AI 과잉투자·고금리 우려를 그대로 넘겨받아 급락했다 — Investing.com 기준 종가는 5,064.32(전일대비 -286.77p, -5.36%)이며, 연합뉴스는 \"업종 불문 하락에 4%대 급락\"으로 보도해 두 수치에 차이가 있다(그대로 병기). 코스닥도 707.88(-25.90p, -3.53%)로 동반 하락했다. 같은 날 원/달러는 1,325.52원(-3.56원, -0.27%), WTI는 76.98달러(-4.93달러, -6.02%), 브렌트유는 84.42달러(-5.12달러, -5.72%)로 모두 급락했다. 전날(12/10 현지시간) 美증시가 AI 과잉투자 우려와 연준의 매파적 금리전망(점도표 내년 최대3회 인상 시사)에 흔들렸고, 같은 흐름에 홍콩 등 아시아 증시도 12/11 \"AI 자금조달 불안\"을 이유로 동반 약세를 보였다고 SCMP가 전했다. 연합뉴스는 외국인이 올해 내내 국내 주식을 순매도해 누적 순유출이 약1,800억달러에 이른다고 보도했다. 美증시 셀오프의 정확한 촉발 계기(어느 기업·보고서 때문인지)와 코스피 사이드카 발동 여부는 이번 조사로 확인되지 않았다.", sources: [{ name: "연합뉴스", url: "https://www.yna.co.kr/view/AKR20261211077100008" }, { name: "Investing.com(USD/KRW)", url: "https://www.investing.com/currencies/usd-krw-historical-data" }, { name: "Investing.com(KOSPI)", url: "https://www.investing.com/indices/kospi-historical-data" }, { name: "Investing.com(WTI)", url: "https://www.investing.com/commodities/crude-oil-historical-data" }, { name: "SCMP", url: "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-03", title: "트럼프 보좌관 나탈리 하프, FOMC 직전 연준 이사들에 금리인하 압박 이메일 발송", regions: ["미국"], entities: [], publishedAt: "2026-12-08", status: "new", sources: [{ name: "CNBC", url: "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html" }] }
-        ]
-      },
-      {
-        topic: "AI / 디지털 기술",
-        items: [
-          { id: "2026-12-12-nvidia-huang-pay-gpu-ownership", title: "엔비디아, 복귀한 황CEO 연봉 1달러로 삭감·GPU \"소유권 유지\" 수출 모델 도입", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "update", change: "복귀 후 첫 제도적 대응 — 연봉삭감·주식보상포기 공시, GPU소유권유지 수출컴플라이언스모델 발표", arc: "엔비디아 리더십 교체와 AI 자금조달 신뢰 · 4주째 25번째 진전", body: "엔비디아가 복귀한 젠슨 황 CEO의 기본연봉을 2028회계연도 말까지 1달러로 낮추고, 사임 당시 미확정이던 주식보상 1억8,900만달러(약2,495억원)를 전액 포기시켰다고 공시했다. 11일간 임시CEO를 맡았던 콜레트 크레스 CFO는 현금·RSU 등 총 267억원(24시간 기준 시급 약1억원) 보상을 받는다. 같은 10일(현지시간) 하원정보위 비공개청문회에서 황CEO는 데이터센터용 GPU를 판매 대신 사용권만 넘기고 엔비디아가 시스템 수명 내내 소유권을 유지하며, 해외 클라우드업체가 최종사용자 신원을 공개해야 하는 새 수출컴플라이언스 모델을 신형 베라루빈 플랫폼부터 적용한다고 밝혔다 — 메가스피드 밀반출 의혹 이후 나온 대응이다.", sources: [{ name: "전자신문(소유권)", url: "https://www.etnews.com/20261211000012" }, { name: "전자신문(연봉)", url: "https://www.etnews.com/20261210000472" }] },
-          { id: "2026-12-12-us-cybercom-breach", title: "美사이버사령부 내부망 등 정부기관 연쇄 해킹", regions: ["미국"], entities: [], publishedAt: "2026-12-11", status: "new", body: "로이터·NBC 보도에 따르면 美사이버사령부의 내부 업무용 네트워크 2곳이 외국 해킹조직에 침입당했다. 공군 클라우드원은 11/27 소프트웨어 취약점을 통한 통제영역 접근이 확인돼 '플랫폼원' 접속이 제한됐고, CIA·국가지리정보국(NGA)·국가정보국(ODNI) 등도 오픈소스정보 분석시스템에서 피해가 발견됐다 — 기밀자료는 위험하지 않다는 설명이다. 국방부는 소프트웨어 공급망 공격에 대응해 전 부처 소프트웨어 개발작업을 오프라인으로 돌렸고 최소 6건의 사이버사고에 대응 중이라고 전해졌다. 국방부는 이를 \"사전계획된 업그레이드\"라고 설명했다. 실제 데이터 유출 여부와 피해 규모는 아직 확인되지 않았다.", sources: [{ name: "ZDNet Korea", url: "https://zdnet.co.kr/view/?no=20261211105707" }] },
-          { id: "2026-12-12-anthropic-claude-duet-global", title: "앤스로픽, AI에이전트 '클로드 듀엣' 한국 등 150개국 정식 출시", regions: ["미국", "글로벌"], entities: [], publishedAt: "2026-12-10", status: "update", change: "10/21 리서치프리뷰 공개 50일만에 150여개국 정식출시", arc: "앤스로픽 — 자체 칩과 IPO · 16주째 44번째 진전", body: "앤스로픽이 10/21 리서치 프리뷰로 첫 공개한 AI에이전트 '클로드 듀엣'을 50일 만인 10일(현지시간) 한국 등 150여개국에서 정식 출시했다 — 유럽경제지역(EEA)·영국·스위스는 추후 제공된다. 이메일·일정 등 연동 서비스를 지속적으로 살펴 업무를 제안·수행하고, 클라우드 독립 환경에서 작동해 기기를 꺼도 작업이 이어진다. 기본모델은 클로드 오퍼스5.5이며, 사용자 승인 요청 빈도를 기존보다 약 3분의1 줄였지만 결제·삭제 등 고위험 행위는 여전히 승인을 요구한다. 프로·맥스·울트라·팀 요금제는 대기 없이 바로 이용할 수 있다.", sources: [{ name: "전자신문", url: "https://www.etnews.com/20261211000135" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-04", title: "美상원 민주당, AI산업 감독 전담 상하원 합동특위 신설안 의결", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "ZDNet Korea", url: "https://zdnet.co.kr/view/?no=20261211080114" }] },
-          { id: "2026-12-12-brief-05", title: "카카오, 온디바이스 옴니모달 AI모델 '카나나-2-o' 오픈소스 공개", regions: ["한국"], entities: [], publishedAt: "2026-12-11", status: "new", sources: [{ name: "전자신문", url: "https://www.etnews.com/20261211000071" }] },
-          { id: "2026-12-12-brief-06", title: "오픈AI, 챗GPT에 폭력위험 개입기능 도입", regions: ["미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "OpenAI", url: "https://openai.com/index/violence-interventions-in-chatgpt/" }] },
-          { id: "2026-12-12-brief-07", title: "MS, 가짜 캡차로 AI코딩에이전트 '오픈코드' 악용하는 ClickFix 캠페인 발견", regions: ["글로벌"], entities: [], publishedAt: "2026-12-08", status: "new", sources: [{ name: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/" }] },
-          { id: "2026-12-12-brief-08", title: "해시코프, HCP테라폼 무단접근 확인 후 서비스 중단", regions: ["미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "The Hacker News", url: "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html" }] },
-          { id: "2026-12-12-brief-09", title: "MS 12월 패치 ASP.NET 제로데이 'NemesIIS' 공개 수시간내 악용 확산", regions: ["글로벌"], entities: [], publishedAt: "2026-12-08", status: "update", change: "패치 공개 이후 실제 악용 사례 확산 보도", sources: [{ name: "BleepingComputer", url: "https://bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks" }] }
-        ]
-      },
-      {
-        topic: "반도체 / 컴퓨팅 인프라",
-        items: [
-          { id: "2026-12-12-nand-spot-price-crash", title: "낸드 스팟가 한주새 20%대 급락 — 메모리 슈퍼사이클 식는 신호", regions: ["기타 아시아", "글로벌"], entities: [], publishedAt: "2026-12-07", status: "update", topRank: 4, change: "낸드 스팟가 2주 누적 약27% 급락 — 이 호에서 처음 뚜렷한 가격 하락 신호", arc: "메모리 슈퍼사이클과 AI 인프라 원가 전가 · 17주째 73번째 진전", body: "TrendForce에 따르면 512Gb TLC낸드 웨이퍼 평균 스팟가가 11/30 12.659달러에서 12/7 10.069달러로 한 주 만에 20.46% 급락했다 — 직전주(8.18%↓)까지 합치면 2주 누적 약27% 하락이다. PC수요 부진으로 업체들이 재고를 늘리고 저사양 칩으로 전환하면서 TrendForce는 4분기 낸드 계약가 상승률 전망을 15~20%에서 8~13%로 낮췄다. 뱅크오브아메리카는 내년1분기 PC·스마트폰용 낸드 계약가가 추가로 5~10% 더 내릴 것으로 내다봤고, TrendForce도 낸드 계약가가 내년1분기부터 하락 전환할 것으로 전망했다. 다만 512Gb·1Tb 웨이퍼 가격은 여전히 1년 전보다 2~3배 높아, 소비자가격 반영까지는 시간이 걸릴 것으로 보인다.", sources: [{ name: "TechPowerUp", url: "https://www.techpowerup.com/355630/nand-flash-pricing-starts-to-collapse-down-by-up-to-20-for-512-gb-tlc-wafers" }] },
-          { id: "2026-12-12-asml-match-act-warning", title: "ASML, 美 '매치법'에 \"의도치않은 결과\" 경고", regions: ["유럽", "미국"], entities: [], publishedAt: "2026-12-09", status: "update", change: "ASML CFO, 매치법이 중국 장비자립을 오히려 가속할 수 있다고 경고", arc: "대미 통상 — 2,000억 달러 전략투자와 반도체 관세 · 17주째 37번째 진전", body: "ASML이 9일 미국의 반도체장비 수출통제 확대법안(\"매치법\")이 반도체 생태계 전반에 의도치 않은 결과를 부를 수 있다고 경고했다. 매치법은 네덜란드·일본 등 동맹국에 150일 안에 미국 수준의 대중 수출통제를 맞추라고 요구하고, 중국 전역에 대한 DUV 액침리소그래피 수출을 금지하며, 지정된 중국 팹의 유지보수에도 美승인을 요구하는 내용을 담고 있다 — 이 법안은 삼성·SK하이닉스의 기존가동 중국공장을 규제대상에서 제외하는 조항이 포함된 것으로 12/9 보도된 바로 그 법안이다. ASML CFO는 이 조치가 오히려 중국의 반도체장비 자립을 가속할 수 있다고 봤고, 네덜란드 정부도 주권 침해라며 반대 입장을 밝혔다. 법안이 국방수권법(NDAA)에 최종 포함됐는지는 매체마다 보도가 엇갈려 이번 조사로는 확인되지 않았다.", sources: [{ name: "ASML/NLTimes", url: "https://nltimes.nl/node/93753" }, { name: "Techzine", url: "https://www.techzine.eu/news/privacy-compliance/146454/asml-again-warns-of-unintended-consequences-of-the-match-act/" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-10", title: "라피더스, 엔비디아 AI툴로 치토세공장 '디지털트윈' 가상팹 구축 추진", regions: ["일본", "미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "TrendForce", url: "https://www.trendforce.com/news/2026/12/09/news-rapidus-teams-up-with-nvidia-to-accelerate-chip-production-eyes-autonomous-fabs-with-digital-twins/" }] },
-          { id: "2026-12-12-brief-11", title: "TrendForce, 2025년 글로벌 리테일SSD 출하량 전년比19%감소 집계", regions: ["글로벌"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "TechPowerUp", url: "https://www.techpowerup.com/355620/global-retail-ssd-shipments-decline-19-yoy-in-2025" }] }
-        ]
-      },
-      {
-        topic: "에너지 / 기후 / 자원",
-        items: [
-          { id: "2026-12-12-eu-diversifyeu-solar-inverter", title: "EU, 태양광 인버터·배터리저장 공급망 '특정국 의존' 줄이기 패키지 발표", regions: ["유럽"], entities: [], publishedAt: "2026-12-09", status: "new", body: "유럽연합 집행위원회가 12/9 'DiversifyEU' 패키지를 내놓고 태양광 인버터와 배터리저장용 인버터를 공급망 다변화 최우선 품목으로 지정했다. 집행위는 EU가 태양광 인버터의 80%, 저장용 인버터의 60%를 특정 공급처에 의존하고 있다고 밝혔다. 새 '다변화 수단'이 통과되면 고위험 공급업체를 EU 지원 청정에너지 사업에서 배제하거나 관세 등 표적 무역조치를 적용할 수 있다. 중국 상무부는 자국을 고위험국으로 지정한 데 근거가 없다고 반박했다. 우드매켄지는 이 규제가 2030년까지 EU 태양광 수요의 14%에 영향을 줄 수 있다고 추산했으며, 법안은 유럽의회·이사회 승인이 더 필요해 시행 시점은 미정이다.", sources: [{ name: "pv magazine", url: "https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-12", title: "두바이수전력청, 태양광+저장 통합요금 세계최저가로 마스다르 선정", regions: ["중동"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "pv magazine", url: "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/" }] },
-          { id: "2026-12-12-brief-13", title: "美 루이지애나, 메타 데이터센터용 가스발전 7기 승인절차 재심 요구받아", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "CleanTechnica", url: "https://cleantechnica.com/2026/12/10/new-baaja-law-requires-entergy-and-louisiana-psc-to-start-over-on-meta-gas-expansion-proposal/" }] },
-          { id: "2026-12-12-brief-14", title: "Rystad, 2027년 세계 태양광 462GW·배터리저장 159GW 전망", regions: ["글로벌"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "pv magazine", url: "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/" }] },
-          { id: "2026-12-12-brief-15", title: "美 1~9월 풍력발전량 전년동기比9.4%↑", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "Electrek", url: "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/" }] },
-          { id: "2026-12-12-brief-16", title: "IEA 비롤, 호르무즈 후 화석연료 수입 재확대 움직임 '스톡홀름 신드롬' 비판", regions: ["글로벌"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "Carbon Brief", url: "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol" }] },
-          { id: "2026-12-12-brief-17", title: "[워치리스트] 호주 LNG 국내할당 20%법, 양원 통과로 재확인(시행일 상충 지속)", regions: ["오세아니아"], entities: [], publishedAt: "2026-11-27", status: "new", sources: [{ name: "The Lawyer Magazine AU", url: "https://www.thelawyermag.com/au/news/general/federal-parliament-passes-domestic-gas-reservation-legislation-after-extended-sitting/600396" }] }
-        ]
-      },
-      {
-        topic: "산업 / 모빌리티 / 로봇",
-        items: [
-          { id: "2026-12-12-mercedes-benz-germany-labor-deal", title: "메르세데스-벤츠, 독일 노사 잠정합의로 공장폐쇄 계획 철회", regions: ["유럽"], entities: [], publishedAt: "2026-12-07", status: "new", body: "메르세데스-벤츠와 총사업장평의회, 금속노조(IG Metall), 사용자단체 쥐트베스트메탈이 12/7 노사 잠정합의안에 도달했다. 11월 투자 전면중단과 공장폐쇄 검토를 촉발했던 비용 갈등은, 직원들이 추가수당 없이 주 2.5시간을 더 일하는 조건으로 봉합됐다. 그 대신 회사는 독일 완성차 3개공장(진델핑엔·브레멘·라슈타트, 각 약3만1,500명·1만500명·7,000명 고용)에 70억유로 이상을 투자하기로 했고, 폐쇄 검토 대상이던 공장명은 끝내 공개되지 않은 채 모두 유지로 정리됐다. 합의는 2031년 12월31일까지 적용되며, 세 조직 각각의 최종 승인은 남아 있다.", sources: [{ name: "Motor1", url: "https://motor1.com/news/817946/mercedes-employees-longer-hours-same-pay/" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-18", title: "테라다인 로보틱스, 中 도봇 상대 협동로봇 특허소송 제기", regions: ["유럽", "중국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "The Robot Report", url: "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/" }] },
-          { id: "2026-12-12-brief-19", title: "독일 블랙포레스트랩스, 스위스 로봇 스타트업 '미믹' 인수", regions: ["유럽"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "The Robot Report", url: "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/" }] },
-          { id: "2026-12-12-brief-20", title: "캐나다 CN철도, 배터리전기기관차 'FLXdrive 스위처' 첫 도입", regions: ["캐나다"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "InsideEVs", url: "https://insideevs.com/news/818314/cn-railway-canada-first-battery-electric-locomotive/" }] },
-          { id: "2026-12-12-brief-21", title: "혼다, 내년 4/1 시카마 마히토 신임 CEO 취임 확정", regions: ["일본"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "InsideEVs", url: "https://insideevs.com/news/818301/honda-new-ceo-mahito-shikama/" }] },
-          { id: "2026-12-12-brief-22", title: "보잉, 11월 상업기 신규주문 69대·인도 42대 기록", regions: ["미국"], entities: [], publishedAt: "2026-12-08", status: "new", sources: [{ name: "CAPA", url: "https://centreforaviation.com/news/boeing-reports-69-commercial-aircraft-orders-and-42-deliveries-for-nov-2026-1382855" }] }
-        ]
-      },
-      {
-        topic: "과학 / 바이오 / 건강",
-        items: [
-          { id: "2026-12-12-cvd-prevention-guideline", title: "\"심장병 예방, 생애 전체에 걸쳐 접근하라\" — 美 학회 10곳 새 가이드라인", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", topRank: 3, body: "미국심장협회(AHA)·미국심장병학회(ACC) 등 의학회 10곳이 심혈관질환 예방을 임신 전부터 노년까지 생애 전 과정으로 확장한 새 가이드라인을 Circulation·JACC에 공동 발표했다. 혈압·콜레스테롤 외에 조기 가족력, 임신 합병증, 자가면역질환을 평가 항목에 추가했고 여성·75세 이상·성소수자 성인에 새로 주목했다. 영상검사에서 젊은 성인의 최대 9%가 이미 동맥경화를 보이고, 전자간증을 두 번 겪은 여성은 50세 무렵 고혈압 위험이 2~5배 높다는 점을 근거로 들었다. 75세 이상에는 다약제 처방을 줄이는 개별화된 의사결정을 권고했고, 병력 없는 성인에게 아스피린의 역할은 제한적이라고 명시했다.", sources: [{ name: "STAT News", url: "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-23", title: "쥐 배아, 자궁 없이 장기형성 단계까지 체외배양 성공(사전출판)", regions: ["중국", "미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "STAT News", url: "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/" }] },
-          { id: "2026-12-12-brief-24", title: "美 진드기매개 알파갈증후군으로 두 번째 사망 확인", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "Science News", url: "https://www.sciencenews.org/article/alpha-gal-syndrome-death-tick-red-meat-allergy" }] },
-          { id: "2026-12-12-brief-25", title: "美 소아과학회, 홍역유행지역 영아에 조기 백신접종 권고", regions: ["미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "STAT News", url: "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/" }] },
-          { id: "2026-12-12-brief-26", title: "NASA 찬드라, 초기 우주 초대질량 블랙홀 쌍 확인", regions: ["미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "NASA", url: "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/" }] },
-          { id: "2026-12-12-brief-27", title: "보이저테라퓨틱스 알츠하이머 치료제, 초기임상 실패로 중단", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "STAT News", url: "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/" }] },
-          { id: "2026-12-12-brief-28", title: "펜실베이니아대, 레딧 AI분석으로 GLP-1 비만약 부작용 포착", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "ScienceDaily", url: "https://www.sciencedaily.com/releases/2026/12/261209015451.htm" }] }
-        ]
-      },
-      {
-        topic: "사회 / 문화 / 소비",
-        items: [
-          { id: "2026-12-12-korail-strike-averted", title: "코레일 노사, 총파업 9시간 앞두고 잠정합의 — 안전인력·숙소 개선", regions: ["한국"], entities: [], publishedAt: "2026-12-10", status: "new", body: "전국철도노동조합과 코레일이 12/10 오전 9시로 예고된 총파업을 앞두고 전날 밤 11시50분쯤 2026년 임금·단체협약 잠정합의에 이르러 파업을 유보했다. 올해 7월부터 28차례(실무교섭 25회·본교섭 3회) 이어진 교섭에서 안전인력 보강, 승진제도 개선, 2인1실 지침 폐지, 숙소환경 개선 등 핵심 쟁점에 합의했다. KTX·ITX·수도권 광역전철 등 파업 대상이던 모든 노선이 10일 정상운행됐다. 잠정합의안은 조합원 인준투표를 거쳐야 최종 확정된다.", sources: [{ name: "경향신문", url: "https://weekly.khan.co.kr/article/202612100047001" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-29", title: "수능 AI부정행위 응시제한 1년→10년법 처리(본회의 통과는 표결원문 미확인)", regions: ["한국"], entities: [], publishedAt: "2026-12-08", status: "new", sources: [{ name: "법률신문", url: "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=229658" }] },
-          { id: "2026-12-12-brief-30", title: "호주, 장애인지원제도(NDIS) 물가연동 1년 동결", regions: ["오세아니아"], entities: [], publishedAt: "2026-12-11", status: "new", sources: [{ name: "ABC Australia", url: "https://www.abc.net.au/news/2026-12-11/cuts-to-ndis-condemned-by-advocates/107488992" }] },
-          { id: "2026-12-12-brief-31", title: "호주 소비자단체, 로열티프로그램 해킹 근거로 개인정보법 개혁 촉구", regions: ["오세아니아"], entities: [], publishedAt: "2026-12-11", status: "new", sources: [{ name: "ABC Australia", url: "https://www.abc.net.au/news/2026-12-11/woolworths-hack-data-collection-rewards/107484830" }] }
-        ]
-      },
-      {
-        topic: "글로벌 기업 / 스타트업 / 자본",
-        items: [
-          { id: "2026-12-12-samsung-modexus-acquisition", title: "삼성전자, 美 냉각업체 모덱서스 19조원대 인수 — 역대 최대 M&A", regions: ["한국", "미국"], entities: [], publishedAt: "2026-12-09", status: "new", topRank: 5, body: "삼성전자가 12/9 임시 이사회를 열어 뉴욕증권거래소 상장사 모덱서스(Modexus) 지분 100%를 인수하는 계약을 승인했다. 인수금액은 매체마다 145억달러(약19조1,000억원, ZDNet)와 144억6,000만달러(약19조200억원, 연합뉴스)로 소폭 다르게 보도됐다 — 2017년 하만 인수(80억달러)를 넘어서는 삼성전자 역대 최대 M&A다. 모덱서스는 북미 데이터센터 냉각시장 선두업체로 칠러(냉각기) 분야에 강점이 있으며, 삼성전자는 2025년 인수한 유럽 공조업체 플랙트그룹과 함께 글로벌 데이터센터 냉각사업의 양대 기반으로 삼을 계획이다. 모덱서스 주주총회 승인과 각국 기업결합심사를 거쳐 내년 3분기 중 인수 종결을 목표로 한다.", sources: [{ name: "ZDNet Korea", url: "https://zdnet.co.kr/view?no=20261209082139" }, { name: "전자신문", url: "https://www.etnews.com/20261209000357" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-32", title: "美 방산부품 재설계 스타트업 암카, 시리즈C 9억6,000만달러 유치", regions: ["미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "Defense Daily", url: "https://www.defensedaily.com/amca-raises-960-million-to-re-engineer-defense-supply-chain-components/uncategorized/" }] },
-          { id: "2026-12-12-brief-33", title: "AI검색 스타트업 엑사, 시리즈G 5억달러 유치·기업가치70억달러", regions: ["미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "TechCrunch", url: "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/" }] },
-          { id: "2026-12-12-brief-34", title: "AI거버넌스 스타트업 런레이어, 9,000만달러 유치", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "TechCrunch", url: "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/" }] },
-          { id: "2026-12-12-brief-35", title: "피지컬AI 스타트업 월드메카닉스, 프리시드 3,000만달러 유치", regions: ["미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "TechCrunch", url: "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/" }] },
-          { id: "2026-12-12-brief-36", title: "제약AI 스타트업 발카이, 누적2억5,000만달러+ 유치", regions: ["미국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "a16z", url: "https://a16z.com/announcement/investing-in-valkai/" }] },
-          { id: "2026-12-12-brief-37", title: "[워치리스트] 엔비디아-Nscale 신용지원계약, 체결 대신 공사 보류", regions: ["미국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "TechCrunch", url: "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" }] }
-        ]
-      },
-      {
-        topic: "한국 산업 / 정책 / SK",
-        items: [
-          { id: "2026-12-12-sk-hynix-malaysia-osat", title: "SK하이닉스, 말레이시아에 범용메모리 후공정 거점 신설 — 中 집중 첫 분산", regions: ["한국", "동남아"], entities: ["SK"], publishedAt: "2026-12-10", status: "new", body: "SK하이닉스가 최근 이사회에서 말레이시아에 범용 메모리 후공정(OSAT) 신규 공장을 짓기로 결정했다고 보도됐다. 패키징·테스트·모듈조립을 모두 수행하는 '턴키' 거점으로, 미국·중국 외 지역에 후공정 거점을 두는 것은 이번이 처음이다. AI 메모리뿐 아니라 범용 메모리 수요까지 늘면서 기존 중국 충칭·다롄·우시 공장만으로는 물량과 공급망 리스크를 감당하기 어려워진 점이 배경으로 꼽힌다. 말레이시아는 OSAT 생태계가 발달해 글로벌 패키징 시장 점유율이 약13%이며 인텔·마이크론·ASE 등도 이미 거점을 두고 있다. HBM 등 AI 메모리 패키징은 기존대로 충북 청주·경기 이천이 맡는다.", sources: [{ name: "연합뉴스", url: "https://www.yna.co.kr/view/AKR20261210187800003" }, { name: "한국경제", url: "https://www.hankyung.com/article/2026121027881" }] },
-          { id: "2026-12-12-hyundai-future-mobility-invest", title: "현대차그룹, 미래차 전환에 2030년까지 8조5,000억원 투입", regions: ["한국"], entities: [], publishedAt: "2026-12-11", status: "new", body: "현대차그룹이 산업통상부·중소벤처기업부 등과 업무협약을 맺고 2026~2030년 5년간 미래차 생태계 전환에 총 8조5,000억원을 투입하기로 했다. 미래차 전환기반 조성에 1,700억원, 핵심부품 국산화 R&D·특허지원 등 경쟁력 강화에 4,900억원, 대출이자·보증 등 상생금융에 3조3,800억원, 원자재가격 반영·납품대금 조기지급 등 경영안정 유동성 지원에 4조5,000억원을 배정했다. AI·소프트웨어 중심 자동차(SDV)·자율주행으로 산업이 재편되는 데 대응해 부품 협력사의 기술투자·경영안정을 민관 합동으로 지원하는 것이 목적이며, 2030년까지 미래차 전문·숙련인력 약48만명 양성 목표도 담겼다.", sources: [{ name: "전자신문", url: "https://www.etnews.com/20261211000103" }] },
-          { id: "2026-12-12-bok-samsung-sk-cash-reserve", title: "한은 \"삼성·SK하이닉스 여유자금 363조원, 전년比8배 — 배당·투자로 풀어야\"", regions: ["한국"], entities: ["SK"], publishedAt: "2026-12-10", status: "update", change: "한은이 여유자금 급증을 수치화하며 배당·투자 확대 권고 — 주주환원 압박 재료 추가", arc: "삼성·SK 주주환원 경쟁 · 16주째 40번째 진전", body: "한국은행이 '기업저축 관점에서 본 최근 경상수지 흑자 평가' 보고서에서 삼성전자·SK하이닉스의 올해 순대출(저축-투자, 여유자금)을 약363조원으로 추산했다 — 지난해(약45조원)의 약8배다. 두 회사의 저축은 114조원→488조원, 투자는 69조원→126조원으로 늘어날 것으로 봤으며, 주요 전망기관은 올해 두 회사 영업이익 합계를 약700조원으로 예상한다고 전했다. 올해 1~10월 누적 경상수지 흑자는 3,900억달러로 지난해 연간(1,231억달러)의 3배를 넘었다. 한은은 반도체 수출호황이 내수로 충분히 흘러가지 못하고 있다며 배당 확대와 투자 활성화로 기업의 이익 유보 유인을 줄여야 한다고 권고했다.", sources: [{ name: "전자신문", url: "https://www.etnews.com/20261211000020" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-38", title: "SK하이닉스 자사주매입, 한달반 앞당겨 12/15경 종료 전망", regions: ["한국"], entities: ["SK"], publishedAt: "2026-12-09", status: "update", change: "일정 앞당겨짐", sources: [{ name: "전자신문", url: "https://www.etnews.com/20261209000527" }] },
-          { id: "2026-12-12-brief-39", title: "LG에너지솔루션, 사이버공격 중단 공장 14곳 재가동", regions: ["한국"], entities: [], publishedAt: "2026-12-09", status: "new", sources: [{ name: "전자신문", url: "https://www.etnews.com/20261209000149" }] },
-          { id: "2026-12-12-brief-40", title: "대한항공, 부산 무인기 신공장 가동", regions: ["한국"], entities: [], publishedAt: "2026-12-10", status: "new", sources: [{ name: "전자신문", url: "https://www.etnews.com/20261210000416" }] }
-        ]
-      },
-      {
-        topic: "중국 AI",
-        items: [
-          { id: "2026-12-12-deepseek-ipo-250b", title: "딥시크, 상하이 IPO 밸류 2,500억달러 제시 검토 — 로이터", regions: ["중국"], entities: [], publishedAt: "2026-12-10", status: "new", body: "로이터가 복수 소식통을 인용해, 딥시크(DeepSeek)가 상하이 과창판(STAR Market) 상장을 추진하며 기업가치 약 2,500억달러를 제시하는 방안을 검토 중이라고 보도했다. 설 연휴 전인 내년 2월 초 상장 신청을 목표로 하고 있으며, 실제 상장은 2027년 중반쯘으로 예상된다고 전해졌다. 이는 올해 10월 사모 투자 라운드에서 거론된 약 600억위안(약900억달러) 안팎의 밸류에이션에서 거의 세 배 뛴 수치다. 딥시크는 로이터의 확인 요청에 응답하지 않았고, 밸류에이션·일정 모두 확정된 것은 아니라고 로이터는 전했다.", sources: [{ name: "Reuters(Investing.com 게재)", url: "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482" }] },
-          { id: "2026-12-12-kimi-k31-pro-aisi-cyber", title: "영국 AI안전연구소, \"중국 오픈웨이트 모델이 사이버공격 테스트서 클로드급 도달\"", regions: ["중국"], entities: [], publishedAt: "2026-12-09", status: "new", body: "영국 AI안전연구소(AISI)가 모의 기업망 공격 평가(사이버 레인지)에서, 문샷AI의 오픈웨이트 모델 '키미(Kimi) K3.1 프로'가 앤스로픽 클로드 '미토스(Mythos) 5'와 맞먹는 성능을 보였다고 밝혔다. AISI는 오픈웨이트 모델이 이 수준에 도달한 것은 이번이 처음이라며, 별도 탈옥(jailbreak)이나 수정 없이도 모델이 사이버 공격 과제를 거부하지 않았다고 전했다. 'Doing Life' 과제에서는 키미가 10회 중 3회, 미토스5가 10회 중 2회 완수했고, 가장 어려운 과제는 두 모델 모두 12회 전부 실패했다. 다만 이 모의망에는 실제 방어자가 없어 현실 위협을 그대로 보여주는 것은 아니라는 한계도 AISI는 덧붙였다.", sources: [{ name: "South China Morning Post", url: "https://scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find" }] }
-        ],
-        briefs: [
-          { id: "2026-12-12-brief-41", title: "바이트댄스, 조직개편 — CEO가 대형모델 사업 직접 관장", regions: ["중국"], entities: [], publishedAt: "2026-12-08", status: "new", sources: [{ name: "凤凰网科技", url: "https://tech.ifeng.com/c/8yh5rs9O4PP" }] }
-        ]
-      },
-      {
-        topic: "중국 반도체 산업",
-        briefs: [
-          { id: "2026-12-12-brief-42", title: "SMIC 공동창업자, \"2032년경 中반도체 美와 대등\" 개인전망", regions: ["중국"], entities: [], publishedAt: "2026-12-08", status: "new", sources: [{ name: "technews.tw", url: "https://technews.tw/2026/12/09/china-and-us-chip-industries-will-be-neck-and-neck-by-2032/" }] }
-        ]
-      }
-    ]
   }
 ];
 
@@ -4196,8 +5379,8 @@ const BRIEFINGS = [
 /* EVENTS-BEGIN */
 const EVENT_DATA = {
   "registryHash": "46e8cb58cd15e6850d8bb7982f8826f59dab02825d513d168bf5d1c4c8892e27",
-  "asOf": "2026-12-19",
-  "measuredAt": "2026-12-18T19:17:05.079268+00:00",
+  "asOf": "2026-12-20",
+  "measuredAt": "2026-12-19T18:51:24.435196+00:00",
   "comparison": {
     "ready": false,
     "reason": "비교 기간에 2시간 넘는 수집 공백이 있음"
