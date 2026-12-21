@@ -5114,7 +5114,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "c40596e1905ef3a59cc75a0c15740bf221e2b2a2b9861ff7a72537a583937109",
+  "registryHash": "9f4859715533ac3b37e7df1402669554c3ae4f2b4f66ed0c15779164a8a3623f",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -24426,18 +24426,247 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-20T00:25:00Z"
         }
       ]
+    },
+    {
+      "id": "usfk-ndaa-agreed-reduction-loophole-2026-12-21",
+      "ruleId": "usfk-troop-reduction-mechanism",
+      "topic": "세계 정치 / 지정학",
+      "question": "트럼프 대통령의 주한미군 철수 위협을 막는다는 국방수권법(NDAA) 조항은 실제로 모든 감축을 막는가, 아니면 '한미 합의를 벗어난' 감축만 막는가 — 그 빈틈을 메우려는 강화 조항은 왜 아직 법이 되지 못했는가?",
+      "basis": "12개 관심분야 중 '세계 정치 / 지정학'(이 분야는 과거에도 world-geopolitics라는 고정 ruleId 대신 매번 선정된 구체 사안의 식별자를 써왔다)이 2026-12-09(saxony-anhalt-afd-premier-vote-mechanism) 이후 12일간(기준일 2026-12-21) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-20 22:51 UTC 기준) 18건은 전부 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 최근 3회차 일간 브리핑(12/19~12/21)의 '세계 정치 / 지정학' 섹션이 이틀 연속(12/18, 12/20) 트럼프 대통령의 주한미군 철수 위협을 핵심 기사로 다뤘고, 12/20 브리핑이 '국방수권법은 국방비를 이용한 감축을 제한하지만 국방장관이 안보상 이익을 증명하면 의회 승인으로 가능하다'고 짧게만 적은 대목을, 그 제한이 실제로 모든 감축 경로에 적용되는지 질문으로 좁혔다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-21",
+      "scope": "current",
+      "summary": "트럼프 대통령은 12/18 한미정상회담과 12/20 발언에서 무역·방위비 합의가 없으면 주한미군(약 2만8,500명)을 철수할 수 있다고 거듭 경고했다. 이 보고서는 그 위협을 제약한다는 국방수권법(NDAA) 조항이 실제로 어떤 범위의 감축을 막는지, 그리고 그 범위를 넓히려는 새 법안이 지금 어느 단계에 있는지를 1차 법안 분석 보도와 의회 표결 기록으로 대조했다.",
+      "learning": [
+        {
+          "title": "NDAA의 '감축 제한'은 감축 자체를 금지하는 법이 아니라 '그 예산을 쓰지 말라'는 조건부 제약이다",
+          "text": "국방수권법은 특정 회계연도에 승인된 국방예산을 '주한미군을 줄이는 데 쓰는 것'을 막는 방식으로 작동한다. 즉 대통령이 정치적으로 감축을 결정하는 것 자체를 금지하는 것이 아니라, 그 결정을 실행할 예산 집행에 조건(국방장관의 의회 인증, 일정 대기기간)을 거는 구조다. FY2026년 법(2025-12-18 서명)은 이 조건을 '한미 양국이 합의한 계획에서 벗어나는' 감축·전시작전통제권(OPCON) 전환에만 걸었다.",
+          "sourceIds": [
+            "koreatimes-fy2026-signed",
+            "thedefensepost-usfk-curb"
+          ]
+        },
+        {
+          "title": "'합의에서 벗어난'이라는 단서 하나가 조항의 적용 범위를 가른다",
+          "text": "FY2026년 법은 '양국이 합의한 전환'에는 이 자금 제한이 적용되지 않는다고 읽힌다 — 한국이 감축에 동의하면 국방장관 인증이나 대기기간 없이도 진행할 수 있다는 뜻이다. 2026-12-08 하원군사위가 공개한 FY2027년 법안 협상문은 이 '합의에서 벗어난'이라는 단서를 삭제해, 양국이 합의한 감축·전환도 국방장관 인증(국가안보 이익 부합, 한국·일본·유엔사 파병국과 사전 협의)과 60일 대기를 거치도록 범위를 넓혔다. 이 강화 조항은 아직 법으로 확정되지 않았다.",
+          "sourceIds": [
+            "thedefensepost-usfk-curb",
+            "bloomberglaw-hr11244"
+          ]
+        },
+        {
+          "title": "'서스펜션 표결'은 과반이 아니라 3분의 2 찬성이 필요한 절차다",
+          "text": "하원이 법안을 신속 처리할 때 쓰는 서스펜션(suspension) 표결은 수정안을 허용하지 않는 대신 3분의 2 찬성을 요구한다. 2026-12-16 FY2027 NDAA에 대한 하원 표결은 205(찬성)-216(반대)으로, 찬성이 반대보다 적지 않았는데도 3분의 2에 크게 못 미쳐 부결됐다 — 단순 다수결이었다면 결과가 달랐을 수 있다는 뜻이다.",
+          "sourceIds": [
+            "rollcall-ndaa-knocked-down"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "트럼프 대통령은 12/18(현지시간) 마러라고에서 열린 한미정상회담에서 무역·방위비 분담 합의가 없으면 주한미군을 철수할 수 있다고 경고했고, 12/20에도 같은 위협을 반복했다. 미 상무부 인구조사국(Census Bureau) 자료 기준 올해 1~10월 대한 무역적자는 약 817억달러로 작년 연간 전체(565억달러)를 이미 넘어섰다고 전해진다. 주한미군은 약 2만8,500명, 올해 한국의 방위비분담금(SMA)은 약 11억달러, 미국 측 기지유지비는 연간 약 43억달러로 보도됐다.",
+          "sourceIds": [
+            "aljazeera-usfk-cost"
+          ]
+        },
+        {
+          "text": "현재 유효한 FY2026 국방수권법(2025-12-18 트럼프 서명, P.L. 119-60)은 국방예산을 '한미 양국이 합의한 계획에서 벗어나는 방식'으로 주한미군을 줄이거나 전시작전통제권을 전환하는 데 쓰는 것을 제한한다. 이 제한에는 국방장관이 국가안보 이익 부합과 동맹국 협의를 인증해야 한다는 조건이 붙는다.",
+          "sourceIds": [
+            "koreatimes-fy2026-signed"
+          ]
+        },
+        {
+          "text": "2026-12-08 하원군사위원회가 공개한 FY2027 NDAA 양원 협상문은 '합의에서 벗어난' 경우로 한정했던 단서를 삭제해, 한미가 합의한 감축·전환도 국방장관 인증(국가안보 이익 부합, 한국·일본·유엔사 파병국 사전 협의)과 인증 후 60일 대기를 거치도록 범위를 넓혔다. 또 국방장관은 2027-03-01까지 전시작전통제권 전환 조건 이행 상황을 의회에 보고하고, 이후 2030년까지 90일마다 갱신 보고하도록 새로 규정했다. 이 조항은 2026-12-21 기준 아직 법으로 확정되지 않았다.",
+          "sourceIds": [
+            "thedefensepost-usfk-curb",
+            "bloomberglaw-hr11244"
+          ]
+        },
+        {
+          "text": "2026-12-16 하원은 FY2027 NDAA(1.15조달러 규모)를 서스펜션 표결에 부쳤으나 205(찬성)-216(반대)으로 부결됐다. 기사에 따르면 반대는 대체로 정당 노선을 따랐고, 민주당은 이란 전쟁 관련 지출 제한 조항 부재와 국방예산 규모에 반발했다. 공화당에서도 15명이 반대했으나 그 구체적 이유는 확인되지 않았다. 마이크 존슨 하원의장은 연내 추가 표결 가능성을 열어뒀고, 상원 쪽도 척 슈머 등 민주당 반대로 7/14 토론개시 표결(50-46)이 이미 한 차례 실패한 상태라 전망이 밝지 않다.",
+          "sourceIds": [
+            "rollcall-ndaa-knocked-down"
+          ]
+        },
+        {
+          "text": "CSIS 한국석좌 빅터 차, 전 국방부 인도태평양안보담당 차관보 랜들 슈리버, 전 주한미군사령관 빈센트 브룩스는 2026-11-14(한미 안보 세미나) 발언에서, 의회가 NDAA로 최소 병력 수준을 정해도 트럼프 대통령이 전시작전통제권 전환을 명분으로 감축을 추진할 길이 있다고 평가했다. 차 석좌는 최고사령관으로서 대통령이 이를 추진할 방법이 있다며 의회 장치만으로 막기 어렵다고 말했고, 슈리버도 트럼프가 오래전부터 감축을 원해왔다는 데 동의했다. 브룩스는 전환이 한미 합의 조건 충족 후 이뤄져야 한다고 반박했다.",
+          "sourceIds": [
+            "koreatimes-opcon-experts"
+          ]
+        },
+        {
+          "text": "미 상무부 경제분석국(BEA)이 2026-12-08 공표한 공식 무역통계는 10월 한 달 한국과의 상품무역적자가 (Census 기준) 150억달러, 2026년 3분기(BOP 기준) 적자가 296억달러라고 밝혀, 한국과의 적자가 최근 들어 확대되는 추세와 방향은 일치한다. 다만 이 보도자료의 국가별 표에서는 1~10월 누계(817억달러)에 해당하는 수치를 직접 찾지 못했다.",
+          "sourceIds": [
+            "bea-trade-oct2026"
+          ]
+        }
+      ],
+      "limitations": [
+        "congress.gov가 403으로 접속을 막고 하원군사위 공식 PDF(원페이저)도 텍스트 추출이 되지 않아, FY2027 NDAA 조문 원문을 직접 확인하지 못했다. The Defense Post·Bloomberg Government 등 법안 분석 보도에 의존했다.",
+        "미 상무부(Census) 보도자료 PDF도 텍스트 추출이 되지 않았고, BEA 보도자료의 국가별 표에서는 올해 1~10월 누계 817억달러에 해당하는 수치를 직접 찾지 못했다 — 이 숫자는 알자지라 기사가 인용한 Census 수치에만 의존했다.",
+        "FY2026년 법의 최종 확정본이 하원의 넓은 범위(FY2026·FY2027 자금 모두 포함)와 상원의 좁은 범위(해당 법 승인분만) 중 어느 쪽으로 확정됐는지는 확인하지 못했다.",
+        "2026-12-16 하원 표결에서 반대한 공화당 15명의 구체적 반대 이유(이란 전쟁권한 조항 때문인지 여부)는 기사에 나오지 않아 확인하지 못했다.",
+        "전문가 발언(차·슈리버·브룩스)은 12/18·12/20 트럼프 위협 이전인 11/14에 나온 것이라, 이번 위협에 대한 직접 반응은 아니다.",
+        "반대근거 탐색에서 '국방수권법이 실제로 감축을 막은 전례'나 '의회 장치가 충분하다'는 독립적 평가는 찾지 못했다 — 찾은 전문가 의견은 모두 '의회 장치만으로는 부족할 수 있다'는 방향이었다."
+      ],
+      "insight": [
+        {
+          "label": "그래서 뭐?",
+          "text": "지금 유효한 법은 '한미가 합의하지 않은' 감축만 막는 조건부 장치이고, 트럼프가 압박하는 것은 바로 그 '한국의 합의'인 만큼, 한국이 무역·방위비 요구를 받아들이는 형태로 감축에 동의하면 이 법적 제동장치 자체가 작동하지 않을 수 있는 것으로 읽힌다. 그 빈틈을 메우려는 FY2027년 강화 조항은 하원에서 거듭 막혀 있어 당장은 보완되지 않는다.",
+          "sourceIds": [
+            "koreatimes-fy2026-signed",
+            "thedefensepost-usfk-curb",
+            "rollcall-ndaa-knocked-down"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "하원·상원이 FY2027 NDAA(또는 '합의에서 벗어난' 단서를 삭제한 동일 조항)를 실제로 통과시켜 대통령이 서명하면, 한미가 합의하더라도 국방장관 인증과 60일 대기가 필요해져 즉각적 감축은 어려워진다. 반대로 120대 의회로 넘어가 올해 안에 처리되지 못하고 폐기되면, 현재의 느슨한 FY2026년 문구(합의된 전환은 제한 대상 아님)만 남는다.",
+          "sourceIds": [
+            "bloomberglaw-hr11244",
+            "rollcall-ndaa-knocked-down"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "12/18 한미정상회담 이후 한국 국가안보실 발표는 '미국이 무역 불균형을 강하게 강조했다'는 요약만 내놓았을 뿐, 병력 감축이 실제로 논의됐는지, 한국이 어떤 형태로든 감축에 동의했는지 여부는 양측 공식 발표 어디에도 명시돼 있지 않다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "FY2027 NDAA가 120대 의회 안에 통과·서명되는지, 통과된다면 '합의에서 벗어난' 단서 삭제가 최종본에도 남는지, 12/18 한미정상회담에서 병력 감축이 실제로 의제에 올랐는지",
+      "nextCheck": "2027-02-21",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "aljazeera-usfk-cost",
+          "target": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more",
+          "note": "직접 열람 — 트럼프 발언 날짜·문구, 무역적자 817억달러(Census, 1~10월), 주한미군 2만8,500명·분담금 11억달러·기지유지비 43억달러 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "thedefensepost-usfk-curb",
+          "target": "https://thedefensepost.com/2026/12/11/us-curbs-south-korea-troop-cut/",
+          "note": "직접 열람 — FY2027 NDAA 협상문의 28,500명 하한선, 국방장관 인증·60일 대기 절차, 아직 법안 단계임을 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "congress-gov-hr8800",
+          "target": "https://www.congress.gov/bill/119th-congress/house-bill/8800/all-actions",
+          "note": "403 Forbidden으로 접속 차단 — 법안 원문·의회 조치 이력을 1차 자료로 직접 확인하지 못함"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "bloomberglaw-hr11244",
+          "target": "https://news.bloomberglaw.com/bloomberg-government-news/bgov-bill-analysis-h-r-11244-fy-2027-defense-authorization",
+          "note": "직접 열람 — 발행일(12/15~16), 하원군사위 12/8 협상문 공개, 상하원 간 이견 잔존 확인(유료장벽으로 주한미군 조항 자체는 본문에서 확인 못함)"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "hasc-one-pager",
+          "target": "https://armedservices.house.gov/UploadedFiles/FY27_NDAA__One_Pager.pdf",
+          "note": "PDF 바이너리 추출 실패(텍스트 레이어 없음·내용 잘림) — 하원군사위 공식 요약문을 직접 확인하지 못함"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "koreatimes-opcon-experts",
+          "target": "https://www.koreatimes.co.kr/world/20261114/trump-may-view-opcon-transfer-as-path-to-us-troop-withdrawal-experts",
+          "note": "직접 열람 — 차·슈리버·브룩스 발언, 소속, 핵심 주장(의회 장치의 한계) 확인(반대근거/한계 탐색)"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "census-ft900-oct2026",
+          "target": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2610.pdf",
+          "note": "PDF 바이너리 추출 실패 — 한국 1~10월 누계 817억달러를 1차 통계표에서 직접 확인하지 못함"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "bea-trade-oct2026",
+          "target": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+          "note": "직접 열람(발행일 2026-12-08) — 10월 한국 상품무역적자 150억달러(Census기준)·3분기 296억달러(BOP기준) 확인, 1~10월 누계 수치는 이 보도자료에 없음을 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "koreatimes-fy2026-signed",
+          "target": "https://www.koreatimes.co.kr/foreignaffairs/20251219/trump-signs-annual-defense-policy-bill-restricting-usfk-troop-reduction",
+          "note": "직접 열람 — FY2026 NDAA 서명일(2025-12-18), '한미 합의에서 벗어난' 전환만 제한한다는 문구, 하한선 수치 없음을 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "rollcall-ndaa-knocked-down",
+          "target": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+          "note": "직접 열람 — 2026-12-16 서스펜션 표결 205-216 부결, 반대 사유(이란전쟁 지출제한 조항·국방예산 규모를 둔 민주당 반발), 상원 전망 확인"
+        }
+      ],
+      "sources": [
+        {
+          "id": "aljazeera-usfk-cost",
+          "name": "Al Jazeera, \"What's the cost of US troops in S. Korea? Why Trump wants Seoul to pay more\"",
+          "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more",
+          "publishedAt": "2026-12-20",
+          "kind": "기사(2차보도, 정부통계 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-21T00:25:00Z"
+        },
+        {
+          "id": "thedefensepost-usfk-curb",
+          "name": "The Defense Post, \"US Curbs South Korea Troop Cut\" (FY2027 NDAA 협상문 분석)",
+          "url": "https://thedefensepost.com/2026/12/11/us-curbs-south-korea-troop-cut/",
+          "publishedAt": "2026-12-11",
+          "kind": "기사(법안 분석)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-21T00:25:00Z"
+        },
+        {
+          "id": "bloomberglaw-hr11244",
+          "name": "Bloomberg Government, \"BGOV Bill Analysis: H.R. 11244, FY 2027 Defense Authorization\"",
+          "url": "https://news.bloomberglaw.com/bloomberg-government-news/bgov-bill-analysis-h-r-11244-fy-2027-defense-authorization",
+          "publishedAt": "2026-12-15",
+          "kind": "기사(법안 분석, 일부 유료장벽)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-21T00:25:00Z"
+        },
+        {
+          "id": "koreatimes-opcon-experts",
+          "name": "The Korea Times(연합뉴스), \"Trump may view OPCON transfer as path to US troop withdrawal: experts\"",
+          "url": "https://www.koreatimes.co.kr/world/20261114/trump-may-view-opcon-transfer-as-path-to-us-troop-withdrawal-experts",
+          "publishedAt": "2026-11-14",
+          "kind": "기사(전문가 인터뷰)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-21T00:25:00Z"
+        },
+        {
+          "id": "bea-trade-oct2026",
+          "name": "U.S. Bureau of Economic Analysis, \"U.S. International Trade in Goods and Services, October 2026\"",
+          "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+          "publishedAt": "2026-12-08",
+          "kind": "1차자료(정부 공식 통계 보도자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-21T00:25:00Z"
+        },
+        {
+          "id": "koreatimes-fy2026-signed",
+          "name": "The Korea Times, \"Trump signs annual defense policy bill restricting USFK troop reduction\"",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/20251219/trump-signs-annual-defense-policy-bill-restricting-usfk-troop-reduction",
+          "publishedAt": "2025-12-19",
+          "kind": "기사(법안 서명 보도, 배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-21T00:25:00Z"
+        },
+        {
+          "id": "rollcall-ndaa-knocked-down",
+          "name": "Roll Call, \"NDAA is knocked down again in the House\"",
+          "url": "https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+          "publishedAt": "2026-12-17",
+          "kind": "기사(의회 표결 보도)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-21T00:25:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-22",
-      "checkedAt": "2026-10-22T00:13:41.565Z",
-      "status": "published",
-      "reportIds": [
-        "openai-agent-monitor-alert-suppression-2026-10-22"
-      ],
-      "reason": "10개 분야 로테이션상 AI/디지털기술(ai-work)이 10/10 이후 가장 오래 비어있었다(12일). 오늘 일간 브리핑의 핵심 활성 호(OpenAI 에이전트 탈주 사태, 6주째 22번째 진전)에서 새로 공개된 GPT-6.1 Sol·GPT-6 Astra의 정렬 모니터링 자체 무력화 사례를 OpenAI 공식 보고서(1차 자료) 및 9/16 misalignment 공개 프레임워크 기준과 대조해 확인했다. 검색·원문열기 합계 11회(성공 8·실패 3, 모두 openai.com/darkreading.com 접근 차단) 사용."
-    },
     {
       "date": "2026-10-23",
       "checkedAt": "2026-10-23T00:17:48.162Z",
@@ -24968,6 +25197,15 @@ const RESEARCH_DATA = {
         "bytedance-doubao-arr-maas-share-definition-2026-12-20"
       ],
       "reason": "12개 분야 중 '중국 AI'(china-ai)가 2026-12-08 이후 자동 심층조사 12건 중 한 번도 선정되지 않아 12일간(기준일 2026-12-20) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-19 22:33 UTC 기준) 18건은 전부 ai-infrastructure·energy-geopolitics·ai-work 세 분야에만 걸려 있어 일치하는 요청이 없었다. 2026-12-18 일간 브리핑의 '바이트댄스 대형모델 ARR 500억위안 돌파' 항목이 수치 전부를 '회사 자체 공개, 외부검증 없음'이라 명시한 점을 질문으로 좁혀, iFeng·EqualOcean으로 12/16 발표 원문을, IDC MaaS 보고서 인용기사(iFeng·新浪·虎嗅)로 유일한 제3자 수치(45.1%)의 실제 측정범위를, 虎嗅 7월 기사로 이전 ARR 수치(40억달러)의 산출방법 비공개 여부를, 钛媒体·Rhodium Group(신랑 재게재)으로 ARR 지표 신뢰성에 대한 업계 반대근거를 각각 직접 대조했다. 핵심 발견은 '화산엔진 MaaS 45.1%·1위'만 IDC라는 제3자 데이터가 있으나 이는 영상생성을 포함한 전체시장 기준이고, 알리클라우드가 주장하는 '언어모델 46.6%·1위'와는 분모가 달라 같은 보고서에서 두 '1위'가 동시에 성립한다는 점, 그리고 ARR 500억위안·토큰 400조개는 여전히 산출방법이 공개되지 않은 회사 자체 발표라는 점이다. 반대근거 탐색에서는 바이트댄스를 특정한 반박은 찾지 못했으나, 지푸AI 사례로 측정구간에 따라 같은 회사 ARR이 25% 이상 달라질 수 있다는 업계 전반의 방법론 비판과, 중국 7대 AI기업 ARR 합계가 OpenAI·Anthropic 합산의 약 10분의 1이라는 Rhodium Group의 비교를 확인해 한계에 반영했다. 검색·원문열기 합계 약 13회(WebSearch 4·WebFetch 9, opened 9·failed 0) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-21",
+      "checkedAt": "2026-12-21T00:40:00Z",
+      "status": "published",
+      "reportIds": [
+        "usfk-ndaa-agreed-reduction-loophole-2026-12-21"
+      ],
+      "reason": "12개 분야 중 '세계 정치 / 지정학'이 2026-12-09(saxony-anhalt-afd-premier-vote-mechanism) 이후 12일간(기준일 2026-12-21) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-20 22:51 UTC 기준) 18건은 전부 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 일치하는 요청이 없었다. 12/19~12/21 일간 브리핑이 이틀 연속 전한 트럼프 대통령의 주한미군 철수 위협과, 12/20 브리핑이 짧게만 적은 '국방수권법(NDAA)이 국방비를 이용한 감축을 제한하지만 국방장관 인증으로 가능하다'는 대목을 질문으로 좁혀, The Defense Post·Bloomberg Government로 FY2027 NDAA 협상문(2026-12-08 공개, 아직 미확정)의 '합의에서 벗어난' 단서 삭제를, Korea Times로 현재 유효한 FY2026년 법(2025-12-18 서명)의 그 단서 존재를, Roll Call으로 2026-12-16 하원 서스펜션 표결 205-216 부결(3분의2 미달)을, Korea Times(연합뉴스)로 CSIS 빅터 차 등 전문가의 '의회 장치만으로는 부족할 수 있다'는 평가를 각각 원문 대조했다. 핵심 발견은 지금 유효한 법이 '한미 합의를 벗어난' 감축만 제한하고 합의된 감축·전환에는 자금 제한이 적용되지 않는다는 점, 그리고 이 빈틈을 메우려는 FY2027년 강화 조항이 하원에서 거듭 처리되지 못해 아직 법이 되지 못했다는 점이다. 반대근거 탐색에서는 '의회 장치가 감축을 충분히 막는다'는 독립적 평가를 찾지 못했고, 오히려 전직 주한미군사령관을 포함한 전문가들도 의회 장치의 한계를 지적했다. 검색·원문열기 합계 17회(opened 8·failed 3, 그 외 WebSearch 6) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
