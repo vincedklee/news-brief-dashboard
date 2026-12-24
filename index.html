@@ -5300,7 +5300,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "fb7fc2532f65bdbacd98f6eca2bc50cacc3bdbc8b5cb9347045a372cace8124d",
+  "registryHash": "2e702f6da3923d6b3b644c56efa6769514b7ae43f68029ff9b343ec24669cdc3",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -25254,18 +25254,184 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-23T00:15:21Z"
         }
       ]
+    },
+    {
+      "id": "hormuz-gulf-supply-shock-vs-market-surplus-2026-12-24",
+      "ruleId": "energy-geopolitics",
+      "topic": "에너지 / 기후 / 자원",
+      "question": "호르무즈 해협·걸프 지역 유조선·시설 공격이 이어지며 IEA가 11월 세계 공급 230만b/d 감소를 확인했는데도, 국제유가는 왜 지속 상승 대신 하루 만에 급등·급락을 반복하는가 — IEA 12월 보고서의 \"공급 충격\"과 \"시장 잉여\" 전망은 어떻게 공존하는가?",
+      "basis": "12개 관심분야 중 '에너지 / 기후 / 자원'이 2026-12-12(eu-diversifyeu-solar-inverter-dependency-mechanism) 이후 자동 심층조사에서 한 번도 선정되지 않아 12일간(기준일 2026-12-24) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-23 23:31 UTC 기준)의 energy-geopolitics 항목이 호르무즈 해협 유조선 피격(사우디 자잔항·우스마니야 가스플랜트 공격 주장, UAE·이라크 인근 유조선 4척 피격)을 트리거로 쌓아두고 있었다. 2026-12-24 일간 브리핑의 핵심 2위 항목(트럼프 대통령이 이스라엘 총리와 회동 후 \"이란 공격 즉각 계획 없다\"고 밝히자 전날 3%대 급등했던 유가가 하루 만에 3%대 급락, 매체간 수치 일부 상충)이 이 급등락의 구조적 배경을 설명하지 않은 점을, 2026-12-11 발표된 IEA 12월 석유시장보고서의 11월 실제 공급·재고 수치와 연결해 검증했다. 기존 호르무즈 관련 자동조사 4건(10/2 통행량 지표격차, 10/6 통행료 주장, 11/3 재개방 제안, 11/13 공격주장 검증단계)은 모두 '주장 대 확인'이나 '지표 정의 차이'를 다뤄, 이번 '공급충격과 시장잉여 전망의 공존' 질문과 중복되지 않는다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-24",
+      "scope": "current",
+      "summary": "2026-12-22~24 국제유가 급등→급락 반전 사건을, 2026-12-11 발표된 IEA 12월 석유시장보고서의 11월 실제 세계 공급·걸프 수출·재고 수치, 그리고 같은 시기 유가 변동을 보도한 로이터 기사의 원문과 대조해 '공급 충격이 확인된 상태'와 '시장이 잉여로 보는 전망'이 어떻게 동시에 성립하는지 확인했다. 반대근거 탐색에서는 공급과잉이 리스크 프리미엄을 제한한다는 시각(Fitch, 배경자료)과, 호르무즈 실제 통과물량 자체가 기관마다 갈린다는 시각(로이터 칼럼, 배경자료)을 함께 대조했다.",
+      "learning": [
+        {
+          "title": "\"리스크 프리미엄\"은 재고·여유생산능력이 많을수록 오래 못 간다",
+          "text": "리스크 프리미엄이란 실제 공급 차질이 확정되지 않았는데도 \"차질이 생길 수 있다\"는 우려만으로 선물가격에 얹히는 웃돈이다. Fitch의 분석(2026-03-05, 배경자료)은 이 프리미엄이 오래 유지되려면 실제로 재고가 줄어야 하는데, 당시 세계 재고(82억 배럴)만으로도 호르무즈 선적이 전부 끊겨도 400일 이상 버틸 수 있고 OPEC+ 여유생산능력(430만b/d)과 사우디·UAE의 호르무즈 우회 송유관(합계 650만b/d)까지 있어 프리미엄이 \"관리 가능한 이벤트\" 수준에서 꺼진다고 봤다. IEA가 12월 보고서에서도 2026년 4분기·2027년 모두 \"잉여\" 전망을 유지한 것은 같은 논리 축(재고·여유생산능력이 충분하다는 판단)에 서 있다.",
+          "sourceIds": [
+            "fitch-paperjam-0305"
+          ]
+        },
+        {
+          "title": "호르무즈 \"통과 물량\" 자체가 추정치이고, 추정 기관마다 갈린다",
+          "text": "로이터 칼럼(2026-09-09, 배경자료)에 따르면 2026년 8월 31일 하루 미국 에너지장관은 \"1,700만b/d 이상 통과\"라고 말했지만, 같은 날 민간 추적업체 Kpler는 약 600만b/d로 추정해 3배 가까운 차이가 났다. 필자는 \"불확실성 자체가 펀더멘털이 됐다\"고 표현하며, 이런 측정 불일치(다크 크로싱·추적기관 간 정의 차이)가 사라지지 않는 한 가격에 잔존 프리미엄이 남는다고 봤다. 이는 \"공급과잉이 프리미엄을 누른다\"는 시각과 달리, \"물량을 확인할 수 없다는 사실 자체\"가 프리미엄을 지탱한다는 다른 메커니즘을 가리킨다.",
+          "sourceIds": [
+            "bairdmaritime-bousso-0909"
+          ]
+        },
+        {
+          "title": "IEA의 월간 수급균형은 \"이번 달 공급이 줄었다\"와 \"올해 전체는 잉여\"를 동시에 말할 수 있다",
+          "text": "IEA 월간 석유시장보고서는 그 달의 실제 생산·수출 증감(mb/d)과, 분기·연간 단위의 수급 전망(잉여/부족)을 별도로 집계한다. 12월 보고서는 11월 한 달의 세계 공급이 전월 대비 230만b/d 줄었다고 확인하면서도, 2026년 4분기와 2027년 전체는 여전히 공급이 수요를 웃도는 \"잉여\" 상태로 전망했다 — 다만 재고 재비축 수요가 그 잉여분을 상당 부분 흡수해 최종소비 기준보다 시장이 더 타이트해질 수 있다는 단서를 달았다. 그래서 \"이번 달 공급 충격이 확인됐다\"는 사실과 \"올해 시장은 잉여\"라는 전망이 같은 보고서 안에서 모순 없이 공존할 수 있다.",
+          "sourceIds": [
+            "ogj-iea-dec-2026"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "2026-12-11 발표된 IEA 12월 석유시장보고서는 11월 세계 석유공급이 전월 대비 230만b/d 줄어 1억310만b/d가 됐다고 집계했다 — 10월 증가분 대부분을 되돌린 수치이며, 중동 생산 감소가 전체 감소분의 절반 이상을 차지했다. 걸프 지역 원유 수출은 약 100만b/d 줄어 1,780만b/d로, 전쟁 전보다 28% 낮다. 호르무즈 해협 통과량은 1,180만b/d로 대체로 유지됐으나, 우회 항로 선적량은 88만b/d 줄어 600만b/d가 됐다.",
+          "sourceIds": [
+            "ogj-iea-dec-2026"
+          ]
+        },
+        {
+          "text": "같은 보고서는 2027년 세계 석유공급 전망을 종전 대비 130만b/d 하향해 1억690만b/d로 제시했다 — 안보 위험 증가와 내년도 OPEC+ 신규 생산목표 부재가 이유다. 2026년 공급은 500만b/d 감소한 뒤 2027년 560만b/d 회복될 것으로 전망했다. 재고는 10월 170만b/d(육상 기준) 증가했다가 11월에는 3,800만 배럴(약 130만b/d) 줄었고, 해상 부유재고도 9,500만 배럴 감소했다 — 다만 육상재고 자체는 여전히 전쟁 전 수준보다 4억1,900만 배럴 낮다.",
+          "sourceIds": [
+            "ogj-iea-dec-2026"
+          ]
+        },
+        {
+          "text": "2026-12-23(수) 종가는 브렌트유 배럴당 90.65달러(-3.25달러, -3.46%), WTI 81.29달러(-3.05달러, -3.62%)였다 — 전날(12/22) 트럼프 대통령이 방문한 이스라엘 총리와 회동 후 이란에 대한 \"즉각적 계획(immediate plan)\"이 없다고 밝히면서 전날 상승분을 대부분 반납했다. 같은 날 EIA가 발표한 미국 원유재고는 828,000배럴 증가했는데, 이는 애널리스트 예상(76만4,000배럴 감소)과 반대 방향이었다 — 수입 증가·수출 감소·정제가동률 상승이 원인으로 제시됐다.",
+          "sourceIds": [
+            "investing-reuters-1223"
+          ]
+        },
+        {
+          "text": "같은 기사는 하락과 반대 방향으로 작용한 요인도 함께 전했다 — 이라크 바스라 인근에서 유조선 3척이 드론 공격을 받았고, 이번 주 UAE·이라크 인근에서 최소 4척이 추가로 피격됐다. 호르무즈 인근 공격 여파로 세계 원유수출이 10월 고점 아래로 떨어졌으나, UAE 등 비OPEC+ 산유국의 공급 증가가 이를 일부 상쇄했다고 Vortexa 자료를 인용해 전했다. Mizuho는 이란 문제가 \"전쟁도 평화도 아닌(no war, no peace)\" 상태로 이어질 것으로 보면서, 미 해군의 이란 봉쇄는 유지되지만 걸프 지역에서 일정량의 원유 반출은 허용되고 있다고 평가했다.",
+          "sourceIds": [
+            "investing-reuters-1223"
+          ]
+        },
+        {
+          "text": "달러 강세(약 21개월 만의 고점 부근)도 비(非)미국 투자자에게 원유를 비싸게 만들어 하락 요인으로 작용했다고 같은 기사는 전했다. 연말 휴장을 앞둔 거래량이 얇은 점도 가격 변동폭을 키운 요인으로 함께 제시됐다.",
+          "sourceIds": [
+            "investing-reuters-1223"
+          ]
+        }
+      ],
+      "limitations": [
+        "Fitch 분석(2026-03-05)과 로이터 칼럼(2026-09-09)은 모두 오늘(12/24) 시점보다 몇 달 앞선 배경자료다 — \"공급과잉이 프리미엄을 제한한다\"는 논리와 \"측정 불확실성이 프리미엄을 지탱한다\"는 논리 모두 당시 수치(재고 82억 배럴, 여유생산능력 430만b/d, 호르무즈 추정치 격차)에 근거하며, 이 보고서는 이 수치들을 2026년 12월 시점에서 다시 검증하지 못했다.",
+        "IEA 12월 보고서의 수치는 11월 한 달의 월간 집계이며, 12/22~24에 보도된 이라크 바스라·UAE 유조선 피격은 다음 달(1월) 보고서에야 반영될 수 있다 — 공급 통계와 이번 주 가격 반응 사이에는 최소 몇 주의 시차가 있다.",
+        "반대근거 탐색에서 \"공급과잉이 프리미엄을 제한한다\"는 시각에 정면으로 반박하는 Rabobank·Sparta 등의 분석을 검색에서 발견했으나, 두 곳 모두 검색 발췌 수준으로만 확인됐고 원문을 직접 열람해 본문을 대조하지 못해 findings에는 넣지 않았다 — 반론이 없다는 뜻이 아니라, 이번 조사에서 원문 검증을 완료하지 못했다는 뜻이다.",
+        "호르무즈 해협의 실제 통과 물량 추정치가 기관(미 에너지부·Kpler·Vortexa)마다 다르다는 점은 기존 자동조사(10/2 hormuz-oil-flow-gap)에서 이미 확인된 사안이라 이번 조사에서는 재검증하지 않았다.",
+        "12/22~24 유조선 피격·공격 주장의 가해 주체는 이번 조사 시점까지 독립 검증되지 않았다 — 오늘 일간 브리핑도 \"공격 주체 미확인 패턴 지속\"이라고만 밝혔고, 이 보고서도 그 이상의 검증을 새로 하지 못했다."
+      ],
+      "insight": [
+        {
+          "label": "그래서 뭐?",
+          "text": "IEA가 11월 공급 충격(230만b/d 감소, 걸프 수출 28%↓)을 이미 확인했는데도 4분기·2027년 \"잉여\" 전망을 유지했다는 점과, 이번 주 가격이 외교적 발언 하나로 3%대 급락했다는 점을 겹쳐 보면, 지금 시장은 \"공급이 실제로 줄었다\"는 사실보다 \"앞으로도 계속 줄 것인가\"라는 기대 쪽에 더 민감하게 반응하는 것으로 읽힌다 — 미국-이란 충돌 재개 호의 86번째 진전.",
+          "sourceIds": [
+            "ogj-iea-dec-2026",
+            "investing-reuters-1223"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "IEA가 다음 달(1월) 보고서에서 걸프 수출을 12월 수치(17.8mb/d)보다 추가로 낮추거나, 2026년 4분기·2027년 전망을 잉여에서 균형·부족으로 바꾸면 \"시장이 공급충격을 과소평가하고 있다\"는 반대 해석이 힘을 얻는다. 반대로 다음 달에도 걸프 수출·재고가 12월 수준에서 안정되면 \"잉여가 프리미엄을 계속 누른다\"는 이번 해석이 유지된다.",
+          "sourceIds": [
+            "ogj-iea-dec-2026"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "12/22~24 유조선 피격의 실제 피해 규모·가해 주체는 여전히 공개되지 않았고, 이라크 바스라·UAE 피격이 IEA의 다음 집계에 얼마나 반영될지도 아직 알 수 없다. \"공급과잉론\"과 \"측정불확실성론\" 중 어느 쪽이 지금 가격을 더 설명하는지 직접 비교·검증한 원문도 이번 조사에서는 확보하지 못했다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "IEA 1월 보고서가 12월 사건(이라크 바스라·UAE 유조선 피격)을 반영해 걸프 수출(17.8mb/d)이나 2027년 공급전망(106.9mb/d)을 추가로 낮추는지, 그리고 그때도 4분기·2027년 \"잉여\" 기조를 유지하는지",
+      "nextCheck": "2027-01-20",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "ogj-iea-dec-2026",
+          "target": "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify",
+          "note": "직접 열람 — IEA 12월 석유시장보고서(2026-12-11 발표)를 인용한 기사 원문. 11월 세계공급 230만b/d 감소, 걸프수출 100만b/d 감소(28%↓), 호르무즈 통과량 1,180만b/d 유지, 2027년 공급전망 130만b/d 하향, 재고 증감 수치 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "iea-official-dec-report",
+          "target": "https://www.iea.org/reports/oil-market-report-december-2026",
+          "note": "HTTP 403 Forbidden — IEA 공식 페이지 직접 열람 실패. ogj.com의 인용 기사로 대체 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "iea-official-dec-report",
+          "target": "https://www.iea.org/reports/oil-market-report-december-2026/executive-summary",
+          "note": "HTTP 403 Forbidden — 요약 페이지도 접근 차단, 대체 경로 없음"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "investing-reuters-1223",
+          "target": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
+          "note": "직접 열람 — 2026-12-23 로이터 전재 기사 원문. 12/23 종가(브렌트·WTI)와 등락률, EIA 재고 수치, 트럼프 발언, 이라크·UAE 피격, Vortexa·Mizuho 인용 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "fitch-paperjam-0305",
+          "target": "https://en.paperjam.lu/article/oil-glut-record-stocks-make-hormuz-risk-a-sideshow-fitch",
+          "note": "직접 열람 — 2026-03-05자 Fitch 분석 인용 기사(배경자료). 세계재고 82억배럴·여유생산능력 430만b/d·우회송유관 수치, \"리스크 프리미엄이 공급과잉 때문에 오래 못 간다\"는 논리 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "bairdmaritime-bousso-0909",
+          "target": "https://www.bairdmaritime.com/amp/story/shipping/tankers/opinion-the-strait-of-hormuz-guessing-game-is-keeping-crude-prices-elevated",
+          "note": "직접 열람 — 2026-09-09 Reuters(Ron Bousso) 칼럼 원문(배경자료). 美에너지장관(1,700만b/d+) vs Kpler(약 600만b/d) 추정치 격차, \"불확실성 자체가 펀더멘털\" 주장 확인"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ogj-iea-dec-2026",
+          "name": "Oil & Gas Journal, \"IEA cuts 2027 oil supply forecast as disruptions intensify\" (IEA 12월 석유시장보고서 인용)",
+          "url": "https://www.ogj.com/general-interest/economics-markets/news/55424614/iea-cuts-2027-oil-supply-forecast-as-disruptions-intensify",
+          "publishedAt": "2026-12",
+          "kind": "기사(2차보도, IEA 공식보고서 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-24T00:15:49Z"
+        },
+        {
+          "id": "investing-reuters-1223",
+          "name": "Investing.com(로이터 전재), \"Oil prices fall slightly after Trump says no Iran attack plan\"",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
+          "publishedAt": "2026-12-23",
+          "kind": "기사(통신사 전재)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-24T00:15:49Z"
+        },
+        {
+          "id": "fitch-paperjam-0305",
+          "name": "Paperjam(en), \"Oil glut, record stocks make Hormuz risk a sideshow: Fitch\" (배경자료, 2026-03-05)",
+          "url": "https://en.paperjam.lu/article/oil-glut-record-stocks-make-hormuz-risk-a-sideshow-fitch",
+          "publishedAt": "2026-03-05",
+          "kind": "기사(2차보도, Fitch 분석 인용, 배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-24T00:15:49Z"
+        },
+        {
+          "id": "bairdmaritime-bousso-0909",
+          "name": "Baird Maritime(Reuters/Ron Bousso 칼럼), \"The Strait of Hormuz guessing game is keeping crude prices elevated\" (배경자료, 2026-09-09)",
+          "url": "https://www.bairdmaritime.com/amp/story/shipping/tankers/opinion-the-strait-of-hormuz-guessing-game-is-keeping-crude-prices-elevated",
+          "publishedAt": "2026-09-09",
+          "kind": "칼럼(통신사 기고, 배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-24T00:15:49Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-25",
-      "checkedAt": "2026-10-25T01:00:00Z",
-      "status": "published",
-      "reportIds": [
-        "eu-used-chinese-ev-tariff-loophole-2026-10-25"
-      ],
-      "reason": "10개 분야 로테이션상 산업/모빌리티/로봇이 10/15 이후 가장 오래 비어있었다(10일, 로테이션 한 바퀴 완료). 오늘 일간 브리핑의 산업/모빌리티/로봇 섹션 1위 항목(중고 중국산 전기차의 EU 관세·쿼터 회피)을 계기로, EU 신규 BEV 상계관세 규정과 EU 관세품목분류의 신규/중고 차량 정의(등록 6개월·주행 6,000km 기준)를 대조해 '왜 중고차가 관세를 피하는가'를 설명했다. 검색 10회·원문열기 11회(성공6·실패5), 합계 21회를 사용했다."
-    },
     {
       "date": "2026-10-26",
       "checkedAt": "2026-10-26T01:30:00Z",
@@ -25796,6 +25962,15 @@ const RESEARCH_DATA = {
         "anthropic-opus56-pretraining-block-internal-exemption-2026-12-23"
       ],
       "reason": "12개 분야 중 'AI/디지털기술'(ai-work)이 2026-12-11 이후 12일간(기준일 2026-12-23) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(2026-12-22 22:28 UTC 기준) 19건은 ai-infrastructure·ai-work(다른 질문)·energy-geopolitics에만 걸려 일치하는 요청이 없었다. 2026-12-22·12-23 일간 브리핑이 이틀 연속 전한 앤스로픽 오퍼스·소넷 5.6의 '경쟁 LLM 학습 차단' 제한과 #DeClaude 반발을, 12-22 브리핑이 '매체마다 기술이 엇갈려 교차검증을 완료하지 못했다'고 밝힌 대목을 질문으로 좁혀 앤스로픽 공식 발표문(2026-12-18)·RSP 업데이트(2026-12-10) 원문으로 검증했다. 핵심 확인 사항은 이 제한이 사전학습 데이터·토크나이저·아키텍처·옵티마이저·스케일링 연구에 한정되고 RL·커널작업은 당분간 제외된다는 점, 내부 연구모델 예외는 '통제 가능성' 차이가 근거라는 점, 그리고 6월 Fable 5때의 '보이지 않는' 방식을 이번엔 '보이는 fallback'으로 바꿨다고 앤스로픽 스스로 인정한 점이다. 반대근거 탐색에서는 안전 논거 자체를 반박하는 독립 기술분석은 찾지 못했으나, Musk·Delangue 등은 내부모델 예외를 '위선'이라 비판했다. 검색·원문열기 합계 약 14회(WebSearch 8·WebFetch 6, opened 5·failed 1) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-24",
+      "checkedAt": "2026-12-24T00:30:00Z",
+      "status": "published",
+      "reportIds": [
+        "hormuz-gulf-supply-shock-vs-market-surplus-2026-12-24"
+      ],
+      "reason": "12개 분야 중 '에너지 / 기후 / 자원'이 2026-12-12 이후 12일간(기준일 2026-12-24) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(2026-12-23 23:31 UTC 기준)의 energy-geopolitics 항목(호르무즈 유조선 피격 트리거)과, 2026-12-24 일간 브리핑의 핵심 2위 항목(유가 급등→급락 반전)을 연결해 IEA 12월 석유시장보고서(2026-12-11 발표) 원문 인용기사와 당일 가격보도 원문을 대조했다. 핵심 확인 사항은 IEA가 11월 세계공급 230만b/d 감소·걸프수출 28%↓를 이미 확인했으면서도 4분기·2027년 \"잉여\" 전망은 유지했다는 점, 그리고 12/23 유가 급락이 트럼프의 외교적 발언과 미 원유재고 예상외 증가가 겹친 결과였다는 점이다. 반대근거 탐색에서 \"공급과잉이 리스크 프리미엄을 제한한다\"(Fitch, 배경)와 \"호르무즈 통과물량 추정치 자체가 기관마다 갈린다\"(로이터 칼럼, 배경)는 서로 다른 두 설명을 함께 확인했다. 검색·원문열기 합계 약 10회(WebSearch 4·WebFetch 6, opened 4·failed 2) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
