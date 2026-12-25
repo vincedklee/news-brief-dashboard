@@ -5525,7 +5525,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "2e702f6da3923d6b3b644c56efa6769514b7ae43f68029ff9b343ec24669cdc3",
+  "registryHash": "fe51c59424502961b83f293e62553b95bfee86827e219009872c6887cd655582",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -25654,18 +25654,252 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-24T00:15:49Z"
         }
       ]
+    },
+    {
+      "id": "waymo-7000-fleet-safety-claim-selfreport-2026-12-25",
+      "ruleId": "industry-mobility",
+      "topic": "산업 / 모빌리티 / 로봇",
+      "question": "Waymo가 2026년 연례 리뷰에서 밝힌 '사람 운전자 대비 상해사고 84%·중상 이상 95% 감소'라는 안전성 주장은 정확히 무엇을 어떻게 비교한 수치이며, 같은 발표의 '차량 7,000대 돌파'는 왜 자사의 최근 연방 리콜 신고(4,488대)·독립 추적사이트 추정치(4,826대)보다 훨씬 많은가 — 두 수치 모두 외부에서 바로 검증하기 어려운 이유는 같은가?",
+      "basis": "12개 관심분야 중 '산업 / 모빌리티 / 로봇'(industry-mobility)이 2026-12-13(china-bev-12month-vs-ice-hybrid-crossover) 이후 12일간(기준일 2026-12-25) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-24 23:15 UTC 기준) 18건은 전부 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 대신 2026-12-25 일간 브리핑의 'Waymo, 2026년 연례 리뷰 공개' 항목이 '차량대수는 연방 신고자료보다 높아 격차에 대한 설명은 없었다'와 '부상사고는 사람 운전 대비 84% 적다고 자체 주장했다'를 각각 검증 없이 병기한 대목을, 두 수치가 왜 모두 회사 자체 발표에 머무르는지를 묻는 질문으로 좁혔다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-25",
+      "scope": "current",
+      "summary": "Waymo는 2026-12-22 연례 리뷰에서 상업서비스 도시 5→15개, 차량 '7,000대 이상', 주간 탑승 92.5만회, 사람 운전 대비 부상사고 84%·중상이상 95% 감소를 발표했다. 이 보고서는 안전성 수치가 어떤 벤치마크·보정을 거친 것인지를 Waymo 자체 안전성 허브 방법론 문서로, 차량대수 주장은 2026-11 NHTSA 리콜 신고(4,488대)·독립 추적사이트(4,826대)·과거 자체 발표(3월 약3,000대, 9월 4,000대 돌파)와 대조해 확인한다. 독립기관(IIHS)이 별도 방법론으로 산출한 수치, 전문가 비판도 반대근거로 대조했다.",
+      "learning": [
+        {
+          "title": "'사람 운전자 대비 X% 감소'는 집계 단위·보정 여부에 따라 달라지는 합성 수치다",
+          "text": "Waymo의 자체 안전성 허브는 '사람 벤치마크'를 주(州) 경찰 신고 사고기록과 차량주행거리(VMT) 데이터로 만들고, Waymo가 실제로 많이 주행한 도시의 비중이 크게 반영되도록 지역별로 재가중한다. 비교 단위도 사고 건수가 아니라 '사고에 연루된 차량 수'(vehicle-level) 기준이다. 또 부상사고에는 사람 쪽 과소보고를 보정하는 32% 보정치를 적용하지만, 중상이상·에어백전개 사고에는 보정을 적용하지 않는다 — 같은 발표 안에서도 지표마다 계산 방식이 다르다.",
+          "sourceIds": [
+            "waymo-safety-impact-hub"
+          ]
+        },
+        {
+          "title": "자발적 공개 데이터는 업계 전체와 비교할 근거가 못 된다",
+          "text": "자율주행차는 주행거리(VMT) 공개 의무가 없다. Waymo만 자발적으로 무인 주행거리·사고 데이터를 공개하고 다른 업체는 공개하지 않기 때문에, 2026년 보험안전협회(IIHS)의 독립 연구도 교차로 사고 비교를 Waymo 한 곳에만 한정해야 했다. IIHS 연구는 사람 쪽 경찰신고 사고 약 2,435만건 대 자율주행 사고 89건이라는 표본 크기 차이, 그리고 '서술형 사고기록을 사람이 일일이 코딩하는 방식'이 배치가 늘어날수록 지속 가능하지 않다는 점을 스스로 한계로 짚었다.",
+          "sourceIds": [
+            "jalopnik-iihs-waymo"
+          ]
+        },
+        {
+          "title": "리콜 신고 대수는 '전체 차량대수'와 다른 개념이다",
+          "text": "미국에서 자동차 리콜 신고(NHTSA Part 573)의 '잠재적 영향 대수'는 결함 가능성이 있는 특정 세대의 시스템을 탑재한 차량만 집계한다. 2026-11 Waymo 리콜 두 건이 밝힌 4,488대는 '5세대·6세대 자율주행 시스템을 탑재해 무인 운전이 가능한 차량'이라는 규제상 정의의 숫자이지, 회사가 보유한 시험차량·배치대기 차량까지 포함한 '총 차량대수'라는 보장은 없다. 두 숫자가 다른 것을 '숨기는 차량이 있다'는 뜻으로 단정할 수는 없지만, 회사가 '총 차량대수'를 정기적으로 공식 공개하지 않는 한 이 차이는 매번 추정에 의존할 수밖에 없다.",
+          "sourceIds": [
+            "carscoops-waymo-recalls",
+            "eletric-vehicles-fleet-tops-7000"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "Waymo 공식 블로그(2026-12-22)는 2026년 상업서비스 도시가 5개(피닉스·샌프란시스코·로스앤젤레스 등)에서 댈러스·덴버·휴스턴·라스베이거스·마이애미 등 15개로 늘었고, 차량은 '7,000대 이상'(over 7,000 vehicles), 발행일 직전 한 주 탑승은 92만5,000회 이상, 주행거리는 주당 700만마일 이상이라고 밝혔다. 차량대수의 집계 기준·집계 시점·산정 방식에 대한 설명이나 각주는 본문에 없다.",
+          "sourceIds": [
+            "waymo-blog-2026-year-in-review"
+          ]
+        },
+        {
+          "text": "같은 블로그는 안전성 수치로 '사람 운전자 대비 상해를 유발한 사고 84% 적음', '중상 이상 사고 95% 적음'을 제시했다. 비교 기준은 '동일 주행거리에서 사람 운전자와 비교'(compared to human drivers over the same distance)이며 과실 여부와 무관하게 집계했다고 밝혔다. 측정 기간은 '2026년 9월까지의 주행거리 기준'이고, 15개 서비스 도시 중 11개 도시만 대상이다. 사람 운전자 비교 데이터의 출처는 본문에 명시되지 않았다.",
+          "sourceIds": [
+            "waymo-blog-2026-year-in-review"
+          ]
+        },
+        {
+          "text": "Waymo의 별도 안전성 허브(Safety Impact)는 이 '사람 벤치마크'를 주 경찰 신고 사고기록과 VMT 데이터로 산출하며(Scanlon et al. 2024·Kusano et al. 2025 인용), 피닉스·샌프란시스코·로스앤젤레스·오스틴의 승용차·비고속도로 사고만 포함하고 Waymo의 실제 주행 비중으로 지역 가중치를 재조정한다(Chen et al. 2024 인용). 부상사고에는 사람 쪽 과소보고 32% 보정(Blincoe et al. 2023 인용)을 적용하지만 중상이상·에어백전개 사고에는 보정을 적용하지 않는다고 스스로 밝혔다. 전체 지역 합산 결과는 중상이상 0.01 대 0.23 IPMM(-94.77%), 부상사고 0.63 대 4.00 IPMM(-84.13%)이며, 페이지는 '오늘날 완벽한 애플투애플 비교는 존재하지 않는다'고 명시한다.",
+          "sourceIds": [
+            "waymo-safety-impact-hub"
+          ]
+        },
+        {
+          "text": "2026년 미국고속도로안전보험협회(IIHS)의 독립 연구(Jalopnik 보도, 2026-07-26)는 별도 방법론으로 2021~2024년 공도에서 자율주행 작동 중이던 사고 736건 중 경찰신고 기준에 맞는 159건(Waymo 89·Cruise 50·Zoox 10·기타 10)만 추려 분석했다. 그 결과 전체 사고관여율은 사람 대비 68% 낮고(도시별 피닉스 76%·샌프란시스코 35%·로스앤젤레스 71% 낮음, 오스틴은 표본이 작아 4% 높음), 단독사고는 85%·부상사고는 81% 낮았다. Waymo 자체 허브의 84%·95%와는 비교연도·도시·표본·보정방식이 달라 같은 수치로 볼 수 없다.",
+          "sourceIds": [
+            "jalopnik-iihs-waymo"
+          ]
+        },
+        {
+          "text": "반대근거 탐색에서 확인된 비판으로, 브루킹스연구소의 마크 매카시(Mark MacCarthy)는 Waymo의 자체 보고가 '종종 오해를 부른다'(often misleading)며 운행지역이 제한적이고 고속도로 운행 이력이 짧다는 점(고속도로가 사망·중상 사고의 상당수가 일어나는 구간)을 지적했다. 그는 Waymo 수치상 차량이 사람 운전자보다 덜 치명적으로 보인다는 점은 인정하면서도 '사람보다 안전하다고 말하는 것은 한 걸음 더 나간 주장'(a leap to say they're safer than humans)이라고 선을 그었다. 노스이스턴대 타스킨 파디르(Taskin Padir) 교수도 자율주행이 '모든 상황을 감당하는 수준'에는 아직 도달하지 못했다고 평가했다. 이 인터뷰는 2025-12-19 발행으로 이번 2026-12-22 발표를 직접 겨냥한 반응은 아니다.",
+          "sourceIds": [
+            "northeastern-waymo-safety"
+          ]
+        },
+        {
+          "text": "Waymo는 2026년 3월 차량이 도로 위에 약 3,000대, 9월에는 '4,000대를 넘었다'고 밝혔고, 12월 1일에는 구체적 수치 없이 '수천 대 규모로 확대했다'고만 말했다. 2026-11-19·20 제출된 NHTSA 리콜 신고 두 건(폐쇄차선 관련·경찰 수신호 관련)은 각각 '잠재적 영향 차량 4,488대'(5세대·6세대 자율주행 시스템 탑재분)라고 명시했다. 독립 집계 사이트 Robotaxi Tracker(주 등록·허가명단·목격정보 종합 추정)는 12월 중순 기준 4,826대로 추정했다(직전 90일간 592대 증가). 12월 22일 블로그의 '7,000대 이상'은 이 중 가장 최근 공식 수치(4,488대)보다 약 한 달 사이 2,500대 이상 늘어난 셈으로, Waymo는 이 격차나 7,000대에 시험·준비 중인 차량이 포함되는지를 설명하지 않았다. 한편 Semafor가 2025-10-19 익명 관계자를 인용해 Waymo가 차입한 50억달러를 활용해 2026년 말까지 8,000대를 목표로 했다고 전했으나, Waymo는 이 보도 당시 논평을 거부했고 2026-12-25 기준으로도 이 목표를 공식 확인한 적이 없다.",
+          "sourceIds": [
+            "carscoops-waymo-recalls",
+            "eletric-vehicles-fleet-tops-7000",
+            "eletric-vehicles-8000-miss"
+          ]
+        }
+      ],
+      "limitations": [
+        "NHTSA 리콜 보고서 원문(PDF, static.nhtsa.gov)은 바이너리 텍스트 추출이 되지 않아 직접 열람하지 못했다. 4,488대·세대 시스템 등 수치는 이를 인용한 2차 보도(Carscoops)로 대체 확인했다.",
+        "독립 추적사이트 Robotaxi Tracker의 방법론 페이지(robotaxitracker.com/methodology)는 403 오류로 직접 열람하지 못했다. 이 사이트는 비공식 커뮤니티 집계이며 공식 규제기관 데이터가 아니라는 점은 2차 보도로만 확인했다.",
+        "Axios의 IIHS 연구 원 보도는 403 오류로 직접 열람하지 못해, 같은 연구를 더 상세히 다룬 Jalopnik 기사로 대체 확인했다. 두 기사가 인용한 수치가 일치하는지는 Jalopnik 기사 내부에서만 대조했다.",
+        "반대근거 탐색에서 찾은 가장 구체적인 비판(Northeastern Global News, Mark MacCarthy·Taskin Padir 인터뷰)은 2025-12-19 발행으로, 2026-12-22 연례 리뷰의 '84%·95%' 수치 자체를 겨냥한 반응이 아니라 Waymo의 안전성 주장 전반에 대한 1년 전 평가다. 이번 특정 발표에 대한 독립 전문가의 반응은 발표 시점(12/22~12/25)이 최근이라 아직 찾지 못했다.",
+        "Waymo 자체 허브(84%·95%)와 IIHS 연구(68%·81%)는 비교 연도·대상 도시·표본·과소보고 보정 방식이 서로 달라, 두 수치를 직접 비교해 어느 쪽이 더 정확한지 판단할 근거를 찾지 못했다. 두 연구 모두 '사람보다 낮은 사고율'이라는 방향은 같다는 점만 확인했다.",
+        "Waymo가 '7,000대 이상'의 정확한 집계 기준(시험차량·배치대기차량 포함 여부, 집계 시점)을 공식적으로 밝힌 적이 없어, 이 보고서도 격차의 존재만 확인했을 뿐 그 원인을 Waymo 측 설명으로 확정하지 못했다.",
+        "IIHS 연구 자체가 '사람 벤치마크' 추정의 불확실성과 지역별 과소보고 차이 가능성을 인정한다고 밝혔으나, 그 구체적 수치는 Jalopnik 기사에 담기지 않아 확인하지 못했다."
+      ],
+      "insight": [
+        {
+          "label": "그래서 뭐?",
+          "text": "안전성 수치(84%·95%)와 차량대수(7,000대+) 모두, 방향성은 교차 확인되거나(독립 IIHS 연구도 '사람보다 낮은 사고율'이라는 결론은 공유) 공식 규제 신고와 비슷한 수준(4,488~4,826대)이지만, 정확한 숫자 자체는 Waymo가 자발적으로 공개한 데이터·설명에 의존하고 있어, 이번 연례 리뷰도 외부 검증보다 회사 자체 발표에 머무르는 부분이 여전히 크게 남아 있는 것으로 읽힌다.",
+          "sourceIds": [
+            "waymo-blog-2026-year-in-review",
+            "waymo-safety-impact-hub",
+            "jalopnik-iihs-waymo",
+            "carscoops-waymo-recalls"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "Waymo가 '7,000대'의 정확한 집계 기준을 공식 설명하거나 다음 분기 NHTSA 리콜·규제 신고에서 전체 차량대수가 실제로 7,000대에 근접한 수치로 확인되면, 또는 IIHS 같은 독립기관이 2026년 하반기 데이터로 안전성 수치를 재검증해 Waymo의 84%·95%와 같은 방향으로 수렴하면 이 판단은 약해진다.",
+          "sourceIds": [
+            "carscoops-waymo-recalls",
+            "jalopnik-iihs-waymo"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "Waymo는 1년 전 연례 리뷰에서 밝혔던 연간 누적 탑승 건수·서비스 시작 이후 총 탑승 건수, 그리고 스스로 세웠던 '주당 100만회' 목표의 달성 여부를 이번 2026년 연례 리뷰에서 언급하지 않았다. 8,000대라는 연내 목표도 Semafor 보도로만 알려졌을 뿐 회사가 직접 확인한 적이 없다.",
+          "sourceIds": [
+            "eletric-vehicles-fleet-tops-7000",
+            "eletric-vehicles-8000-miss"
+          ]
+        }
+      ],
+      "nextQuestion": "Waymo가 '7,000대 이상'의 정확한 집계 기준(시험·준비 중 차량 포함 여부)을 공식적으로 밝히는지, 그리고 다음 NHTSA 리콜·주 규제 신고에서 확인되는 차량대수가 이 수치에 얼마나 가까운지",
+      "nextCheck": "2027-02-25",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "waymo-blog-2026-year-in-review",
+          "target": "https://waymo.com/blog/2026/12/2026-year-in-review",
+          "note": "직접 열람 — 도시수·차량대수·탑승횟수·안전성 수치(84%·95%)와 비교기준·측정기간 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "waymo-safety-impact-hub",
+          "target": "https://waymo.com/safety/impact/",
+          "note": "직접 열람 — 사람 벤치마크 산출방법, 과소보고 보정, 지역가중치, 집계단위, 자체 한계 서술 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "eletric-vehicles-8000-miss",
+          "target": "https://eletric-vehicles.com/waymo/waymo-on-pace-to-miss-reported-8000-robotaxi-goal-by-more-than-3000/",
+          "note": "직접 열람 — NHTSA 리콜 4,488대, Robotaxi Tracker 4,826대, Semafor 8,000대 목표 보도 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "eletric-vehicles-fleet-tops-7000",
+          "target": "https://eletric-vehicles.com/waymo/waymo-fleet-tops-7000-robotaxis-as-weekly-rides-reach-925000/",
+          "note": "직접 열람 — '7,000대 이상'과 연방 신고자료 격차, 과거 수치(3월 약3,000대·9월 4,000대) 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "nhtsa-recall-pdf-26e035",
+          "target": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E035-7637.pdf",
+          "note": "PDF 바이너리 추출 실패(텍스트 레이어 없음) — NHTSA 리콜 원문을 직접 확인하지 못함"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "carscoops-waymo-recalls",
+          "target": "https://carscoops.com/2330419/waymo-issues-two-safety-recalls-same-day",
+          "note": "직접 열람 — 리콜 26E086·26E087의 4,488대·세대시스템·리콜사유 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "axios-iihs-waymo",
+          "target": "https://www.axios.com/2026/07/23/waymo-robotaxis-av-crash-study",
+          "note": "403 Forbidden — Axios의 IIHS 연구 원보도를 직접 열람하지 못함"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "jalopnik-iihs-waymo",
+          "target": "https://www.jalopnik.com/2222264/iihs-says-waymos-are-safer-than-human-drivers/",
+          "note": "직접 열람(반대근거·독립검증 탐색) — IIHS 연구 수치·표본·한계, 도시별 결과 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "northeastern-waymo-safety",
+          "target": "https://news.northeastern.edu/2025/12/19/waymo-automonous-vehicle-safety/",
+          "note": "직접 열람(반대근거 탐색) — MacCarthy·Padir 인터뷰, 'misleading'·'leap to say safer' 발언 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "robotaxitracker-methodology",
+          "target": "https://robotaxitracker.com/methodology",
+          "note": "403 Forbidden — Robotaxi Tracker의 집계 방법론을 직접 확인하지 못함"
+        }
+      ],
+      "sources": [
+        {
+          "id": "waymo-blog-2026-year-in-review",
+          "name": "Waymo 공식 블로그, \"From 5 cities to 15: A look back at 2026\"",
+          "url": "https://waymo.com/blog/2026/12/2026-year-in-review",
+          "publishedAt": "2026-12-22",
+          "kind": "1차자료(기업 공식 발표)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-25T00:15:00Z"
+        },
+        {
+          "id": "waymo-safety-impact-hub",
+          "name": "Waymo, \"Safety Impact\" 방법론·결과 페이지",
+          "url": "https://waymo.com/safety/impact/",
+          "publishedAt": "2026-12",
+          "kind": "1차자료(기업 공식 발표, 상시 갱신 페이지)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-25T00:25:00Z"
+        },
+        {
+          "id": "eletric-vehicles-8000-miss",
+          "name": "EV(Cláudio Afonso), \"Waymo on Pace to Miss Reported 8,000-Robotaxi Goal by More Than 3,000\"",
+          "url": "https://eletric-vehicles.com/waymo/waymo-on-pace-to-miss-reported-8000-robotaxi-goal-by-more-than-3000/",
+          "publishedAt": "2026-12-15",
+          "kind": "기사(2차보도, 규제신고·추적사이트 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-25T00:35:00Z"
+        },
+        {
+          "id": "eletric-vehicles-fleet-tops-7000",
+          "name": "EV(Cláudio Afonso), \"Waymo Fleet Tops 7,000 Robotaxis as Weekly Rides Reach 925,000\"",
+          "url": "https://eletric-vehicles.com/waymo/waymo-fleet-tops-7000-robotaxis-as-weekly-rides-reach-925000/",
+          "publishedAt": "2026-12-22",
+          "kind": "기사(2차보도)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-25T00:45:00Z"
+        },
+        {
+          "id": "carscoops-waymo-recalls",
+          "name": "Carscoops(Stephen Rivers), \"Waymo Issues Two Important Safety Recalls On The Same Day\"",
+          "url": "https://carscoops.com/2330419/waymo-issues-two-safety-recalls-same-day",
+          "publishedAt": "2026-11-30",
+          "kind": "기사(2차보도, 규제신고 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-25T00:55:00Z"
+        },
+        {
+          "id": "jalopnik-iihs-waymo",
+          "name": "Jalopnik(Justin Hughes), \"IIHS Claims Waymos Are Safer Than Human Drivers If You Squint Real Hard While Reading The Data\"",
+          "url": "https://www.jalopnik.com/2222264/iihs-says-waymos-are-safer-than-human-drivers/",
+          "publishedAt": "2026-07-26",
+          "kind": "기사(2차보도, 독립연구 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-25T01:05:00Z"
+        },
+        {
+          "id": "northeastern-waymo-safety",
+          "name": "Northeastern Global News(Cesareo Contreras), Waymo 안전성 주장에 대한 전문가 인터뷰 기사",
+          "url": "https://news.northeastern.edu/2025/12/19/waymo-automonous-vehicle-safety/",
+          "publishedAt": "2025-12-19",
+          "kind": "기사(전문가 인터뷰, 배경자료)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-25T01:10:00Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-26",
-      "checkedAt": "2026-10-26T01:30:00Z",
-      "status": "published",
-      "reportIds": [
-        "kif-demand-side-inflation-forecast-2026-10-26"
-      ],
-      "reason": "10개 분야 로테이션상 글로벌 경제/시장이 10/16(kospi-circuit-breaker-frequency) 이후 가장 오래 비어있었다(10일). 직전 3회차(에너지/기후/자원, 세계정치/지정학, 산업/모빌리티/로봇)와도 겹치지 않았다. 어제(10/25) 일간 브리핑의 한국금융연구원 '수요측 물가압력' 보고서를 계기로, 그 전제인 반도체 호황-소비 확대 경로를 KDI의 8월 경제전망 수정(1차 자료)과 대조해 검증했다. 검색 15회·원문열기 10회(성공9·실패2, KIF 사이트 접근 차단), 합계 25회를 사용했다."
-    },
     {
       "date": "2026-10-27",
       "checkedAt": "2026-10-27T00:16:39.044Z",
@@ -26196,6 +26430,15 @@ const RESEARCH_DATA = {
         "hormuz-gulf-supply-shock-vs-market-surplus-2026-12-24"
       ],
       "reason": "12개 분야 중 '에너지 / 기후 / 자원'이 2026-12-12 이후 12일간(기준일 2026-12-24) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(2026-12-23 23:31 UTC 기준)의 energy-geopolitics 항목(호르무즈 유조선 피격 트리거)과, 2026-12-24 일간 브리핑의 핵심 2위 항목(유가 급등→급락 반전)을 연결해 IEA 12월 석유시장보고서(2026-12-11 발표) 원문 인용기사와 당일 가격보도 원문을 대조했다. 핵심 확인 사항은 IEA가 11월 세계공급 230만b/d 감소·걸프수출 28%↓를 이미 확인했으면서도 4분기·2027년 \"잉여\" 전망은 유지했다는 점, 그리고 12/23 유가 급락이 트럼프의 외교적 발언과 미 원유재고 예상외 증가가 겹친 결과였다는 점이다. 반대근거 탐색에서 \"공급과잉이 리스크 프리미엄을 제한한다\"(Fitch, 배경)와 \"호르무즈 통과물량 추정치 자체가 기관마다 갈린다\"(로이터 칼럼, 배경)는 서로 다른 두 설명을 함께 확인했다. 검색·원문열기 합계 약 10회(WebSearch 4·WebFetch 6, opened 4·failed 2) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-25",
+      "checkedAt": "2026-12-25T01:20:00Z",
+      "status": "published",
+      "reportIds": [
+        "waymo-7000-fleet-safety-claim-selfreport-2026-12-25"
+      ],
+      "reason": "12개 관심분야 중 '산업 / 모빌리티 / 로봇'(industry-mobility)이 2026-12-13(china-bev-12month-vs-ice-hybrid-crossover) 이후 12일간(기준일 2026-12-25) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-24 23:15 UTC 기준) 18건은 전부 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 일치하는 요청이 없었다. 2026-12-25 일간 브리핑의 'Waymo, 2026년 연례 리뷰 공개' 항목이 '차량대수는 연방 신고자료보다 높아 격차에 대한 설명은 없었다'와 '사람 운전 대비 상해사고 84% 적음'을 검증 없이 병기한 대목을 질문으로 좁혀, Waymo 공식 블로그·안전성 허브(Safety Impact) 방법론 문서 원문으로 안전성 수치의 산출방식을, NHTSA 리콜 신고(4,488대)·Robotaxi Tracker(4,826대)를 인용한 2차보도로 차량대수 격차를 각각 원문 대조했다. 핵심 발견은 Waymo의 84%·95% 수치가 부상사고에만 32% 과소보고 보정을 적용하는 등 지표마다 보정방식이 다르고, 같은 발표의 '7,000대 이상'이 가장 최근 공식 리콜 신고(4,488대)보다 약 한 달 사이 2,500대 이상 늘어난 셈인데도 Waymo가 그 격차를 설명하지 않았다는 점이다. 반대근거 탐색에서는 독립기관 IIHS의 별도 연구(68%·81% 감소, 도시·표본·보정방식이 달라 직접비교 불가)와, 브루킹스연구소 마크 매카시의 '사람보다 안전하다는 것은 한 걸음 더 나간 주장'이라는 비판(2025-12, 배경자료)을 확인해 한계에 반영했다. 검색·원문열기 합계 약 17회(WebSearch 8·WebFetch 9, opened 7·failed 3) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
