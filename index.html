@@ -4614,7 +4614,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "378bce3065239923e3d6eaffed24e406af92abceab3ad59133f55ee3646f8d5d",
+  "registryHash": "8458dadeceec0f6379e0836beaac7cbf00373f081cb212caccf22ad407f1fe79",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -25745,18 +25745,281 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-28T01:40:00Z"
         }
       ]
+    },
+    {
+      "id": "nvidia-openai-100b-vs-30b-claim-2026-12-29",
+      "ruleId": "global-corporate-startups",
+      "topic": "글로벌 기업 / 스타트업 / 자본",
+      "question": "엔비디아의 '오픈AI 투자'는 1,000억달러인가 300억달러인가 — 두 수치는 같은 합의를 가리키는가?",
+      "basis": "12개 관심분야 중 '글로벌 기업 / 스타트업 / 자본'(global-corporate-startups)이 2026-12-17(perplexity-nvidia-circular-investment) 이후 12일간(기준일 2026-12-29) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-28 23:00 UTC 기준) 20건은 ai-work·energy-geopolitics·ai-infrastructure 세 분야에만 걸려 있어 일치하는 요청이 없었다. 대신 2026-12-29 일간 브리핑의 '엔비디아, 2026년 148건·700억달러 이상 스타트업 투자 집계 공개' 항목이 '오픈AI 몫은 집계 기준에 따라 300억~1,000억달러로 매체 간 상충'이라고만 적은 대목을, 두 수치가 실제로 같은 거래를 다르게 센 것인지 서로 다른 거래를 가리키는지 가르는 질문으로 좁혔다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-29",
+      "scope": "current",
+      "summary": "오늘 브리핑이 전한 엔비디아의 2026년 '148건·700억달러' 스타트업 투자 집계(CNBC·Dealroom, 12/23~24)에서 오픈AI 몫이 300억~1,000억달러로 매체마다 다르게 언급되는 이유를, 2025년 9월 엔비디아·오픈AI 공식 보도자료, 2025년 12월 엔비디아 CFO 발언, 2026년 2~3월 보도, 그리고 2026년 12월 9일 제출된 엔비디아 10-Q(SEC 공시) 원문으로 대조했다. 1,000억달러와 300억달러가 같은 거래의 다른 표현인지, 서로 다른 시점의 다른 합의인지를 확인했다.",
+      "learning": [
+        {
+          "title": "'의향서(letter of intent)'와 '확정계약(definitive agreement)'은 다른 구속력을 갖는다",
+          "text": "2025년 9월 엔비디아·오픈AI의 '최대 1,000억달러' 발표는 법적 구속력이 없는 의향서였고, 세부 조건은 '앞으로 몇 주 내' 확정하겠다고만 돼 있었다. 의향서는 양측이 방향에 합의했다는 뜻일 뿐, 실제 송금이나 지분 취득을 보장하지 않는다. 엔비디아 CFO는 2개월 뒤에도 '확정계약을 아직 완료하지 못했다'고 밝혔다. 이 때문에 1,000억달러는 발표 시점부터 '목표'였지 '집행액'이 아니었다.",
+          "sourceIds": [
+            "nvidianews-openai-100b",
+            "fortune-cfo-kress"
+          ]
+        },
+        {
+          "title": "'투자(지분 취득)'와 '보증(guarantee)'은 재무상 전혀 다른 약정이다",
+          "text": "지분투자는 회사 주식을 사들이는 것이고, 보증은 제3자의 부채·리스 의무를 대신 책임지겠다는 약속이다. 엔비디아의 2026년 12월 10-Q에서 '오픈AI'라는 이름이 등장하는 유일한 대목은 지분투자가 아니라 SB Energy Corp.의 리스(약 4.25GW IT 부하)에 대해 최대 1,050억달러까지 책임지는 보증 조항이다. 지분투자 약정 쪽은 회사명을 밝히지 않고 '어느 프런티어랩(a frontier lab)'으로만 표기돼 있어, 두 금액(보증 1,050억달러·투자 약정 200억달러)을 섞어 쓰면 안 된다.",
+          "sourceIds": [
+            "sec-10q-oct2026"
+          ]
+        },
+        {
+          "title": "기업 공시의 '약정(commitment)'과 실제 '집행(매입)'은 같은 분기라도 다른 숫자다",
+          "text": "엔비디아의 10-Q 현금흐름표는 2027회계연도 9개월간 지분증권 매입에 581억달러를 썼다고 밝히는데, 이는 실제로 현금이 나간 금액이다. 반면 '지분투자 약정 200억달러'는 아직 집행되지 않았지만 하기로 약속한 금액이다. CNBC·Dealroom이 전한 '148건·700억달러'는 집행 기준에 가깝고(581억+10/25~12/7 추가 110억≈691억), 5월 보도의 '400억달러'는 1~4월 약정 기준이어서 같은 해라도 집계 시점·기준이 다르면 합계가 달라진다.",
+          "sourceIds": [
+            "dealroom-news-70b-148",
+            "tnw-40bn-may2026"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "2025년 9월 22일 엔비디아·오픈AI 공식 보도자료는 '엔비디아가 오픈AI의 10GW 규모 데이터센터 구축에 맞춰 기가와트가 배치될 때마다 점진적으로 최대 1,000억달러를 투자할 의향'이라고 밝혔다(\"NVIDIA intends to invest up to $100 billion in OpenAI progressively as each gigawatt is deployed\"). 1차 기가와트는 2026년 하반기 Vera Rubin 플랫폼으로 가동한다고 했고, 금액을 나눈 구체적 분할 계획이나 지분 구조는 이 보도자료에 없었다.",
+          "sourceIds": [
+            "nvidianews-openai-100b"
+          ]
+        },
+        {
+          "text": "2025년 12월 2일 Fortune 보도에 따르면 엔비디아 CFO 콜레트 크레스(Colette Kress)는 실적 발표에서 '우리는 아직 확정계약을 완료하지 못했다(We still haven't completed a definitive agreement)'고 말했다. 같은 10-Q는 오픈AI·앤트로픽·인텔 투자 모두에 대해 '예상한 조건대로, 혹은 어떤 형태로든 투자가 완료된다는 보장이 없다'고 명시했다.",
+          "sourceIds": [
+            "fortune-cfo-kress"
+          ]
+        },
+        {
+          "text": "2026년 2월 19일 Benzinga(CNBC 인용) 보도에 따르면 엔비디아는 오픈AI의 당시 진행 중이던 펀딩라운드(사전 기업가치 7,300억달러)에 300억달러를 직접 지분투자하는 계약의 막바지 단계에 들어섰다. 기사는 이 300억달러가 배치 마일스톤과 연계되지 않은 거래로, 10GW 연동 1,000억달러 계획을 사실상 대체하는 것이라고 설명했다 — 병행이나 일부 축소가 아니라 대체로 서술됐다.",
+          "sourceIds": [
+            "finviz-benzinga-30b"
+          ]
+        },
+        {
+          "text": "2026년 3월 5일 모건스탠리 기술 컨퍼런스에서 젠슨 황 CEO는 '오픈AI에 1,000억달러를 투자할 기회는 아마 성사되지 않을 것(The opportunity to invest $100 billion in OpenAI is probably not in the cards)'이라고 말했다 — 오픈AI의 연내 기업공개(IPO) 추진으로 대규모 비공개 투자 기회가 곧 닫힌다는 점을 배경으로 들었다. 황 CEO가 이 발언에서 300억달러라는 숫자를 직접 언급하지는 않았다.",
+          "sourceIds": [
+            "yahoo-huang-100b-not-in-cards"
+          ]
+        },
+        {
+          "text": "2026년 12월 23~24일 CNBC 보도(Dealroom 데이터 인용)는 엔비디아가 2026년 148건의 펀딩라운드에 참여해 AI·데이터센터 기업에 최소 700억달러를 투자했다고 전했다(전년 97건) — \"Nvidia invested at least $70 billion into AI and data-centre companies in 2026, taking part in 148 funding rounds\". 같은 보도는 엔비디아가 오픈AI의 3월 1,220억달러 라운드에 참여했다고만 적었을 뿐, 그중 엔비디아 몫은 밝히지 않았다. Unite.AI는 이 라운드에서 엔비디아 몫을 300억달러로 특정하며 이는 Dealroom의 11월 12일 별도 분석에 근거한 것이라고 전했다.",
+          "sourceIds": [
+            "dealroom-news-70b-148",
+            "unite-ai-70b-148-30b"
+          ]
+        },
+        {
+          "text": "엔비디아가 2026년 12월 9일 제출한 10-Q(2026년 10월 25일 종료 분기, SEC EDGAR 원문 직접 대조)의 현금흐름표는 9개월간 지분증권 매입액을 581억달러로, 10월 25일~12월 7일 사이 추가로 110억달러를 더 매입·약정했다고 공시한다(합계 약 691억달러로 CNBC의 '700억달러'에 근접). 이 10-Q에서 '오픈AI'라는 이름이 나오는 대목은 지분투자가 아니라, 오픈AI 계열사(SB Energy Corp. 리스, 약 4.25GW IT 부하)에 대한 최대 1,050억달러 한도의 보증 조항 하나뿐이다. 지분투자 약정 200억달러는 회사명 없이 '어느 프런티어랩'으로만 표기돼 있어, 1,000억달러·300억달러 어느 쪽도 이 1차 공시에서 오픈AI 앞으로 직접 확인되지 않는다.",
+          "sourceIds": [
+            "sec-10q-oct2026"
+          ]
+        }
+      ],
+      "limitations": [
+        "엔비디아의 1차 공시(10-Q)는 오픈AI를 지분투자 상대방으로 이름 붙여 공시한 적이 없다 — 투자 약정은 전부 '프런티어랩' 등으로 익명화돼 있고, 오픈AI라는 이름이 나오는 유일한 곳은 리스 보증 조항이다. 따라서 '300억달러'·'1,000억달러' 모두 엔비디아 자체 공시가 아니라 소식통發 보도(CNBC)와 CEO 발언에 대한 매체의 해석에 의존한 숫자다.",
+        "CNBC 원문 기사를 직접 열람하지 못했다 — 검색에 CNBC 기사 URL 자체가 노출되지 않아 Dealroom·Unite.AI·TheNextWeb 등 CNBC 보도를 인용·종합한 2차 기사로만 확인했다. '148건·700억달러'·'300억달러 오픈AI 몫' 모두 CNBC 원문이 아닌 재인용 경로로 확인한 수치다.",
+        "Dealroom의 11월 12일 분석 페이지(dealroom.co/resources/nvidia-dealmaking/)를 직접 열람하지 못했다 — 300억달러가 'Dealroom의 11월 12일 분석에 따른 엔비디아 자체 보고 금액'이라는 설명은 Unite.AI의 재서술에 의존했고, Dealroom 원문으로 그 문구를 대조하지 못했다.",
+        "오픈AI의 3월 펀딩라운드 전체 규모가 출처마다 1,100억달러(Tom's Hardware, 본문 접근 제한으로 날짜·서술 확인 못함)와 1,220억달러(Dealroom·Unite.AI)로 다르게 나온다 — 두 수치가 같은 라운드의 다른 집계인지, 추가 유치로 금액이 늘어난 것인지 이번 조사에서 확정하지 못했다.",
+        "반대근거 탐색(2026년 12월 기준 1,000억달러 계획이 완전히 폐기됐는지, 혹은 오픈AI IPO 이후 추가 투자로 되살아날 가능성이 있는지)을 별도로 검색했으나, 2026년 3월 5일 황 CEO 발언 이후 이를 재확인하거나 뒤집는 공식 발표·보도를 찾지 못했다 — 반론이 없다는 판단이 아니라 이번 조사에서 발견하지 못했다는 뜻이다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "오늘 브리핑이 '매체 간 상충'으로 적은 오픈AI 몫(300억~1,000억달러)은, 숫자 집계 방식의 차이라기보다 서로 다른 시점의 서로 다른 합의를 함께 세는 데서 비롯된 것으로 풀이된다 — 2025년 9월의 '기가와트 연동 최대 1,000억달러' 의향서가 2026년 2월경 '300억달러 직접 지분투자'로 대체된 것으로 보이며, 12월 CNBC·Dealroom의 연간 집계에 실제로 녹아 있는 숫자도 300억달러 계열에 가깝다.",
+          "sourceIds": [
+            "nvidianews-openai-100b",
+            "finviz-benzinga-30b",
+            "dealroom-news-70b-148"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "엔비디아나 오픈AI가 '1,000억달러 투자를 재개·완료'한다고 공식 발표하거나, 엔비디아의 다음 10-Q가 오픈AI를 이름으로 명시한 지분투자 약정을 공시하면 '300억달러로 대체됐다'는 지금의 해석은 틀릴 수 있다.",
+          "sourceIds": [
+            "sec-10q-oct2026"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "엔비디아의 분기보고서 어디에도 오픈AI가 지분투자 상대방으로 이름이 나온 적이 없다 — 투자 쪽은 항상 '어느 프런티어랩'으로 익명화되고, 오픈AI 이름이 등장하는 유일한 대목은 리스 보증(1,050억달러 한도)뿐이다. 300억달러·1,000억달러 모두 엔비디아 1차 공시가 아니라 소식통發·CEO 발언發 수치라는 점은 정작 보도에서 거의 언급되지 않는다.",
+          "sourceIds": []
+        }
+      ],
+      "nextQuestion": "엔비디아의 다음 분기(2027회계연도 4분기) 10-Q가 오픈AI를 이름으로 명시한 지분투자 약정을 공시하는지, 또는 오픈AI의 IPO 서류(S-1)가 엔비디아 지분투자 금액을 확정하는지",
+      "nextCheck": "2027-01-29",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "asiae-cnbc-70b",
+          "target": "https://view.asiae.co.kr/en/article/2026122511584437255",
+          "note": "직접 열람 — 오늘 브리핑이 인용한 기사. '148건·700억달러' CNBC·Dealroom 집계, 오픈AI 1,220억달러 라운드 참여(엔비디아 몫 미기재) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "nvidianews-openai-100b",
+          "target": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems",
+          "note": "직접 열람 — 2025-09-22 공식 보도자료 원문, '최대 1,000억달러 점진적 투자(up to $100 billion progressively)' 문구와 10GW·1차 GW(2026 하반기) 조건 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "dealroom-news-70b-148",
+          "target": "https://dealroom.co/news/184649-nvidia-poured-70b-into-ai-across-148-rounds-in-2026/",
+          "note": "직접 열람 — Dealroom 뉴스 원문, '148건·700억달러' 문구와 오픈AI 1,220억달러 라운드 참여 사실(엔비디아 몫 미기재) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "unite-ai-70b-148-30b",
+          "target": "https://www.unite.ai/nvidia-invests-at-least-70b-in-2026-across-148-funding-rounds/",
+          "note": "직접 열람 — 오픈AI 몫을 300억달러로 특정하고 이를 Dealroom 11/12 분석 근거로 설명하는 대목, '참여만으로는 몫이 확정되지 않는다'는 Dealroom 설명 인용문 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "fortune-cfo-kress",
+          "target": "https://fortune.com/2025/12/02/nvidia-openai-deal-not-signed-yet-100-billion-rally-colette-kress/",
+          "note": "직접 열람 — CFO 콜레트 크레스의 '확정계약 미완료' 발언 원문 인용, 10-Q의 '투자 완료 보장 없음' 문구 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "finviz-benzinga-30b",
+          "target": "https://finviz.com/news/316796/nvidia-pivots-to-30-billion-direct-stake-in-openai-decoupling-from-100b-milestone-plan-as-sam-altman-hopes-to-remain-gigantic-customer",
+          "note": "직접 열람 — 2026-02-19, 300억달러 직접투자가 1,000억달러 마일스톤 계획을 대체한다는 서술, 올트먼의 '균열설 일축' 발언 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "yahoo-huang-100b-not-in-cards",
+          "target": "https://finance.yahoo.com/news/nvidia-ceo-jensen-huang-100b-123431494.html",
+          "note": "직접 열람 — 2026-03-05 모건스탠리 컨퍼런스에서 젠슨 황의 '1,000억달러 기회는 성사되지 않을 것' 원문 인용 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "tnw-40bn-may2026",
+          "target": "https://thenextweb.com/news/nvidia-40bn-ai-equity-investments-2026",
+          "note": "직접 열람 — 2026-05-10, 1~4월 약정 기준 400억달러 집계에서 오픈AI 300억달러(2월)가 전체의 약 75%·최대 단일 항목이라는 서술 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "sec-10q-oct2026",
+          "target": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "note": "직접 열람 — SEC EDGAR 10-Q 원문. 9개월 지분증권매입 581억달러, 10/25~12/7 추가 110억달러, 오픈AI 계열사 리스 보증 한도 1,050억달러, 지분투자 약정 200억달러는 '프런티어랩'으로 익명화된 사실을 본문에서 직접 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "tomshardware-openai-110b",
+          "target": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-raises-110-billion-in-largest-ever-private-tech-funding-round",
+          "note": "본문 대부분 미수신(제목 외 내용 거의 없음) — 1,100억달러 라운드 세부 내역·발행일 확인 실패"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "eweek-30b-plan",
+          "target": "https://www.eweek.com/news/nvidia-openai-30b-plan/",
+          "note": "403 Forbidden — '1,000억달러 계획 보류' 서술 원문 직접 대조 실패, finviz(Benzinga 재게재본)로 같은 내용 대체 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "aol-huang-100b",
+          "target": "https://www.aol.com/finance/nvidia-ceo-jensen-huang-100b-123431975.html",
+          "note": "404 Not Found — 같은 기사를 Yahoo Finance 게재본으로 대체 확인"
+        },
+        {
+          "outcome": "no_new_evidence",
+          "sourceId": "n/a",
+          "target": "WebSearch: Nvidia OpenAI $100 billion deal still alive additional investment 2026 after IPO future tranche",
+          "note": "반대근거 탐색 — 2026년 3월 황 CEO 발언 이후 1,000억달러 계획의 완전 폐기 여부나 IPO 이후 재개 가능성을 뒷받침·반박하는 2026년 12월 시점 보도를 찾지 못함(반론을 못 찾은 것과 반론이 없다는 판단은 다름)"
+        }
+      ],
+      "sources": [
+        {
+          "id": "asiae-cnbc-70b",
+          "name": "Asiae(아시아경제), \"Nvidia, the 'AI Central Bank,' Invests at Least KRW 93 Trillion This Year\" (CNBC 인용)",
+          "url": "https://view.asiae.co.kr/en/article/2026122511584437255",
+          "publishedAt": "2026-12-25",
+          "kind": "기사(CNBC 보도 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        },
+        {
+          "id": "nvidianews-openai-100b",
+          "name": "NVIDIA Newsroom, \"OpenAI and NVIDIA Announce Strategic Partnership to Deploy 10 Gigawatts of NVIDIA Systems\"",
+          "url": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems",
+          "publishedAt": "2025-09-22",
+          "kind": "1차자료(기업 공식 발표)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        },
+        {
+          "id": "dealroom-news-70b-148",
+          "name": "Dealroom News, \"Nvidia poured $70B into AI across 148 rounds in 2026\"",
+          "url": "https://dealroom.co/news/184649-nvidia-poured-70b-into-ai-across-148-rounds-in-2026/",
+          "publishedAt": "2026-12-24",
+          "kind": "기사(CNBC 보도 인용·데이터 제공사 게재)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        },
+        {
+          "id": "unite-ai-70b-148-30b",
+          "name": "Unite.AI, \"Nvidia Invests At Least $70B in 2026 Across 148 Funding Rounds\"",
+          "url": "https://www.unite.ai/nvidia-invests-at-least-70b-in-2026-across-148-funding-rounds/",
+          "publishedAt": "2026-12-24",
+          "kind": "기사(CNBC·Dealroom 보도 종합)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        },
+        {
+          "id": "fortune-cfo-kress",
+          "name": "Fortune, \"Nvidia's OpenAI deal still isn't signed, 2 months after $100 billion announcement sent stock rallying\"",
+          "url": "https://fortune.com/2025/12/02/nvidia-openai-deal-not-signed-yet-100-billion-rally-colette-kress/",
+          "publishedAt": "2025-12-02",
+          "kind": "기사(실적발표 발언 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        },
+        {
+          "id": "finviz-benzinga-30b",
+          "name": "Finviz(Benzinga 재게재), \"Nvidia Pivots To $30 Billion Direct Stake In OpenAI, Decoupling From $100B Milestone Plan...\"",
+          "url": "https://finviz.com/news/316796/nvidia-pivots-to-30-billion-direct-stake-in-openai-decoupling-from-100b-milestone-plan-as-sam-altman-hopes-to-remain-gigantic-customer",
+          "publishedAt": "2026-02-19",
+          "kind": "기사(소식통 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        },
+        {
+          "id": "yahoo-huang-100b-not-in-cards",
+          "name": "Yahoo Finance, \"Nvidia CEO Jensen Huang: $100B OpenAI Deal 'Probably Not in the Cards'\"",
+          "url": "https://finance.yahoo.com/news/nvidia-ceo-jensen-huang-100b-123431494.html",
+          "publishedAt": "2026-03-05",
+          "kind": "기사(CEO 발언 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        },
+        {
+          "id": "tnw-40bn-may2026",
+          "name": "TheNextWeb, \"NVIDIA tops $40bn in AI equity bets in 2026, anchored by $30bn OpenAI investment\"",
+          "url": "https://thenextweb.com/news/nvidia-40bn-ai-equity-investments-2026",
+          "publishedAt": "2026-05-10",
+          "kind": "기사(CNBC 보도 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        },
+        {
+          "id": "sec-10q-oct2026",
+          "name": "SEC EDGAR, NVIDIA Corporation Form 10-Q (기간 종료 2026-10-25, 제출일 2026-12-09)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "publishedAt": "2026-12-09",
+          "kind": "1차자료(SEC 공시)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-29T00:17:46Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-10-30",
-      "checkedAt": "2026-10-30T00:20:00Z",
-      "status": "published",
-      "reportIds": [
-        "china-ai-token-share-vs-revenue-2026-10-30"
-      ],
-      "reason": "12개 분야 중 '중국 AI'·'중국 반도체 산업'이 2026-09-21 이후 32건의 보고서 중 단 한 번도 선정되지 않아 가장 오래 비어있었다(둘 다 0회). 오늘(10/30) 일간 브리핑의 중국 AI 섹션 유일 항목(이차이글로벌, 딥시크 오픈라우터 호출량 3주·26주 연속 1위)이 본문에서 스스로 '지출 기준은 해외 모델이 앞선다'는 유보를 달아, 그 유보의 실제 크기와 오픈라우터 순위의 산정 방식을 검증했다. 검색·원문열기 합계 10회(전부 opened/실패 기록, 실패 1건은 fourweekmba.com 403 차단) 사용."
-    },
     {
       "date": "2026-10-31",
       "checkedAt": "2026-10-31T00:30:00Z",
@@ -26287,6 +26550,15 @@ const RESEARCH_DATA = {
         "sk-hynix-hbm4e-8hi-industry-first-claim-2026-12-28"
       ],
       "reason": "12개 관심분야 중 '한국 산업 / 정책 / SK'(korea-industry-sk)가 2026-12-16 이후 12일간(기준일 2026-12-28) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-27 23:16 UTC 기준) 18건은 ai-infrastructure·ai-work·energy-geopolitics에만 걸려 있어 일치하는 요청이 없었다. 2026-12-28 일간 브리핑의 'SK하이닉스, HBM4E 8단 조기 양산 돌입 — 업계 최초' 항목을 질문으로 좁혀, 전자신문·한국경제·Korea Times·Seoul Economic Daily의 당일 보도와 StockTitan의 발표문 인용 분석, 삼성전자 뉴스룸(5/29)·마이크론 실적콜(12/17) 관련 2차 보도를 원문 대조했다. 핵심 확인 사항은 SK하이닉스의 12/26 발표문 자체에는 '업계 최초' 표현이 없고(대신 'industry-leading'), 국내 매체가 제목에서 더 단정적으로 보도했다는 점, 그리고 삼성전자도 지난 5월 12단 샘플 출하를 '세계 최초'로 자평하며 8단·16단을 이미 로드맵에 올려놓은 점이다. 반대근거 탐색에서는 이번 '업계 최초' 주장 자체를 반박하는 자료는 찾지 못했다. 검색·원문열기 합계 약 19회(WebSearch 10·WebFetch 9, opened 7·failed 2) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-29",
+      "checkedAt": "2026-12-29T00:17:46Z",
+      "status": "published",
+      "reportIds": [
+        "nvidia-openai-100b-vs-30b-claim-2026-12-29"
+      ],
+      "reason": "12개 관심분야 중 '글로벌 기업 / 스타트업 / 자본'(global-corporate-startups)이 2026-12-17 이후 12일간(기준일 2026-12-29) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-28 23:00 UTC 기준) 20건은 ai-work·energy-geopolitics·ai-infrastructure 세 분야에만 걸려 있어 일치하는 요청이 없었다. 대신 2026-12-29 일간 브리핑의 '엔비디아, 2026년 148건·700억달러 이상 스타트업 투자 집계 공개 — 오픈AI 몫은 집계 기준에 따라 300억~1,000억달러로 매체 간 상충' 항목을 질문으로 좁혀, 엔비디아·오픈AI의 2025-09-22 공식 보도자료, 2025-12-02 CFO 발언 보도, 2026-02-19·2026-03-05 보도, 그리고 2026-12-09 제출된 엔비디아 10-Q(SEC EDGAR) 원문을 직접 대조했다. 핵심 발견은 1,000억달러가 2025년 9월 기가와트 연동 비구속 의향서였고 확정계약이 체결된 적이 없는 반면, 300억달러는 2026년 2월 이를 대체한 직접 지분투자로 보도됐다는 점, 그리고 엔비디아의 2026년 12월 10-Q에는 오픈AI가 지분투자 상대방으로는 전혀 등장하지 않고(투자 약정은 '프런티어랩'으로 익명화) 오직 리스 보증(1,050억달러 한도) 조항에서만 이름이 나온다는 점이다. 반대근거 탐색에서는 2026년 3월 황 CEO 발언 이후 1,000억달러 계획의 완전 폐기나 재개를 확인·반박하는 2026년 12월 시점 보도를 찾지 못했다. 검색·원문열기 합계 약 21회(WebSearch 8·WebFetch 13, opened 9·failed 3·no_new_evidence 1) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
