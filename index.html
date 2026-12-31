@@ -1207,25 +1207,90 @@
 .page:has([data-view="ai"][aria-pressed="true"]) .masthead > :not(.paper-topline) {display:none}
 .trend {font:14px/1.7 var(--sans);color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
 .trend small {color:var(--accent);font:600 12px/1.6 var(--mono);letter-spacing:.04em}
-.tr-top,.tr-tools {display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;padding:24px 0;border-bottom:3px double var(--ink)}
-.tr-top>div+div {font:13px/2 var(--mono);text-align:right}
-.trend h2 {font:700 clamp(52px,8vw,96px)/1.05 var(--serif);letter-spacing:-.065em;margin:0}
-.tr-split {display:grid;grid-template-columns:1fr 1.15fr;gap:4%;padding:30px 0;border-bottom:1px solid var(--hair)}
+.tr-top,.tr-tools {display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px}
+.tr-split,.tr-map {display:grid}
 .tr-feature h3 {font:700 clamp(22px,2.3vw,30px)/1.48 var(--serif);margin:12px 0}
 .trend p {font:16px/1.8 var(--serif);max-width:64ch}
-.tr-map {display:grid;grid-template-columns:23% repeat(7,1fr);gap:3px;margin:14px 0}
 .trend button {font:600 13px var(--sans);color:inherit;background:none;padding:7px 3px;cursor:pointer;border:0}
-.tr-map button {min-height:37px;font:12px var(--mono);padding:0;background:color-mix(in srgb,var(--ink) var(--density,0%),transparent)}
-.tr-map button:nth-child(8n+1){text-align:left;font:600 13px var(--sans)}
-.trend button:hover,.trend button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px}
-.trend .tr-note {font:13px/1.65 var(--sans);color:var(--muted)}
-.tr-tools {align-items:center;padding:15px 0;border-bottom:1px solid var(--ink)}
 .tr-tools strong {margin-right:auto}
+.tr-tools button:hover {background:var(--raise)}
 .tr-row {padding:18px 0;border-bottom:1px solid var(--hair)}
-.tr-row summary {display:grid;grid-template-columns:195px 1fr auto;cursor:pointer;align-items:baseline;gap:10px;font:17px/1.7 var(--serif)}
+.tr-row summary {display:grid;grid-template-columns:195px 1fr auto;align-items:baseline;gap:10px;font:17px/1.7 var(--serif)}
 .tr-row summary:after {content:'+'}
 .tr-row[open] summary:after {content:'−'}
-@media(max-width:800px){.tr-split{grid-template-columns:1fr;gap:24px}.tr-top>div+div{text-align:left}.tr-row summary{grid-template-columns:1fr auto}.tr-row small{grid-column:1/-1}.tr-map button{font-size:clamp(9px,2.6vw,12px)}.tr-map button:nth-child(8n+1){font-size:11px}.workspace-nav{gap:10px}.workspace-nav button{font-size:12px}}
+@media(max-width:850px){.tr-row summary{grid-template-columns:1fr auto}.tr-row small{grid-column:1/-1}}
+:root {--tr-pine:#113d36;--tr-mint:#a9e8c7;--tr-white:#f7faf2;--tr-base:#35785d;--tr-from:var(--tr-pine);--tr-text:var(--tr-white)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--tr-from:#6cbf9d;--tr-text:#071d16;--tr-base:#539d81}}
+:root[data-theme="dark"]{--tr-from:#6cbf9d;--tr-text:#071d16;--tr-base:#539d81}
+.page:has(.trend){max-width:1210px;padding-top:14px}
+.page:has(.trend) .masthead{border:0}
+.page:has(.trend) .paper-topline{border:0;padding:0;font:12px var(--sans)}
+.page:has(.trend) .paper-topline span{font-size:0}
+.page:has(.trend) .paper-topline span:before{content:"Daily Signal";font:700 21px Georgia,serif;letter-spacing:-.04em;color:var(--ink)}
+.page:has(.trend) .workspace-nav{gap:26px;border:0}
+.page:has(.trend) .workspace-nav button{padding:12px 0 10px}
+.tr-top{isolation:isolate;position:relative;overflow:hidden;background:var(--tr-pine);color:var(--tr-white);align-items:center;border:0;padding:28px 38px;margin-top:10px}
+.tr-top svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;color:var(--tr-mint)}
+.tr-top small{color:var(--tr-mint);letter-spacing:.17em;font-size:11px}
+.trend h2{font:normal clamp(56px,6vw,86px)/1.1 Georgia,serif;letter-spacing:-.055em}
+.tr-top .tr-stats{display:flex;gap:30px;font:13px var(--sans);text-align:left}
+.tr-stats span{display:grid;gap:5px;color:var(--tr-mint)}
+.tr-stats b{color:var(--tr-white);font:500 38px/1.2 var(--mono);letter-spacing:-.05em}
+.tr-split{grid-template-columns:1fr 1.2fr;gap:0;padding:34px 0}
+.tr-feature{padding-right:36px;border-right:1px solid var(--hair)}
+.tr-feature h3{letter-spacing:-.04em;line-height:1.45}
+.tr-feature p{color:var(--ink-soft);margin:14px 0}
+.tr-feature .src{display:inline-block;margin-top:10px}
+.tr-chart{padding-left:36px;min-width:0}
+.tr-cap{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.tr-cap h3{margin:0;font:700 21px var(--serif);letter-spacing:-.045em}
+.tr-cap span{font:12px var(--mono);color:var(--muted)}
+.tr-map{grid-template-columns:22% repeat(var(--days),minmax(0,1fr));gap:5px;margin:12px 0}
+.tr-map button{padding:0;white-space:nowrap;border-radius:4px;min-height:44px;font:600 14px var(--mono);font-variant-numeric:tabular-nums}
+.tr-map button[data-day=""]{text-align:left;padding-left:5px;font:600 13px var(--sans)}
+.tr-map button[data-g="-1"]{min-height:30px;font:12px var(--mono);color:var(--muted)}
+.tr-map button[data-heat]{background:color-mix(in srgb,var(--tr-base) var(--density),var(--raise))}
+.tr-map button[data-heat="low"]{background:color-mix(in srgb,var(--tr-base) var(--strength),var(--ground))}
+.tr-map button[data-heat="high"]{background:color-mix(in srgb,var(--tr-from) var(--strength),var(--tr-base));color:var(--tr-text)}
+.tr-map button[aria-pressed=true],.tr-map button:hover,.tr-tools button[aria-pressed=true]{background:var(--accent-bg);color:var(--accent);outline:1px solid var(--accent);outline-offset:-1px}
+.tr-map button[data-g="-1"][data-day=""][aria-pressed=true]{background:none;outline:none;color:var(--accent)}
+.tr-chart details{font:12px/1.6 var(--sans);color:var(--muted)}
+.trend summary{cursor:pointer}
+.tr-tools{border-top:2px solid var(--ink);padding:12px 0;border-bottom:1px solid var(--hair)}
+.tr-tools strong{font:700 17px var(--sans)}
+.tr-tools button{padding:8px 11px;border-radius:3px}
+.tr-row summary:after{font:20px var(--mono);color:var(--muted)}
+.tr-row:hover{background:var(--raise)}
+.tr-row small{color:var(--muted)}
+.tr-row summary b{font-weight:600}
+@media(min-width:721px) and (max-width:1340px){.page:has(.trend) .paper-topline{padding-right:65px}}
+@media(max-width:1000px){.tr-top svg{opacity:.45}.tr-top .tr-stats{gap:14px}}
+@media(max-width:850px){
+.tr-split{grid-template-columns:1fr;gap:24px;padding:24px 0}
+.tr-chart{grid-row:1;padding:0}
+.tr-feature{padding:20px 0 0;border-right:0;border-top:1px solid var(--hair)}
+.tr-top{padding:22px;gap:16px}
+.tr-top .tr-stats{gap:20px}
+.tr-stats b{font-size:28px}
+.page:has(.trend){padding:16px}
+.page:has(.trend) .workspace-nav{gap:16px}
+.tr-map{gap:3px}
+.tr-map button{min-height:36px;font-size:12px}
+.tr-map button[data-g="-1"]{font-size:clamp(9px,2.55vw,12px)}
+.tr-map button[data-day=""]{font-size:11px;padding:0;letter-spacing:-.04em}
+.tr-cap h3{font-size:18px}
+.tr-cap span{font-size:10px}
+.tr-tools{gap:4px}
+.tr-tools strong{font-size:13px}
+.tr-tools button{font-size:12px;padding:7px 4px}
+}
+@media(max-width:600px){
+.tr-top .tr-stats{width:100%;gap:24px;font-size:11px}
+.tr-top svg{width:112%;left:36%;opacity:.52;height:78%}
+.tr-stats span{display:flex;align-items:baseline;gap:6px}
+.tr-stats b{font-size:21px}
+.tr-top small{font-size:9px}
+}
 </style>
 <style>
   .themetoggle {
@@ -28788,19 +28853,24 @@ function renderTrend(){
   const rows=trendRows(), days=BRIEFINGS.map(b=>b.date).reverse();
   const visible=rows.filter(r=>(trendGroup<0||r.group===trendGroup)&&(!trendDay||r.date===trendDay)&&(!trendUpdates||r.status==='update'));
   const lead=visible.find(r=>r.date===visible[0].date&&r.topRank)||visible.find(r=>r.date===visible[0].date&&r.body)||visible[0];
-  const btn=(label,g,d,active,style='')=>`<button data-g="${g}" data-day="${d}" aria-pressed="${active}" style="${style}">${label}</button>`;
+  const btn=(label,g,d,active,density=null)=>`<button ${density!==null?'data-heat="'+(density>=48?'high':'low')+'"':''} data-g="${g}" data-day="${d}" aria-pressed="${active}" style="--strength:${density>=48?(density-48)*2:density||0}%">${label}</button>`;
   const matrix=trendTracks.map(([name],g)=>days.map(d=>rows.filter(r=>r.group===g&&r.date===d).length));
   const peak=Math.max(1,...matrix.flat());
   const stamp=r=>esc(r.date.slice(5).replace('-','/'))+' · '+trendTracks[r.group][0]+(r.status==='update'?' · 후속':'');
   $('home').innerHTML=`<div class="trend">
-    <div class="tr-top"><div><small>DAILY SIGNAL　 /　 TECHNOLOGY</small><h2>AI Trend</h2></div>
-    <div>${days[0]} — ${days.at(-1)}<br>최근 ${days.length}회　·　관련 기사 ${rows.length}건　·　후속 ${rows.filter(r=>r.status==='update').length}건</div></div>
+    <div class="tr-top">
+      <svg aria-hidden="true" viewBox="0 0 1100 170" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width=".85">
+        ${Array.from({length:40},(_,i)=>`<path opacity="${.25+i*.011}" d="M 160 ${195+i*2} C 360 ${190-i*5} 398 ${-100+i*8} 540 ${72+i*2} S 716 ${155-i*6} ${805+i*2} -32"/>`).join('')}
+      </svg>
+      <div><small>TECHNOLOGY　 /　 ${days.at(-1).replaceAll('-','.')}</small><h2>AI Trend</h2></div>
+      <div class="tr-stats"><span>브리핑 수<b>${days.length}</b></span><span>관련 기사<b>${rows.length}</b></span><span>후속 기사<b>${rows.filter(r=>r.status==='update').length}</b></span></div>
+    </div>
     <div class="tr-split"><div class="tr-feature" aria-live="polite"><small>${lead?stamp(lead):'선택 결과'}</small>
     ${lead?`<h3>${esc(lead.title)}</h3><p>${esc(lead.change||lead.body||'')}</p>${lead.change&&lead.body?`<details><summary>기사 요약</summary><p>${esc(lead.body)}</p></details>`:''}${renderSources(lead.sources)}`:'<p>조건에 맞는 기사가 없습니다.</p>'}</div>
-    <div><small>주제별 수록 건수　/　브리핑 날짜</small>
-    <div class="tr-map">${btn('전체',-1,'',trendGroup<0&&!trendDay)}${days.map(d=>btn(d.slice(5).replace('-','/'),-1,d,trendGroup<0&&trendDay===d)).join('')}
-    ${matrix.map((line,g)=>btn(trendTracks[g][0],g,'',trendGroup===g&&!trendDay)+line.map((n,j)=>btn(n||'·',g,days[j],trendGroup===g&&trendDay===days[j],'--density:'+(n?8+34*n/peak:0)+'%')).join('')).join('')}</div>
-    <p class="tr-note">주제나 날짜, 숫자를 누르면 해당 기사를 볼 수 있습니다. 중국 AI 섹션과 제목·기업명에 AI 관련 키워드가 있는 기사를 제목 기준으로 한 번씩 분류했습니다. 점은 0건입니다.</p></div></div>
+    <div class="tr-chart"><div class="tr-cap"><h3>주제별 흐름</h3><span>${days[0].slice(5).replace('-','/')} – ${days.at(-1).slice(5).replace('-','/')}　·　기사 수</span></div>
+    <div class="tr-map" style="--days:${days.length}">${btn('전체',-1,'',trendGroup<0&&!trendDay)}${days.map(d=>btn(d.slice(5).replace('-','/'),-1,d,trendGroup<0&&trendDay===d)).join('')}
+    ${matrix.map((line,g)=>btn(trendTracks[g][0],g,'',trendGroup===g&&!trendDay)+line.map((n,j)=>btn(n||'·',g,days[j],trendGroup===g&&trendDay===days[j],n?6+86*n/peak:0)).join('')).join('')}</div>
+    <details><summary>기사 집계 기준</summary><p class="tr-note">중국 AI 섹션과 제목·기업명에 AI 관련 키워드가 있는 기사를 제목 기준으로 한 번씩 분류했습니다. 점은 0건입니다.</p></details></div></div>
     <div class="tr-tools"><strong>${trendDay||'전체 기간'}　/　${trendTracks[trendGroup]?.[0]||'모든 주제'}　${visible.length}건</strong><button id="tr-up" aria-pressed="${trendUpdates}">후속만 보기</button><button id="tr-clear">초기화</button></div>
     ${visible.filter(r=>r!==lead).map(r=>`<details class="tr-row"><summary><small>${stamp(r)}</small><b>${esc(r.title)}</b></summary>${r.change?`<p class="change">달라진 점 · ${esc(r.change)}</p>`:''}${r.body?`<p>${esc(r.body)}</p>`:''}${renderSources(r.sources)} ${researchButton('article',r.title)}</details>`).join('')}</div>`;
   $('home').querySelectorAll('[data-g]').forEach((b,k)=>{
