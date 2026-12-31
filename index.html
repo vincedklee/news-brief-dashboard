@@ -5535,7 +5535,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "aa75dfe6fb84e144a87c7409777049529e0c384187e08cadb5b9a1369cf36b40",
+  "registryHash": "97cd853c91eaea0d5bf8565072839112daddfb0937c452fcde5d5042288459f5",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -27151,18 +27151,224 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-30T00:16:24Z"
         }
       ]
+    },
+    {
+      "id": "ndis-fraud-2-5b-savings-claim-verifiability-2026-12-31",
+      "ruleId": "society-culture-consumer",
+      "topic": "사회 / 문화 / 소비",
+      "question": "호주 NDIS 사기 단속의 '총 25억달러 절감' 발표는 실제로 무엇을 측정한 숫자인가?",
+      "basis": "12개 관심분야 중 '사회 / 문화 / 소비'(society-culture-consumer)가 2026-12-19 이후 12일간(기준일 2026-12-31) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-30 18:54 UTC 기준) 18건은 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 일치하는 요청이 없었다. 대신 2026-12-28 일간 브리핑의 '사회 / 문화 / 소비' 섹션 '호주 NDIS(장애인보험제도) 사기 단속, 2026년 역대 최다 9명 수감 — 누적 23명·총 25억달러 환수 주장' 항목이 '총 25억달러 환수'라고만 전하고 그 금액이 실제 회수된 돈인지, 예방된 지출 추정치인지는 설명하지 않은 대목을 질문으로 좁혔다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-31",
+      "scope": "current",
+      "summary": "2026-12-27(일) 호주 연방정부·NDIS 사기단속 태스크포스(Fraud Fusion Taskforce)가 발표한 '2022년 11월 이후 누적 23건 유죄판결·25억달러 절감'이라는 수치를, 같은 발표를 다룬 ABC News·Grafa·The Nightly 세 독립 매체의 기사를 대조해 그 구성과 신뢰도를 확인했다. '절감(savings)'과 '환수(recovered)'가 같은 뜻으로 쓰였는지, 누적 집계가 매체마다 일치하는지를 중심으로 봤다.",
+      "learning": [
+        {
+          "title": "'절감 추정치'와 '실제 환수액'은 다른 개념이다",
+          "text": "정부가 발표한 25억달러는 '절감(savings)'이라는 표현으로 제시됐지만, ABC가 장관에게 구체적 내역을 요청했을 때 장관은 금액의 세부 구성을 제시하지 못했다. 장관의 설명은 '일부는 납세자에게, 일부는 자원이 필요한 수급자에게 돌아갔다'는 수준에 그쳤다. 장애인 단체(ADA)의 Geoff Rowe는 부정 사용된 자금이 자동으로 다시 채워지는 것은 아니라고 지적했다 — 즉 '절감했다'는 발표가 곧 그 돈이 실제로 수급자에게 되돌아갔다는 뜻은 아니다.",
+          "sourceIds": [
+            "abc-ndis-record-jailed"
+          ]
+        },
+        {
+          "title": "같은 발표를 다룬 보도끼리도 누적 집계가 맞지 않는다",
+          "text": "ABC가 전한 연도별 유죄판결 건수(2022년 2건·2023년 1건·2024년 7건·2025년 3건·2026년 9건)를 더하면 22건인데, 같은 기사의 누적치는 23건으로 적혀 있어 1건의 차이가 설명 없이 남는다. 이는 정부 발표 자료를 받아쓴 기사 한 건 안에서도 누적 수치 검산이 맞지 않을 수 있음을 보여준다.",
+          "sourceIds": [
+            "abc-ndis-record-jailed"
+          ]
+        },
+        {
+          "title": "'사기 단속 절감액'과 'NDIS 전체 지출 억제 목표'는 규모가 다른 별개 수치다",
+          "text": "같은 2026-12-27 발표를 다룬 The Nightly 기사는 사기단속과 무관하게 2026-27 연방예산이 'NDIS 성장 지출을 4년간 378억달러 줄이는' 목표를 잡고 있다고 함께 전했다. 사기 적발로 인한 25억달러(2022-2026 누적)와 예산 전체의 378억달러(4년 목표)는 측정 대상과 기간이 전혀 다른 수치라, 두 숫자를 섞어 'NDIS가 절감하고 있다'는 식으로 뭉뚱그리면 실제 사기 단속의 기여분을 과장하게 된다.",
+          "sourceIds": [
+            "thenightly-ndis-record-year"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "ABC News(12/27)에 따르면 NDIS 장관 Jenny McAllister는 2022년 11월 태스크포스 출범 이후 2026년 9월 30일까지 누적 25억달러를 '절감'했다고 발표했다. 장관은 \"Some of that returned to the taxpayer, some of that returned to the participants who need those resources\"라고만 설명했고, 기사는 장관이 이 금액의 세부 내역을 제시하지 못했다고 전했다.",
+          "sourceIds": [
+            "abc-ndis-record-jailed"
+          ]
+        },
+        {
+          "text": "같은 기사에서 야당(Dan Tehan)은 이런 절감이 더 일찍 가능했을 것이라고 비판했고, 장애인 단체 Australian Federation of Disability Organisations의 Geoff Rowe는 부정 사용된 자금이 자동으로 참여자에게 다시 채워지는 것은 아니라고 말했다.",
+          "sourceIds": [
+            "abc-ndis-record-jailed"
+          ]
+        },
+        {
+          "text": "ABC News는 누적 유죄판결을 23건이라 전했으나, 같은 기사가 제시한 연도별 내역(2022년 2건·2023년 1건·2024년 7건·2025년 3건·2026년 9건)을 합산하면 22건으로, 1건의 차이가 기사 안에서 설명되지 않는다.",
+          "sourceIds": [
+            "abc-ndis-record-jailed"
+          ]
+        },
+        {
+          "text": "Grafa(12/28)도 같은 발표를 '누적 23건 유죄판결·25억달러 절감'으로 전했지만, 역시 절감액이 어느 기간·어떤 항목을 포함하는지는 밝히지 않았다. Grafa 기사가 함께 소개한 연계 기사 제목에는 'NDIS 4년간 382억달러 삭감 계획'이라는, 사기단속과는 성격이 다른 전체 예산안 수치도 등장해 독자가 두 수치를 혼동할 여지가 있었다.",
+          "sourceIds": [
+            "grafa-ndis-23-25b"
+          ]
+        },
+        {
+          "text": "The Nightly(12/27)는 같은 발표를 '유죄판결의 약 9/10이 실형(수감)으로 이어졌다'·'2026년 선고 형기 합계 36년 이상'·'2027년 선고 대기자 7명'으로 전했다. 이 기사에는 25억달러라는 표현이 등장하지 않아, 같은 날 같은 발표를 다룬 매체 사이에서도 어떤 수치를 머리기사로 뽑을지가 갈렸다.",
+          "sourceIds": [
+            "thenightly-ndis-record-year"
+          ]
+        },
+        {
+          "text": "The Nightly는 2026-27 연방예산이 NDIS 성장 지출을 4년간 378억달러 줄이는 것을 목표로 한다고 전했다 — 이는 사기 단속에 국한된 수치가 아니라 제도 전체의 지출 억제 목표로, 25억달러(사기단속 누적분)와는 산정 범위가 다르다.",
+          "sourceIds": [
+            "thenightly-ndis-record-year"
+          ]
+        }
+      ],
+      "limitations": [
+        "정부 1차 자료(health.gov.au·ndis.gov.au의 장관 보도자료, ndiscommission.gov.au)는 이번 조사에서 모두 403 또는 접속 시간초과로 직접 열람하지 못했다. 그래서 '25억달러'의 공식 산정 근거·기간·구성 항목은 2차 보도(ABC·Grafa)의 재서술로만 확인했고, 정부가 공개한 원문 문구와 대조하지 못했다.",
+        "검색 과정에서 ndis.gov.au·health.gov.au의 다른 보도자료들이 비슷한 취지로 9억6,000만~41억달러에 이르는 여러 다른 금액(절감·전환·투자액 등)을 시기별로 발표해 온 정황, 그리고 장관이 다른 인터뷰에서 \"사기단속은 일반적으로 예산상 유의미한 절감을 만들어내지 않는다\"는 취지로 말했다는 보도도 검색에 걸렸다. 다만 이 내용은 search 요약으로만 포착됐고 해당 정부 페이지를 직접 열람해 원문으로 대조하지 못했으므로, 위 findings에는 반영하지 않았다 — 사실로 확정하지 않고 이 한계 항목에만 남긴다.",
+        "반대근거 탐색: 25억달러 수치의 산정방식 자체를 비판하는 전문가 분석(예: The New Daily 칼럼, Grattan Institute 자료, 호주감사원 감사보고서)이 검색에서 포착됐으나, 해당 페이지 역시 403 등으로 직접 열람하지 못해 구체적 주장·수치를 본문으로 확인하지 못했다. 반론이 존재할 가능성은 있으나 원문으로 검증하지 못했다는 뜻이며, 반론이 없다는 뜻은 아니다.",
+        "이번 조사는 2026-12-27 단일 발표(최신 수감 사례 보도)만 다뤘다. 25억달러 수치가 이전 발표들에서 어떻게 누적·수정돼 왔는지는 확인 범위 밖이다.",
+        "통화 단위는 세 기사 모두 달러 기호($)로만 표기해 호주달러임을 명시하지 않았다 — 맥락상 호주달러로 판단했다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "정부가 내놓는 'NDIS 사기 단속으로 수십억달러 절감'이라는 수치는, 정작 그 발표를 전한 매체 자신의 검산(연도별 23 vs 22건)조차 맞지 않고 장관도 구성 내역을 밝히지 못해, 숫자 자체보다 '정부가 단속하고 있다'는 메시지 전달에 무게가 실린 발표로 읽힌다.",
+          "sourceIds": [
+            "abc-ndis-record-jailed"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "정부나 NDIS가 25억달러의 산정 기간·항목(실제 환수액 대 예방 추정액 대 미래 예상분)을 구체적으로 공개하는 자료를 내놓으면, '구성을 알 수 없는 뭉뚱그린 수치'라는 지금의 평가는 다시 봐야 한다.",
+          "sourceIds": [
+            "abc-ndis-record-jailed"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "'25억달러 절감'이라는 숫자가 실제로 수급자에게 돌아갔는지, 아니면 미래에 쓰일 뻔한 돈을 안 쓴 것일 뿐인지는 이번 발표에서 끝내 나오지 않았다 — 장애인 단체가 지적한 '자동으로 다시 채워지지 않는다'는 대목이 그 공백을 가리킨다.",
+          "sourceIds": [
+            "abc-ndis-record-jailed"
+          ]
+        }
+      ],
+      "nextQuestion": "정부나 NDIS가 25억달러(또는 그 후속 누적치)의 산정 기간·구성 항목(실제 환수액 대 예방 추정액 대 미래 예상분)을 구체적으로 공개하는 자료를 내는지",
+      "nextCheck": "2027-02-15",
+      "processedJobIds": [],
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "abc-ndis-record-jailed",
+          "target": "https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994",
+          "note": "직접 열람 — 금액·연도별 건수·장관 발언·반론(야당·장애인단체) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "grafa-ndis-23-25b",
+          "target": "https://grafa.com/en/news/australia/ndis-fraud-crackdown-convicts-23-saves-2-5b",
+          "note": "직접 열람 — 같은 발표의 재서술, 25억달러·23건 반복 확인, 산정기간 미명시 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "thenightly-ndis-record-year",
+          "target": "https://thenightly.com.au/australia/ndis-fraud-crackdown-has-its-best-year-yet-sees-record-nine-in-ten-offenders-jailed-c-23343535",
+          "note": "직접 열람 — 같은 발표를 다룬 제3의 매체, 9/10 수감비율·36년 형기·378억달러 예산목표 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "ndis-gov-integrity-release",
+          "target": "https://www.ndis.gov.au/news/stronger-ndis-integrity-controls-save-billions",
+          "note": "403 Forbidden"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "ndis-gov-integrity-release",
+          "target": "https://ndis.gov.au/print/pdf/node/11698",
+          "note": "403 Forbidden"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "health-gov-mcallister-release",
+          "target": "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/stronger-ndis-integrity-controls-save-billions",
+          "note": "접속 시간초과(30s)"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "health-gov-mcallister-release",
+          "target": "https://ministers.dss.gov.au/media-releases/16801",
+          "note": "403 Forbidden"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "health-gov-sky-transcript",
+          "target": "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/tv-interview-with-minister-mcallister-sky-news-australia-sunday-agenda-31-may-2026",
+          "note": "403 Forbidden — 장관의 '예산절감이 목적 아니다' 발언 원문 대조 실패"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "anao-claimant-compliance-audit",
+          "target": "https://www.anao.gov.au/work/performance-audit/ndia-management-of-claimant-compliance-with-ndis-claim-requirements",
+          "note": "접속 시간초과(30s)"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "thenewdaily-ndis-fraud-misled",
+          "target": "https://www.thenewdaily.com.au/opinion/2026/06/10/ndis-fraud-misled",
+          "note": "403 Forbidden — 사기단속 절감 비중(2.3%) 비판 칼럼 원문 대조 실패"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "grattan-ndis-reform-package",
+          "target": "https://grattan.edu.au/news/the-trouble-with-the-ndis-reform-package/",
+          "note": "403 Forbidden"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "grattan-ndis-submission-pdf",
+          "target": "https://grattan.edu.au/wp-content/uploads/2026/07/Grattan-Institute-Saving-the-NDIS-Submission-to-Senate-Standing-Committee-on-Community-Affairs-Legislation-including-appendix.pdf",
+          "note": "PDF는 열렸으나 텍스트 추출 불가(바이너리/잘림) — 내용 확인 실패로 처리"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "canberratimes-ndis",
+          "target": "https://canberratimes.com.au/story/7972972",
+          "note": "403 Forbidden"
+        }
+      ],
+      "sources": [
+        {
+          "id": "abc-ndis-record-jailed",
+          "name": "ABC News, \"Record number of NDIS fraudsters jailed in 2026\"",
+          "url": "https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994",
+          "publishedAt": "2026-12-27",
+          "kind": "기사(정부 발표·장관 인터뷰 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-31T00:17:55Z"
+        },
+        {
+          "id": "grafa-ndis-23-25b",
+          "name": "Grafa, \"NDIS fraud crackdown convicts 23, saves $2.5b\"",
+          "url": "https://grafa.com/en/news/australia/ndis-fraud-crackdown-convicts-23-saves-2-5b",
+          "publishedAt": "2026-12-28",
+          "kind": "기사(정부 발표 재서술)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-31T00:17:55Z"
+        },
+        {
+          "id": "thenightly-ndis-record-year",
+          "name": "The Nightly, \"NDIS fraud crackdown has its best year yet, sees record nine in ten offenders jailed\"",
+          "url": "https://thenightly.com.au/australia/ndis-fraud-crackdown-has-its-best-year-yet-sees-record-nine-in-ten-offenders-jailed-c-23343535",
+          "publishedAt": "2026-12-27",
+          "kind": "기사(정부 발표·예산안 수치 인용)",
+          "verification": "full_text",
+          "fetchedAt": "2026-12-31T00:17:55Z"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-11-01",
-      "checkedAt": "2026-11-01T00:30:00Z",
-      "status": "published",
-      "reportIds": [
-        "dockworker-strike-scale-mechanism-2026-11-01"
-      ],
-      "reason": "12개 분야 중 '사회/문화/소비'가 2026-10-20 이후 34건의 보고서 중 단 한 번도 선정되지 않아 가장 오래 비어있었다(12일). 오늘(11/1) 일간 브리핑의 사회/문화/소비 섹션 항목('지중해·유럽 항만노동자 17개국 100여개 항구 동시파업')이 스스로 '조직측 주장, 독립 검증 부족'이라는 유보를 달아, 그 숫자의 근거와 화물 선적 거부가 무기 수송을 막는 메커니즘을 검증했다. 검색·원문열기 합계 17회(성공15·실패2, inthesetimes.com 403·usb.it PDF 텍스트추출 실패) 사용. 10/30 당일 이후의 실제 결과를 전하는 후속 보도는 찾지 못해 그 공백을 한계로 남겼다."
-    },
     {
       "date": "2026-11-02",
       "checkedAt": "2026-11-02T00:19:38.470Z",
@@ -27693,6 +27899,15 @@ const RESEARCH_DATA = {
         "cxmt-1260h-delisting-vs-entity-list-2026-12-30"
       ],
       "reason": "12개 관심분야 중 '중국 반도체 산업'(china-semiconductor)이 2026-12-18 이후 12일간(기준일 2026-12-30) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-29 21:35 UTC 기준) 19건은 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 일치하는 요청이 없었다. 대신 2026-12-30 일간 브리핑의 '중국 반도체 산업' 핵심 항목 'CXMT, 美 블랙리스트 제외 — 면죄부 아니다, 中 D램 점유율 9%로 급증'이 1260H 명단·국방수권법 조달제한·수출통제를 한 문장에 병기하면서도 각 제도의 효력 차이는 설명하지 않은 대목을 질문으로 좁혀, techtimes.com·ibtimes.co.uk가 인용한 국방부 고시(문서번호 2026-26493, 서명 12/23·공개열람 12/28) 재서술과 한국경제(12/29) 보도를 대조했다. 핵심 확인 사항은 이번 제외가 1260H 명단에만 적용되고, CXMT를 법률에 직접 명시한 2023회계연도 국방수권법 5949조(2027년 12월 23일 조달금지 시행)와 CXMT가 애초에 오른 적 없는 상무부 엔티티리스트에는 영향이 없다는 점, 그리고 고시 자체가 '사법적 판단을 구성하지 않는다'는 문구로 재지정 가능성을 열어뒀다는 점이다. 함께 카운터포인트리서치 기준 CXMT D램 점유율을 xenospectrum.com 원문으로 재확인한 결과, 2025년 3분기 5%→2026년 2분기 10%(최고)→2026년 3분기 9%로, 한국경제가 인용한 '2025년 2분기 4%'와는 분기가 달라 직접 재확인하지 못했고 최근 분기만 보면 소폭 하락했다는 점도 findings에 반영했다. 반대근거 탐색에서는 1260H 제외를 '무의미한 절차'라고 비판한 전문가 글은 찾지 못했으나, 하원 중국특위·슈머 상원의원실이 엔티티리스트 추가를 거듭 요구해 온 서한들을 확인해 다른 트랙의 규제 압력이 이어지고 있음을 한계에 반영했다. 검색·원문열기 합계 약 22회(WebSearch 13·WebFetch 9, opened 5·failed 4) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2026-12-31",
+      "checkedAt": "2026-12-31T00:17:55Z",
+      "status": "published",
+      "reportIds": [
+        "ndis-fraud-2-5b-savings-claim-verifiability-2026-12-31"
+      ],
+      "reason": "12개 관심분야 중 '사회 / 문화 / 소비'(society-culture-consumer)가 2026-12-19 이후 12일간(기준일 2026-12-31) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-30 18:54 UTC 기준) 18건은 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 일치하는 요청이 없었다. 2026-12-28 일간 브리핑의 '호주 NDIS 사기 단속, 2026년 역대 최다 9명 수감 — 누적 23명·총 25억달러 환수 주장' 항목이 '환수'라고만 쓴 25억달러가 실제로 무엇을 가리키는지 설명하지 않은 대목을 질문으로 좁혀, 같은 2026-12-27 발표를 다룬 ABC News·Grafa·The Nightly 세 독립 매체 기사를 원문 대조했다. 핵심 발견은 ABC가 장관에게 25억달러의 세부 구성을 물었으나 답을 얻지 못했다는 점, 같은 ABC 기사 안에서도 연도별 유죄판결 합산(22건)과 누적치(23건)가 맞지 않는다는 점, 그리고 같은 날 같은 발표를 다룬 The Nightly는 25억달러를 아예 언급하지 않고 대신 사기단속과 무관한 'NDIS 4년간 378억달러 지출억제 목표'를 전해 두 수치가 섞여 읽힐 위험이 있다는 점이다. 반대근거 탐색에서는 수치 산정방식 자체를 비판하는 칼럼·감사보고서가 검색에는 걸렸으나 정부·싱크탱크 사이트가 모두 403/시간초과로 막혀 원문 대조에 실패해 findings에는 반영하지 않고 한계로만 남겼다. 검색·원문열기 합계 약 22회(WebSearch 9·WebFetch 13, opened 3·failed 10) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
