@@ -1204,6 +1204,28 @@
 .research-dialog p { font-family: var(--sans); line-height: 1.7; }
 .research-dialog textarea { box-sizing: border-box; width: 100%; min-height: 240px; padding: 12px; font-family: var(--sans); line-height: 1.7; color: var(--ink); background: var(--surface); border: 1px solid var(--hair); }
 
+.page:has([data-view="ai"][aria-pressed="true"]) .masthead > :not(.paper-topline) {display:none}
+.trend {font:14px/1.7 var(--sans);color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.trend small {color:var(--accent);font:600 12px/1.6 var(--mono);letter-spacing:.04em}
+.tr-top,.tr-tools {display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;padding:24px 0;border-bottom:3px double var(--ink)}
+.tr-top>div+div {font:13px/2 var(--mono);text-align:right}
+.trend h2 {font:700 clamp(52px,8vw,96px)/1.05 var(--serif);letter-spacing:-.065em;margin:0}
+.tr-split {display:grid;grid-template-columns:1fr 1.15fr;gap:4%;padding:30px 0;border-bottom:1px solid var(--hair)}
+.tr-feature h3 {font:700 clamp(22px,2.3vw,30px)/1.48 var(--serif);margin:12px 0}
+.trend p {font:16px/1.8 var(--serif);max-width:64ch}
+.tr-map {display:grid;grid-template-columns:23% repeat(7,1fr);gap:3px;margin:14px 0}
+.trend button {font:600 13px var(--sans);color:inherit;background:none;padding:7px 3px;cursor:pointer;border:0}
+.tr-map button {min-height:37px;font:12px var(--mono);padding:0;background:color-mix(in srgb,var(--ink) var(--density,0%),transparent)}
+.tr-map button:nth-child(8n+1){text-align:left;font:600 13px var(--sans)}
+.trend button:hover,.trend button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px}
+.trend .tr-note {font:13px/1.65 var(--sans);color:var(--muted)}
+.tr-tools {align-items:center;padding:15px 0;border-bottom:1px solid var(--ink)}
+.tr-tools strong {margin-right:auto}
+.tr-row {padding:18px 0;border-bottom:1px solid var(--hair)}
+.tr-row summary {display:grid;grid-template-columns:195px 1fr auto;cursor:pointer;align-items:baseline;gap:10px;font:17px/1.7 var(--serif)}
+.tr-row summary:after {content:'+'}
+.tr-row[open] summary:after {content:'−'}
+@media(max-width:800px){.tr-split{grid-template-columns:1fr;gap:24px}.tr-top>div+div{text-align:left}.tr-row summary{grid-template-columns:1fr auto}.tr-row small{grid-column:1/-1}.tr-map button{font-size:clamp(9px,2.6vw,12px)}.tr-map button:nth-child(8n+1){font-size:11px}.workspace-nav{gap:10px}.workspace-nav button{font-size:12px}}
 </style>
 <style>
   .themetoggle {
@@ -1243,6 +1265,7 @@
 
   <nav class="datenav" id="dates" aria-label="날짜 선택"></nav>
   <nav class="workspace-nav" aria-label="대시보드 화면">
+    <button type="button" class="chip" data-view="ai">AI Trend</button>
     <button type="button" class="chip" data-view="news" aria-pressed="true">뉴스 탐색</button>
     <button type="button" class="chip" data-view="home" aria-pressed="false">오늘의 변화</button>
     <button type="button" class="chip" data-view="research" aria-pressed="false">조사 기록</button>
@@ -1254,7 +1277,7 @@
     <div class="home-actions"><button type="button" id="research-start">요청문 복사하고 ChatGPT 열기 ↗</button><button type="button" id="research-copy">요청문만 복사</button></div>
     <p class="home-status" id="research-status" role="status" aria-live="polite">아직 조사를 실행하지 않았습니다.</p>
   </dialog>
-  <section id="home" aria-label="오늘의 변화와 조사 기록"></section>
+  <section id="home" aria-label="AI Trend와 오늘의 변화, 조사 기록"></section>
 
   <details class="market-context">
     <summary>시장 지표 · 환율 · 유가 <span>선택한 회차 기준</span></summary>
@@ -5434,7 +5457,7 @@ const BRIEFINGS = [
 const EVENT_DATA = {
   "registryHash": "46e8cb58cd15e6850d8bb7982f8826f59dab02825d513d168bf5d1c4c8892e27",
   "asOf": "2026-12-31",
-  "measuredAt": "2026-12-30T18:54:08.458868+00:00",
+  "measuredAt": "2026-12-31T00:03:53.500767+00:00",
   "comparison": {
     "ready": false,
     "reason": "비교 기간에 2시간 넘는 수집 공백이 있음"
@@ -28746,7 +28769,48 @@ function renderEventPanels() {
 }
 
 /* Summaries use published evidence only. */
-let workspaceView = 'news';
+let trendGroup = -1, trendDay = '', trendUpdates = false;
+const trendTracks = [
+  ['정책·규제',/규제|법안|통제|금지|소송|저작권|제재|허가|행정명령|조사 착수/],
+  ['칩·인프라',/데이터\s*센터|전력|GPU|TPU|HBM|반도체|메모리|가속기|엔비디아|블랙웰|AI칩/i],
+  ['기업·투자',/투자|조달|인수|합병|상장|출자|실적|매출|기업가치|IPO/i],
+  ['모델·연구',/모델|추론|학습|파라미터|벤치마크|오픈소스|LLM|GPT-?\d/i],
+  ['제품·활용 등',/.*/]
+];
+function trendRows(){
+  return BRIEFINGS.flatMap(b=>b.sections.flatMap(s=>[...(s.items||[]),...(s.briefs||[])].flatMap(i=>{
+    const t=i.title+' '+(i.entities||[]).join(' ');
+    if(s.topic!=='중국 AI' && !/(?:^|[^a-z])AI(?![a-z])|인공지능|에이전트|OpenAI|오픈AI|앤트로픽|Anthropic|ChatGPT|챗GPT|제미나이|Gemini|딥시크|DeepSeek|클로드|LLM|GPU|HBM|가속기|블랙웰|데이터\s*센터/i.test(t)) return [];
+    return [{...i,date:b.date,group:trendTracks.findIndex(([,re])=>re.test(i.title))}];
+  })));
+}
+function renderTrend(){
+  const rows=trendRows(), days=BRIEFINGS.map(b=>b.date).reverse();
+  const visible=rows.filter(r=>(trendGroup<0||r.group===trendGroup)&&(!trendDay||r.date===trendDay)&&(!trendUpdates||r.status==='update'));
+  const lead=visible.find(r=>r.date===visible[0].date&&r.topRank)||visible.find(r=>r.date===visible[0].date&&r.body)||visible[0];
+  const btn=(label,g,d,active,style='')=>`<button data-g="${g}" data-day="${d}" aria-pressed="${active}" style="${style}">${label}</button>`;
+  const matrix=trendTracks.map(([name],g)=>days.map(d=>rows.filter(r=>r.group===g&&r.date===d).length));
+  const peak=Math.max(1,...matrix.flat());
+  const stamp=r=>esc(r.date.slice(5).replace('-','/'))+' · '+trendTracks[r.group][0]+(r.status==='update'?' · 후속':'');
+  $('home').innerHTML=`<div class="trend">
+    <div class="tr-top"><div><small>DAILY SIGNAL　 /　 TECHNOLOGY</small><h2>AI Trend</h2></div>
+    <div>${days[0]} — ${days.at(-1)}<br>최근 ${days.length}회　·　관련 기사 ${rows.length}건　·　후속 ${rows.filter(r=>r.status==='update').length}건</div></div>
+    <div class="tr-split"><div class="tr-feature" aria-live="polite"><small>${lead?stamp(lead):'선택 결과'}</small>
+    ${lead?`<h3>${esc(lead.title)}</h3><p>${esc(lead.change||lead.body||'')}</p>${lead.change&&lead.body?`<details><summary>기사 요약</summary><p>${esc(lead.body)}</p></details>`:''}${renderSources(lead.sources)}`:'<p>조건에 맞는 기사가 없습니다.</p>'}</div>
+    <div><small>주제별 수록 건수　/　브리핑 날짜</small>
+    <div class="tr-map">${btn('전체',-1,'',trendGroup<0&&!trendDay)}${days.map(d=>btn(d.slice(5).replace('-','/'),-1,d,trendGroup<0&&trendDay===d)).join('')}
+    ${matrix.map((line,g)=>btn(trendTracks[g][0],g,'',trendGroup===g&&!trendDay)+line.map((n,j)=>btn(n||'·',g,days[j],trendGroup===g&&trendDay===days[j],'--density:'+(n?8+34*n/peak:0)+'%')).join('')).join('')}</div>
+    <p class="tr-note">주제나 날짜, 숫자를 누르면 해당 기사를 볼 수 있습니다. 중국 AI 섹션과 제목·기업명에 AI 관련 키워드가 있는 기사를 제목 기준으로 한 번씩 분류했습니다. 점은 0건입니다.</p></div></div>
+    <div class="tr-tools"><strong>${trendDay||'전체 기간'}　/　${trendTracks[trendGroup]?.[0]||'모든 주제'}　${visible.length}건</strong><button id="tr-up" aria-pressed="${trendUpdates}">후속만 보기</button><button id="tr-clear">초기화</button></div>
+    ${visible.filter(r=>r!==lead).map(r=>`<details class="tr-row"><summary><small>${stamp(r)}</small><b>${esc(r.title)}</b></summary>${r.change?`<p class="change">달라진 점 · ${esc(r.change)}</p>`:''}${r.body?`<p>${esc(r.body)}</p>`:''}${renderSources(r.sources)} ${researchButton('article',r.title)}</details>`).join('')}</div>`;
+  $('home').querySelectorAll('[data-g]').forEach((b,k)=>{
+    if(b.closest('.tr-map') && k% (days.length+1) && b.dataset.g!=='-1') b.setAttribute('aria-label',trendTracks[b.dataset.g][0]+' '+b.dataset.day+' '+(Number(b.textContent)||0)+'건');
+    b.onclick=()=>{trendGroup=+b.dataset.g;trendDay=b.dataset.day;renderTrend()};
+  });
+  $('tr-up').onclick=()=>{trendUpdates=!trendUpdates;renderTrend()};
+  $('tr-clear').onclick=()=>{trendUpdates=false;trendGroup=-1;trendDay='';renderTrend()};
+}
+let workspaceView = location.hash==='#news'?'news':'ai';
 function rowArc(row) {
   const label = row.item.arc || '';
   return ARCS.find(arc => label === arc.name || label.startsWith(arc.name + ' ·'));
@@ -28865,12 +28929,13 @@ function renderHome() {
   const anchor = eventAnchor(), day = BRIEFINGS.find(b=>b.date===anchor);
   const isNews = workspaceView === 'news' || activeDate === WEEK;
   document.querySelectorAll('[data-view]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.view === (isNews?'news':workspaceView))));
-  $('dates').hidden = workspaceView === 'research' && !isNews;
+  $('dates').hidden = ['ai','research'].includes(workspaceView) && !isNews;
   $('home').hidden = isNews;
   ['filters','reader','timeline','spread-panel','agenda-panel'].forEach(id=>$(id).hidden=!isNews || (activeDate===WEEK && id!=='timeline'));
   $('arcs').hidden = !isNews || activeDate===WEEK || !arcRows().length;
   document.querySelector('.market-context').hidden = !isNews;
   if (isNews || !day) return;
+  if(workspaceView === "ai") { renderTrend(); return; }
   if(workspaceView === "research") { renderResearch(); return; }
   const changes = homeChanges(anchor);
   const headlineRows = evidenceRows(anchor).filter(row=>row.day.date===anchor && isTop(row.item)).sort((a,b)=>a.item.topRank-b.item.topRank);
