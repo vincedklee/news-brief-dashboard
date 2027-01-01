@@ -5623,7 +5623,7 @@ const EVENT_DATA = {
 
 /* RESEARCH-BEGIN */
 const RESEARCH_DATA = {
-  "registryHash": "97cd853c91eaea0d5bf8565072839112daddfb0937c452fcde5d5042288459f5",
+  "registryHash": "07082ee3e8503ab8667e5f25cc51c5842236d24d71b9f63b9150cbd8f569af41",
   "reports": [
     {
       "id": "ai-work-outcomes-2026-09-21",
@@ -27454,18 +27454,209 @@ const RESEARCH_DATA = {
           "fetchedAt": "2026-12-31T00:17:55Z"
         }
       ]
+    },
+    {
+      "id": "moore-threads-7to1-compute-gap-mtt-c256-benchmark-2027-01-01",
+      "ruleId": "china-ai",
+      "topic": "중국 AI",
+      "question": "무어스레즈(摩尔线程) CEO의 '중미 AI 연산력 격차 7대1' 발언은 어떤 근거로 나왔고, 같은 날 공개한 MTT C256의 성능 비교 수치는 매체마다 왜 다르게 보도됐는가?",
+      "basis": "12개 관심분야 중 '중국 AI'(china-ai)가 2026-12-20(bytedance-doubao-arr-maas-share-definition) 이후 자동 심층조사 11건 중 한 번도 선정되지 않아 12일간(기준일 2027-01-01) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-31 21:34 UTC 기준) 19건은 전부 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 이 분야와 일치하는 요청이 없었다. 대신 2026-12-30 일간 브리핑의 '중국 AI' 섹션 유일 항목 — 무어스레즈 'MTT C256' 256칩 시스템 재조명 보도가 '창업자의 연산력격차 1대7 발언이 추가로 확인됐으나 이 수치의 1차 출처는 확인하지 못했다'고 스스로 유보를 단 대목 — 을 질문으로 좁혔다. 이 발언과 같은 날(12/29) 공개된 C256 성능 비교 수치 자체도 매체마다 다르게 보도돼, 두 불확실성을 함께 검증하면 비슷한 중국 AI칩 발표 보도를 읽을 때도 도움이 될 것으로 판단했다.",
+      "mode": "autonomous",
+      "status": "reviewed",
+      "reviewedAt": "2027-01-01",
+      "scope": "current",
+      "summary": "무어스레즈 창업자 겸 CEO 장젠중은 2026-12-29 MUSA 개발자대회에서 '미중 AI 연산력은 7대1'이라고 말했고, 같은 자리에서 256개 GPU를 묶은 'MTT C256' 슈퍼노드와 신작 GPU 'S6000'을 공개하며 엔비디아 플래그십 대비 성능 우위를 주장했다. 이 조사는 7대1 수치의 산출 근거 유무, C256 성능 비교 수치가 매체마다 106%·142%·'6% 우위' 등으로 다르게 보도된 이유, 그리고 신제품의 실제 매출·상업화 현황을 독립된 5개 매체 보도와 증권사 인용 공시 내용으로 대조했다.",
+      "learning": [
+        {
+          "title": "'연산력 격차 7대1'은 공개된 산출방법 없이 CEO가 직접 제시한 추정치다",
+          "text": "이차이(Yicai)는 장젠중이 'AI 연산력은 미국과 중국이 7대1이며, 이 격차는 칩으로 메워야 한다'고 말했다고 보도했다. TrendForce·TheNextWeb 등 영어권 매체는 이를 재인용하면서도 '보도 자체에 이 수치를 어떻게 산출했는지에 대한 설명이 없다'고 명시했다. 즉 비교 대상 지표(총 연산능력·가동 중인 칩 수·특정 벤치마크 등)와 데이터 출처가 공개되지 않은, 발표자 본인의 정성적 추정이라는 뜻이다. 한국 매체가 '1대7'로, 영어권 일부가 '7대1(미국:중국)'로 표기해도 같은 비율을 가리키는 것으로, 보도마다 표기 순서만 다르다.",
+          "sourceIds": [
+            "yicai-1229",
+            "trendforce-1229",
+            "thenextweb-1229"
+          ]
+        },
+        {
+          "title": "같은 '%' 수치라도 어떤 작업(workload)을 기준으로 쟀는지가 다르면 비교할 수 없다",
+          "text": "무어스레즈의 C256 성능 주장은 이차이가 보도한 'DeepSeek V4.1 Flash Decode 처리량 142%'와 지에미안(Jiemian)·Global Times·Wccftech가 보도한 'Kimi K3.1 Pro 학습(훈련) 처리량 106%(≈경쟁제품 대비 6% 높음)'로 매체별로 서로 다른 작업·수치를 전했다. 두 수치는 모순이 아니라 애초에 다른 작업(추론 디코드 vs 사전학습)을 측정한 별개의 결과이며, 비교 대상 제품명도 기사 원문에 'GBXXX NXX72'로 마스킹돼 구체 모델(예: 엔비디아 GB300 NVL72)을 기사 자체로는 특정할 수 없었다.",
+          "sourceIds": [
+            "yicai-1229",
+            "jiemian-1229",
+            "globaltimes-1229"
+          ]
+        },
+        {
+          "title": "신제품 발표와 실제 매출·상업화 검증 사이에는 시차가 있다",
+          "text": "TrendForce는 증권시보(Securities Times)가 인용한 무어스레즈 공시 내용을 근거로, 10만 GPU 규모 KUAE 3.0 클러스터 설계가 '아직 상업적으로 검증되지 않았다'고 전했다. 같은 보도는 신제품이 아직 매출을 내지 못했고 회사가 핵심 고객과 기술 요건·잠재 주문을 협의 중이라고 덧붙였다. 발표 시점의 성능·격차 주장과, 실제 판매·가동으로 입증되는 시점은 별개의 단계라는 뜻이다.",
+          "sourceIds": [
+            "trendforce-1229"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "text": "무어스레즈 창업자 겸 회장·CEO 장젠중은 2026-12-29 베이징에서 열린 'MUSA 개발자대회(MDC 2026)'에서 '미국과 중국의 AI 연산력은 7대1이며, 이 격차는 칩 개발로 메워야 한다(美国与中国的AI算力是7:1，这个差距必须通过芯片去填补)'고 말했다고 이차이가 보도했다.",
+          "sourceIds": [
+            "yicai-1229"
+          ]
+        },
+        {
+          "text": "같은 자리에서 무어스레즈는 신작 GPU 'S6000'(FP4~FP64 지원, 전작 S5000 대비 AI 연산성능 3배 주장)과 이를 16개 탑재한 'SGX6000H' 서버(전세대 대비 학습성능 5배 주장), 그리고 256개 GPU를 액냉식으로 묶은 'MTT C256' 슈퍼노드를 공개했다. C256은 10만 GPU 규모 'KUAE 3.0' 클러스터의 기본 단위로, 해당 클러스터는 최대 240 EFLOPS를 낸다고 주장됐다.",
+          "sourceIds": [
+            "trendforce-1229"
+          ]
+        },
+        {
+          "text": "C256의 성능 비교 수치는 매체마다 다르게 보도됐다 — 이차이는 DeepSeek V4.1 Flash Decode 처리량이 '국제 플래그십 제품'의 142%라고 전했고, 지에미안·Global Times는 Kimi K3.1 Pro 학습 시 시스템 전체 처리량이 같은 비교 대상의 106%라고 전했다. Wccftech는 이 106%를 '엔비디아 블랙웰 NVL72 대비 6% 높은 학습 성능'으로 환산해 제목을 붙였다. 세 기사 모두 비교 대상 제품명을 'GBXXX NXX72'로 마스킹해, 원문만으로는 구체 모델을 확정할 수 없었다.",
+          "sourceIds": [
+            "yicai-1229",
+            "jiemian-1229",
+            "globaltimes-1229"
+          ]
+        },
+        {
+          "text": "TrendForce는 증권시보가 인용한 회사 공시를 근거로, 10만 GPU 클러스터 설계가 아직 상업적으로 검증되지 않았고 신제품이 매출을 내지 못했으며 회사가 핵심 고객과 기술 요건·잠재 주문을 협의 중이라고 전했다. 전세대 S5000은 12월 초 단일 클러스터용으로 2만 개가 첫 납품·가동을 마쳤다고 같은 보도가 덧붙였다.",
+          "sourceIds": [
+            "trendforce-1229"
+          ]
+        },
+        {
+          "text": "TheNextWeb은 장젠중의 발언을 'the current China-US AI computing power ratio stands at roughly 1:7'로 인용하면서, 이 수치를 보도한 이차이의 기사 자체에 산출 근거(비교 지표·데이터 출처)가 없다고 명시했다.",
+          "sourceIds": [
+            "thenextweb-1229"
+          ]
+        }
+      ],
+      "limitations": [
+        "반대근거 탐색: '7대1' 수치나 C256 성능 주장 자체를 반박·비판하는 독립 분석·경쟁사 반응·제3자 벤치마크(MLPerf 등)를 영어·중국어로 검색했으나 찾지 못했다. 검색에 걸린 것은 전부 무어스레즈의 발표를 그대로 전한 보도였다. 반론이 존재하지 않는다는 뜻이 아니라, 이번 조사에서 확인하지 못했다는 뜻이다.",
+        "1차 자료인 무어스레즈의 공식 발표문·MUSA 대회 발표 영상 원문은 이번 조사에서 직접 열람하지 못했다. 모든 findings는 이차이·지에미안·Global Times·TrendForce·TheNextWeb 등 2차 보도의 재서술에 의존했으며, 이들 매체 다수가 서로를 인용하고 있어 독립적인 확인 경로 수는 보이는 매체 수보다 적을 수 있다.",
+        "South China Morning Post의 관련 기사는 403 오류로 접속하지 못해 대조하지 못했다.",
+        "비교 대상으로 마스킹된 'GBXXX NXX72'가 실제로 어떤 엔비디아 제품(예: GB300 NVL72)인지는 암시적 추정일 뿐, 무어스레즈 측 발표문이나 독립 매체가 명시적으로 확정한 근거를 찾지 못했다.",
+        "이번 조사는 2026-12-29 발표 하루치만 다뤘다. C256 자체는 2026년 7월 WAIC에서 먼저 공개됐다는 이전 보도(테크노드)가 검색에 걸렸으나, 이번 조사에서 원문 대조는 하지 않았다."
+      ],
+      "insight": [
+        {
+          "label": "흐름",
+          "text": "무어스레즈가 자사 신제품 공개 때마다 '중미 격차는 n배'라는 수치를 함께 내놓는 패턴(이번 7대1)은, 성능 비교의 구체적 근거보다 '격차 해소'라는 메시지 전달에 무게를 둔 발표로 읽힌다 — 같은 발표 안의 C256 성능 수치조차 작업·비교 대상이 통일되지 않은 채 여러 버전으로 보도된 점이 그 근거다.",
+          "sourceIds": [
+            "yicai-1229",
+            "jiemian-1229",
+            "trendforce-1229"
+          ]
+        },
+        {
+          "label": "뒤집힐 조건",
+          "text": "MLPerf 등 제3자 기관이나 독립 분석가가 C256의 106%·142% 주장을 같은 조건(모델·배치·정밀도)으로 재현해 공개하면, 지금의 '검증되지 않은 자사 발표'라는 평가는 다시 봐야 한다. 반대로 경쟁사나 애널리스트가 7대1 수치의 산출방법을 공개적으로 반박하면 그 자체가 새로운 사실이 된다.",
+          "sourceIds": [
+            "trendforce-1229"
+          ]
+        },
+        {
+          "label": "안 보이는 것",
+          "text": "10만 GPU급 KUAE 3.0 클러스터가 '아직 상업적으로 검증되지 않았다'는 점, 그리고 신제품이 아직 매출을 내지 못했다는 점은 발표 당일 보도 다수에서 빠지거나 뒤쪽에만 짧게 언급됐다 — 성능·격차 수치만큼 두드러지게 다뤄지지 않았다.",
+          "sourceIds": [
+            "trendforce-1229"
+          ]
+        }
+      ],
+      "nextQuestion": "무어스레즈의 C256·S6000·KUAE 3.0 클러스터가 실제 매출(영업수익)이나 제3자 벤치마크 결과를 공개하는지, 그리고 '7대1' 연산력 격차 수치의 산출 근거를 회사나 제3자가 추가로 밝히는지",
+      "nextCheck": "2027-03-01",
+      "attempts": [
+        {
+          "outcome": "opened",
+          "sourceId": "yicai-1229",
+          "target": "https://www.yicai.com/news/103511324.html",
+          "note": "직접 열람 — 장젠중 발언 원문(중국어), DeepSeek V4.1 Flash Decode 142% 수치 확인, 매출 언급 없음 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "trendforce-1229",
+          "target": "https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap",
+          "note": "직접 열람 — S6000·C256 사양, 증권시보 인용 공시(매출·상업화 현황) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "jiemian-1229",
+          "target": "https://m.jiemian.com/article/15499077.html",
+          "note": "직접 열람 — Kimi K3.1 Pro 106% 수치 확인, 1대7 발언은 이 기사에 없음을 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "globaltimes-1229",
+          "target": "https://www.globaltimes.cn/page/202612/1377140.shtml",
+          "note": "직접 열람 — 1:7 표기(원문은 7:1), 산출근거 없음, Kimi K3.1 Pro 106% 재확인, 발행시각(12/29 22:02) 확인"
+        },
+        {
+          "outcome": "opened",
+          "sourceId": "thenextweb-1229",
+          "target": "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap",
+          "note": "직접 열람 — '산출방법 미공개' 명시 문장(Its report does not say how he arrived at the figure) 확인, 발행시각(12/29 12:59 GMT) 확인"
+        },
+        {
+          "outcome": "failed",
+          "sourceId": "scmp-1229",
+          "target": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+          "note": "403 Forbidden — 원문 대조 실패"
+        }
+      ],
+      "sources": [
+        {
+          "id": "yicai-1229",
+          "name": "Yicai (第一财经)",
+          "url": "https://www.yicai.com/news/103511324.html",
+          "publishedAt": "2026-12-29",
+          "kind": "news",
+          "verification": "full_text",
+          "fetchedAt": "2027-01-01T00:13:00Z"
+        },
+        {
+          "id": "trendforce-1229",
+          "name": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap",
+          "publishedAt": "2026-12-29",
+          "kind": "industry_research_media",
+          "verification": "full_text",
+          "fetchedAt": "2027-01-01T00:13:00Z"
+        },
+        {
+          "id": "jiemian-1229",
+          "name": "Jiemian (界面新闻)",
+          "url": "https://m.jiemian.com/article/15499077.html",
+          "publishedAt": "2026-12-29",
+          "kind": "news",
+          "verification": "full_text",
+          "fetchedAt": "2027-01-01T00:16:00Z"
+        },
+        {
+          "id": "globaltimes-1229",
+          "name": "Global Times",
+          "url": "https://www.globaltimes.cn/page/202612/1377140.shtml",
+          "publishedAt": "2026-12-29",
+          "kind": "news",
+          "verification": "full_text",
+          "fetchedAt": "2027-01-01T00:18:00Z"
+        },
+        {
+          "id": "thenextweb-1229",
+          "name": "TheNextWeb",
+          "url": "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap",
+          "publishedAt": "2026-12-29",
+          "kind": "news",
+          "verification": "full_text",
+          "fetchedAt": "2027-01-01T00:18:00Z"
+        },
+        {
+          "id": "scmp-1229",
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+          "publishedAt": "2026-12-29",
+          "kind": "news",
+          "verification": "blocked"
+        }
+      ]
     }
   ],
   "runs": [
-    {
-      "date": "2026-11-02",
-      "checkedAt": "2026-11-02T00:19:38.470Z",
-      "status": "published",
-      "reportIds": [
-        "retatrutide-ozempic-triple-agonist-topline-2026-11-02"
-      ],
-      "reason": "12개 분야 중 '과학/바이오/건강'이 2026-10-21 이후 35건의 보고서 중 단 한 번도 선정되지 않아 가장 오래 비어있었다(12일) — 오늘(11/2)·어제(11/1) 일간 브리핑 모두 이 섹션이 '해당 없음'이었다. 최근 회차 중 10/29 일간 브리핑의 레타트루타이드-오젬픽 비교임상 항목이 '참가자 수·이상반응·동료검토 여부는 확인하지 못했다'는 유보를 달아, 릴리 공식 보도자료·독립 의학매체 원문으로 그 수치의 출처와 삼중작용제 메커니즘을 검증했다. 검색·원문열기 합계 13회(전부 opened, 실패 1건은 fiercebiotech.com 403) 사용. STAT 원문은 구독전용이라 미리보기만 확인했고 전문 비판은 찾지 못해 한계로 남겼다."
-    },
     {
       "date": "2026-11-03",
       "checkedAt": "2026-11-03T00:16:00Z",
@@ -27996,6 +28187,15 @@ const RESEARCH_DATA = {
         "ndis-fraud-2-5b-savings-claim-verifiability-2026-12-31"
       ],
       "reason": "12개 관심분야 중 '사회 / 문화 / 소비'(society-culture-consumer)가 2026-12-19 이후 12일간(기준일 2026-12-31) 자동 심층조사에서 선정되지 않아 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-30 18:54 UTC 기준) 18건은 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 일치하는 요청이 없었다. 2026-12-28 일간 브리핑의 '호주 NDIS 사기 단속, 2026년 역대 최다 9명 수감 — 누적 23명·총 25억달러 환수 주장' 항목이 '환수'라고만 쓴 25억달러가 실제로 무엇을 가리키는지 설명하지 않은 대목을 질문으로 좁혀, 같은 2026-12-27 발표를 다룬 ABC News·Grafa·The Nightly 세 독립 매체 기사를 원문 대조했다. 핵심 발견은 ABC가 장관에게 25억달러의 세부 구성을 물었으나 답을 얻지 못했다는 점, 같은 ABC 기사 안에서도 연도별 유죄판결 합산(22건)과 누적치(23건)가 맞지 않는다는 점, 그리고 같은 날 같은 발표를 다룬 The Nightly는 25억달러를 아예 언급하지 않고 대신 사기단속과 무관한 'NDIS 4년간 378억달러 지출억제 목표'를 전해 두 수치가 섞여 읽힐 위험이 있다는 점이다. 반대근거 탐색에서는 수치 산정방식 자체를 비판하는 칼럼·감사보고서가 검색에는 걸렸으나 정부·싱크탱크 사이트가 모두 403/시간초과로 막혀 원문 대조에 실패해 findings에는 반영하지 않고 한계로만 남겼다. 검색·원문열기 합계 약 22회(WebSearch 9·WebFetch 13, opened 3·failed 10) 사용 — 30회 예산 안에서 완료했다."
+    },
+    {
+      "date": "2027-01-01",
+      "checkedAt": "2027-01-01T00:20:00Z",
+      "status": "published",
+      "reportIds": [
+        "moore-threads-7to1-compute-gap-mtt-c256-benchmark-2027-01-01"
+      ],
+      "reason": "12개 관심분야 중 '중국 AI'(china-ai)가 2026-12-20 이후 자동 심층조사 11건 중 한 번도 선정되지 않아 12일간(기준일 2027-01-01) 가장 오래 비어있었다. 비공개 조사대기 큐(news-candidates 브랜치, 2026-12-31 21:34 UTC 기준) 19건은 ai-infrastructure·ai-work·energy-geopolitics 세 분야에만 걸려 있어 일치하는 요청이 없었다. 2026-12-30 일간 브리핑의 '무어스레즈 MTT C256' 항목이 '창업자의 연산력격차 1대7 발언이 추가로 확인됐으나 1차 출처는 확인하지 못했다'고 명시한 대목을 질문으로 좁혀, 이차이·지에미안·Global Times·TrendForce·TheNextWeb 5개 독립 매체 보도를 원문 대조했다. 핵심 발견은 7대1 수치가 장젠중 본인의 발언으로만 보도됐을 뿐 산출방법이 어느 기사에도 없다는 점, 그리고 같은 발표의 C256 성능 비교 수치가 DeepSeek V4.1 Flash Decode 142%(이차이)·Kimi K3.1 Pro 106%(지에미안·Global Times)로 서로 다른 작업을 쟀는데도 혼동되기 쉽게 보도됐다는 점이다. 반대근거 탐색에서는 두 주장을 반박하는 독립 분석·제3자 벤치마크를 찾지 못했다 — 반론이 없다는 뜻이 아니라 확인하지 못했다는 뜻으로 한계에 남겼다. SCMP 원문은 403으로 열람 실패했다. 검색·원문열기 합계 9회(WebSearch 3·WebFetch 6, opened 5·failed 1) 사용 — 30회 예산 안에서 완료했다."
     }
   ]
 };
